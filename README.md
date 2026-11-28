@@ -111,17 +111,19 @@ Built inside `app/src/games/`:
 
 ## ቅጽበተ-ገጽታዎች • Screenshots
 
+<p align="center">
+  <img src="docs/screenshots/hero.png" alt="መዝገበ Mezgebe Showcase" width="100%"/>
+</p>
+
 | 1. የትምህርት መስመር (Learn Path) | 2. መዝገበ ቃላት (Dictionary) | 3. ተርጓሚ (Translator) |
 |:---:|:---:|:---:|
-| ![Learn Path Placeholder](docs/screenshots/home.png) | ![Dictionary Search Placeholder](docs/screenshots/dictionary.png) | ![Translator Placeholder](docs/screenshots/translate.png) |
+| ![Learn Path](docs/screenshots/learn.png) | ![Dictionary Search](docs/screenshots/dictionary.png) | ![Translator](docs/screenshots/translate.png) |
 | *Duolingo-style unit roadmap with Anbessie* | *Instant FTS5 search with root derivations* | *Interlinear parser and construct translation* |
 
-| 4. የልጆች ጨዋታዎች (Games) | 5. የካሜራ ቅኝት (Camera OCR) | 6. መዝሙረ ዳዊት (Psalter Reader) |
+| 4. የልጆች ጨዋታዎች (Games) | 5. ፊደላት · አቀባበል (Welcome) | 6. መለያ ምስል (Feature Graphic) |
 |:---:|:---:|:---:|
-| ![Games Placeholder](docs/screenshots/games.png) | ![Camera OCR Placeholder](docs/screenshots/scan.png) | ![Psalter Placeholder](docs/screenshots/psalms.png) |
-| *7 interactive games with SM-2 spaced cards* | *On-device Tesseract 5 camera recognition* | *Bilingual verse-by-verse classical reader* |
-
-*(Screenshots can be captured and placed in `docs/screenshots/`)*.
+| ![Games](docs/screenshots/games.png) | ![Welcome](docs/screenshots/welcome.png) | ![Feature Graphic](docs/screenshots/feature-graphic.png) |
+| *7 interactive games with SM-2 spaced cards* | *Bilingual onboarding in Amharic & English* | *Play Store & Showcase banner* |
 
 ---
 

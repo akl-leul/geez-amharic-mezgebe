@@ -28,3 +28,4 @@ dist/*.zip
 app/modules/*/android/build/
 app/modules/*/android/.gradle/
 .expo/
+habl-store-assets/
