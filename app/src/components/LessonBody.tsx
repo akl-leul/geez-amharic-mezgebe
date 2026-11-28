@@ -87,12 +87,22 @@ function Inline({ text, size: fs, color, bold }: { text: string; size: number; c
   );
 }
 
+/** In-memory cache for WordRef lookups across lesson renders */
+const WORD_CACHE = new Map<string, Promise<Awaited<ReturnType<typeof getWordByText>>>>();
+
 /** A dictionary word inside lesson text: Ge'ez + its short Amharic meaning; tap → word page. */
 function WordRef({ word }: { word: string }) {
   const db = useSQLiteContext();
   const { c, fonts, size } = useTheme();
   const [w, setW] = useState<Awaited<ReturnType<typeof getWordByText>>>(null);
-  useEffect(() => { void getWordByText(db, word).then(setW); }, [db, word]);
+  useEffect(() => {
+    let p = WORD_CACHE.get(word);
+    if (!p) {
+      p = getWordByText(db, word);
+      WORD_CACHE.set(word, p);
+    }
+    void p.then(setW);
+  }, [db, word]);
   return (
     <Text onPress={() => w && router.push(`/word/${w.id}`)} accessibilityRole="link" style={{ color: c.accent }}>
       <Text style={{ fontFamily: fonts.geez, fontSize: size.geez, textDecorationLine: "underline" }}>{word}</Text>

@@ -32,23 +32,24 @@ export default function Games() {
       <Anbessie size={150} outfit={outfit} mood="wave" say={t("games.hello")} />
       <Row wrap style={{ justifyContent: "center" }}>
         <Pill tone="accent" text={t("home.level", { n: stats.level })} />
-        <Pill tone="ok" text={t("home.xp", { n: stats.xp })} />
-        {stats.streak ? <Pill icon={Flame} text={t("home.streak", { n: stats.streak })} /> : null}
+        <Pill tone="gold" text={t("home.xp", { n: stats.xp })} />
+        {stats.streak ? <Pill tone="warn" icon={Flame} text={t("home.streak", { n: stats.streak })} /> : null}
       </Row>
-      <View style={{ height: 10, backgroundColor: c.line, borderRadius: radius.pill, overflow: "hidden" }}
+      <View style={{ height: 12, backgroundColor: c.line, borderRadius: radius.pill, overflow: "hidden" }}
         accessibilityRole="progressbar" accessibilityValue={{ min: 0, max: 100, now: Math.round(levelPct) }}>
-        <View style={{ height: "100%", width: `${levelPct}%`, backgroundColor: c.kidYellow }} />
+        <View style={{ height: "100%", width: `${levelPct}%`, backgroundColor: c.accent, borderRadius: radius.pill }} />
       </View>
 
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 12 }}>
         {GAME_LIST.map((g, i) => (
           <Pressable key={g} onPress={() => router.push({ pathname: "/kids/[game]", params: { game: g } })} accessibilityRole="button"
             accessibilityLabel={`${t(`games.${g}`)}. ${t(`games.${g}Desc`)}`}
-            style={({ pressed }) => ({ flexBasis: "46%", flexGrow: 1, minHeight: touch.kid * 2, borderRadius: radius.lg, padding: 14,
-              backgroundColor: c[COLORS[i]], opacity: pressed ? 0.85 : 1, gap: 4, justifyContent: "space-between" })}>
-            {(() => { const I = ICONS[i]; return I === "ሀ" ? <Text style={{ fontSize: 34, color: tileInk(COLORS[i]), fontFamily: fonts.geez }}>ሀ</Text> : <I color={tileInk(COLORS[i])} size={34} />; })()}
+            style={({ pressed }) => ({ flexBasis: "46%", flexGrow: 1, minHeight: touch.kid * 2, borderRadius: radius.lg, padding: 16,
+              backgroundColor: c[COLORS[i]], opacity: pressed ? 0.85 : 1, gap: 6, justifyContent: "space-between",
+              shadowColor: "#000", shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.12, shadowRadius: 6, elevation: 3 })}>
+            {(() => { const I = ICONS[i]; return I === "ሀ" ? <Text style={{ fontSize: 36, color: tileInk(COLORS[i]), fontFamily: fonts.geez }}>ሀ</Text> : <I color={tileInk(COLORS[i])} size={36} />; })()}
             <Text style={{ fontSize: size.geez, color: tileInk(COLORS[i]), fontFamily: fonts.uiBold }}>{t(`games.${g}`)}</Text>
-            <Text style={{ fontSize: size.caption, color: tileInk(COLORS[i]), fontFamily: fonts.ui }}>{t(`games.${g}Desc`)}</Text>
+            <Text style={{ fontSize: size.caption + 1, color: tileInk(COLORS[i]), fontFamily: fonts.ui, opacity: 0.95 }}>{t(`games.${g}Desc`)}</Text>
           </Pressable>
         ))}
       </View>

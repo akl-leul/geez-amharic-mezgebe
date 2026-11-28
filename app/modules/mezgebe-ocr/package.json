@@ -1,0 +1,7 @@
+{
+  "name": "mezgebe-ocr",
+  "version": "1.0.0",
+  "description": "High-performance offline Ge'ez & Amharic native OCR module for Mezgebe",
+  "main": "index.ts",
+  "types": "index.ts"
+}

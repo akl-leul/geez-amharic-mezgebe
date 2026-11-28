@@ -1,19 +1,18 @@
-import { router } from "expo-router";
+import { router, Stack } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useEffect, useState } from "react";
 import { TextInput } from "react-native";
-import { ConjugationTable } from "../../src/components/ConjugationTable";
-import { FidelChart } from "../../src/components/FidelChart";
-import { Button, Card, Chip, Geez, Row, Screen, Title } from "../../src/components/ui";
-import { getLexicon } from "../../src/db/content";
-import { isStrongEntry, searchKey, type LexEntry } from "../../src/engine";
-import { useT } from "../../src/i18n";
-import { useTheme } from "../../src/theme/tokens";
+import { ConjugationTable } from "../src/components/ConjugationTable";
+import { FidelChart } from "../src/components/FidelChart";
+import { Button, Card, Chip, Geez, Row, Screen, Title } from "../src/components/ui";
+import { getLexicon } from "../src/db/content";
+import { isStrongEntry, searchKey, type LexEntry } from "../src/engine";
+import { useT } from "../src/i18n";
+import { useTheme } from "../src/theme/tokens";
 
-/** The four GRAMMAR.md example verbs: Dillmann headwords for I,1 (two patterns), I,2, I,3. */
 const EXAMPLES = ["ቀተለ", "ገብረ", "ቀደሰ", "ባረከ"];
 
-/** ማጣቀሻ (Reference): the full fidel chart, the verb conjugator and links to reading and settings. */
+/** ማጣቀሻ (Reference): the full fidel chart, the verb conjugator and links to reading. */
 export default function Grammar() {
   const db = useSQLiteContext();
   const t = useT();
@@ -34,6 +33,7 @@ export default function Grammar() {
 
   return (
     <Screen>
+      <Stack.Screen options={{ title: t("reference.title") }} />
       <Card>
         <Title>{t("grammar.conjugator")}</Title>
         <Row wrap>{EXAMPLES.map((e) => <Chip key={e} geez text={e} active={sel?.headword === e}
@@ -55,7 +55,6 @@ export default function Grammar() {
         <Title>{t("reference.title")}</Title>
         <Button kind="ghost" title={t("reference.psalms")} onPress={() => router.push("/psalms/1")} />
         <Button kind="ghost" title={t("reference.lists")} onPress={() => router.push("/lists")} />
-        <Button kind="ghost" title={t("reference.settings")} onPress={() => router.push("/settings")} />
         <Button kind="ghost" title={t("about.open")} onPress={() => router.push("/about")} />
         <Button kind="ghost" title={t("reference.parent")} onPress={() => router.push("/parent")} />
       </Card>

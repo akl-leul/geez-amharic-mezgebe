@@ -1,6 +1,6 @@
 /** The seven games of the kids' area (Phase 4). */
 import { useFeedback } from "../feedback/feedback";
-import { RotateCcw } from "lucide-react-native";
+import { RotateCcw, Timer } from "lucide-react-native";
 import { useSQLiteContext, type SQLiteDatabase } from "expo-sqlite";
 import { useCallback, useEffect, useState } from "react";
 import { PanResponder, Pressable, Text, View } from "react-native";
@@ -203,7 +203,10 @@ export function QuizGame() {
   const over = r.done || time === 0;
   return (
     <GameShell game="quiz" step={r.step} total={total} mood={r.mood} combo={r.combo} say={r.say} done={over} score={r.score}>
-      <Body style={{ textAlign: "center" }}>{`⏱ ${t("games.timeLeft")}: ${time}s`}</Body>
+      <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}>
+        <Timer size={16} color="#718096" />
+        <Body style={{ textAlign: "center" }}>{`${t("games.timeLeft")}: ${time}s`}</Body>
+      </View>
       {q ? (
         <>
           <Title style={{ textAlign: "center" }}>{q.title}</Title>

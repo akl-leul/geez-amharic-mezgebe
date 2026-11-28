@@ -1,0 +1,10 @@
+{
+  "name": "mezgebe-ocr",
+  "platforms": ["android", "ios", "web"],
+  "android": {
+    "package": "com.habil.mezgebeocr"
+  },
+  "ios": {
+    "modules": ["MezgebeOcrModule"]
+  }
+}

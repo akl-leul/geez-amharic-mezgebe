@@ -19,11 +19,11 @@ export const unstable_settings = { anchor: "(tabs)" };
 SplashScreen.preventAutoHideAsync();
 
 /** Bump with every shipped content DB, so the bundled copy replaces the one already on the device. */
-const CONTENT_DB = "mezgebe-1.7.2.db";
+const CONTENT_DB = "mezgebe-2.0.0.db";
 /** Earlier content DBs: deleted at start-up so old copies (40–70 MB each) do not fill the device. Add the old name
  *  here whenever CONTENT_DB is bumped. */
 const OLD_CONTENT_DBS = ["mezgebe-1.0.0.db", "mezgebe-1.1.0.db", "mezgebe-1.2.0.db", "mezgebe-1.3.0.db", "mezgebe-1.3.1.db",
-  "mezgebe-1.3.2.db", "mezgebe-1.4.0.db", "mezgebe-1.4.1.db", "mezgebe-1.5.0.db", "mezgebe-1.5.1.db", "mezgebe-1.6.0.db", "mezgebe-1.7.0.db", "mezgebe-1.7.1.db"];
+  "mezgebe-1.3.2.db", "mezgebe-1.4.0.db", "mezgebe-1.4.1.db", "mezgebe-1.5.0.db", "mezgebe-1.5.1.db", "mezgebe-1.6.0.db", "mezgebe-1.7.0.db", "mezgebe-1.7.1.db", "mezgebe-1.7.2.db"];
 
 async function removeOldContentDbs() {
   for (const name of OLD_CONTENT_DBS) {
@@ -41,8 +41,18 @@ async function ensureContentDb(log: (m: string) => void = () => undefined) {
     const db = await openDatabaseAsync(CONTENT_DB);
     const ok = await db.getFirstAsync("SELECT 1 AS x FROM lemmas LIMIT 1").then(() => true, () => false);
     await db.closeAsync();
-    if (ok) { log("dictionary already on the device"); return; }
+    if (ok) {
+      log("dictionary already on the device");
+      // Clean up old DBs in background without delaying startup
+      setTimeout(() => {
+        void removeOldContentDbs();
+      }, 1000);
+      return;
+    }
   } catch { /* fall through and re-import */ }
+
+  // Clean old DBs before importing the big one
+  await removeOldContentDbs();
   try { await deleteDatabaseAsync(CONTENT_DB); } catch { /* nothing to delete */ }
   log("copying the dictionary onto the device (first start)");
   await importDatabaseFromAssetAsync(CONTENT_DB, { assetId: CONTENT_ASSET, forceOverwrite: true });
@@ -56,18 +66,16 @@ export default function RootLayout() {
   const [startup, setStartup] = useState<Startup>("preparing");
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    // free the space of old content DBs, make sure the dictionary is copied in, then open the learner's own DB.
-    // Each step is logged (visible in the dev server log) and a failure is shown on screen instead of a frozen splash.
+    // Check dictionary and open user DB concurrently for maximum speed
     let alive = true;
     const t0 = Date.now();
     const log = (m: string) => console.log(`[startup ${Date.now() - t0} ms] ${m}`);
     (async () => {
-      log("removing old dictionary copies");
-      await removeOldContentDbs();
-      log("checking the dictionary");
-      await ensureContentDb(log);
-      log("opening the learner database");
-      await userDb();
+      log("starting initialization");
+      await Promise.all([
+        ensureContentDb(log),
+        userDb(),
+      ]);
       log("ready");
       if (alive) setStartup("ready");
     })().catch((e: unknown) => {
@@ -126,10 +134,12 @@ function Nav() {
     <ThemeProvider value={{ ...base, colors: { ...base.colors, background: c.bg, card: c.surface, text: c.ink, primary: c.accent, border: c.line } }}>
       <Stack screenOptions={{ headerTitleStyle: { fontFamily: fonts.uiBold }, headerBackTitle: t("common.back") }}>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="welcome" options={{ headerShown: false, gestureEnabled: false }} />
         <Stack.Screen name="learn/[slug]" options={{ title: "" }} />
         <Stack.Screen name="word/[id]" options={{ title: "" }} />
         <Stack.Screen name="psalms/[n]" options={{ title: t("reader.title") }} />
         <Stack.Screen name="settings" options={{ title: t("settings.title") }} />
+        <Stack.Screen name="grammar" options={{ title: t("reference.title") }} />
         <Stack.Screen name="lists" options={{ title: t("lists.title") }} />
         <Stack.Screen name="kids/[game]" options={{ title: "" }} />
         <Stack.Screen name="parent" options={{ title: t("parent.title") }} />

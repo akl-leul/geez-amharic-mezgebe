@@ -2,7 +2,8 @@ import { Camera } from "lucide-react-native";
 import { router, useLocalSearchParams } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useEffect, useMemo, useState } from "react";
-import { Pressable, Text, TextInput } from "react-native";
+import { Pressable, Text, TextInput, View } from "react-native";
+import { Anbessie } from "../../src/components/Anbessie";
 import { FidelKeyboard } from "../../src/components/FidelKeyboard";
 import { Interlinear } from "../../src/components/Interlinear";
 import { Body, Button, Card, Geez, Label, Pill, Row, Screen } from "../../src/components/ui";
@@ -21,7 +22,7 @@ import { useTheme } from "../../src/theme/tokens";
 export default function Translate() {
   const db = useSQLiteContext();
   const t = useT();
-  const { c, fonts, size, radius } = useTheme();
+  const { c, fonts, size, radius, touch } = useTheme();
   // text handed over by the camera scan: fill the box and translate at once
   const { text: scanned } = useLocalSearchParams<{ text?: string }>();
   const [text, setText] = useState(scanned ?? "");
@@ -40,17 +41,24 @@ export default function Translate() {
     <Screen>
       <TextInput value={text} onChangeText={setText} multiline placeholder={t("translate.placeholder")} placeholderTextColor={c.muted}
         accessibilityLabel={t("translate.placeholder")}
-        style={{ minHeight: 110, borderRadius: radius.md, borderWidth: 1, borderColor: c.line, backgroundColor: c.surface, color: c.ink,
-          fontFamily: fonts.geez, fontSize: size.geez, padding: 12, textAlignVertical: "top" }} />
+        style={{ minHeight: 110, borderRadius: radius.lg, borderWidth: 1.5, borderColor: c.line, backgroundColor: c.surface, color: c.ink,
+          fontFamily: fonts.geez, fontSize: size.geez, padding: 14, textAlignVertical: "top" }} />
       <Row wrap>
-        <Button title={t("translate.translate")} onPress={() => setSubmitted(text)} disabled={!text.trim() || !lex} />
+        <Button kid title={t("translate.translate")} onPress={() => setSubmitted(text)} disabled={!text.trim() || !lex} />
         <Pressable onPress={() => setKb(!kb)} accessibilityRole="button" accessibilityLabel={t("common.keyboard")}
-          style={{ minHeight: 48, paddingHorizontal: 14, borderRadius: radius.md, justifyContent: "center", backgroundColor: kb ? c.accent : c.accentSoft }}>
+          style={{ minHeight: touch.kid, paddingHorizontal: 16, borderRadius: radius.pill, justifyContent: "center",
+            backgroundColor: kb ? c.accent : c.accentSoft, borderWidth: 1.5, borderColor: c.accent }}>
           <Text style={{ fontFamily: fonts.geez, fontSize: 20, color: kb ? c.onAccent : c.accent }}>ሀ ፊደል</Text>
         </Pressable>
-        <Button kind="ghost" icon={Camera} title={t("translate.scan")} onPress={() => router.push("/scan")} />
+        <Button kid kind="ghost" icon={Camera} title={t("translate.scan")} onPress={() => router.push("/scan")} />
       </Row>
       {kb ? <FidelKeyboard onKey={(s) => setText(text + s)} onBackspace={() => setText(Array.from(text).slice(0, -1).join(""))} /> : null}
+
+      {!submitted ? (
+        <View style={{ alignItems: "center", paddingVertical: 24 }}>
+          <Anbessie size={135} mood="wave" say="ግዕዝ ጻፍ ወይም በካሜራ አንብብ!" />
+        </View>
+      ) : null}
 
       {submitted && match ? (
         <Card>

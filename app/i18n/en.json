@@ -11,7 +11,8 @@
     "games": "Games",
     "learn": "Learn",
     "reference": "Reference",
-    "practice": "Practice"
+    "practice": "Practice",
+    "settings": "Settings"
   },
   "common": {
     "loading": "Loading…",
@@ -498,5 +499,50 @@
     "nonCommercialTitle": "Free and non-commercial",
     "nonCommercial": "Some sources allow only non-commercial use, so Habil is always free, with no payments and no ads.",
     "open": "About Habil, sources and privacy"
+  },
+  "welcome": {
+    "skip": "Skip",
+    "getStarted": "Get Started",
+    "startJourney": "Start your journey",
+    "replayWelcome": "Welcome tutorial",
+    "replayDesc": "Review the 5-page introduction to Habil",
+    "page1": {
+      "say": "Hello! I'm Anbessie!",
+      "title": "Welcome to Habil",
+      "subtitle": "Your complete companion for discovering and learning the ancient Ge'ez language.",
+      "chooseLanguage": "Select your language:"
+    },
+    "page2": {
+      "say": "Let's learn the fidel together!",
+      "title": "Learn Step-by-Step",
+      "subtitle": "Master the fidel script and vocabulary through bite-sized lessons, audio pronunciations, and smart flashcards.",
+      "badge1": "26+ Structured Units",
+      "badge2": "Audio Pronunciation",
+      "badge3": "Spaced Repetition"
+    },
+    "page3": {
+      "say": "10,000+ words at your fingertips!",
+      "title": "Rich Dictionary & Grammar",
+      "subtitle": "Explore classical lexicons with instant root-stem analyses, verb conjugations, and offline search.",
+      "badge1": "Dillmann & Traditional",
+      "badge2": "Verb Paradigms",
+      "badge3": "Fidel Keyboard"
+    },
+    "page4": {
+      "say": "Read ancient sacred scriptures!",
+      "title": "Sacred Texts & Psalms",
+      "subtitle": "Read the Psalms (Dawit) with verse-by-verse interlinear Amharic and English translations.",
+      "badge1": "Interlinear Reader",
+      "badge2": "151 Psalms",
+      "badge3": "Word-by-Word Breakdown"
+    },
+    "page5": {
+      "say": "Ready? Let's begin!",
+      "title": "Play, Practice & Level Up",
+      "subtitle": "Test your knowledge with fun games, maintain your daily streak, and unlock cool outfits for Anbessie!",
+      "badge1": "Fidel Matching Games",
+      "badge2": "Daily Streaks & XP",
+      "badge3": "Mascot Rewards"
+    }
   }
 }

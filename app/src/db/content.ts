@@ -74,6 +74,15 @@ export async function searchLemmas(db: SQLiteDatabase, q: string, limit = 40): P
   return db.getAllAsync<LemmaRow>(`SELECT ${LEMMA_COLS} FROM lemmas l WHERE l.id IN (${ids.map(() => "?").join(",")})`, ids);
 }
 
+/** Default list of words to show when opening the dictionary without a query. */
+export async function defaultLemmas(db: SQLiteDatabase, limit = 50): Promise<LemmaRow[]> {
+  return db.getAllAsync<LemmaRow>(
+    `SELECT ${LEMMA_COLS} FROM lemmas l
+     ORDER BY (l.kid_meaning_am IS NOT NULL) DESC, l.frequency DESC, l.id ASC LIMIT ?`,
+    [limit]
+  );
+}
+
 let latIdx: [string, number][] | null = null;
 function latinIndex(lex: Lexicon): [string, number][] {
   if (!latIdx) latIdx = lex.entries.map((e) => [searchKeyLatin(transliterate(e.headword)), e.id] as [string, number])

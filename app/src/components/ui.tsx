@@ -7,12 +7,22 @@ import { transliterate } from "../engine";
 import { useSettings } from "../store/settings";
 import { useTheme } from "../theme/tokens";
 
-export function Screen({ children, scroll = true, style }: { children: ReactNode; scroll?: boolean; style?: StyleProp<ViewStyle> }) {
+export function Screen({ children, scroll = true, style, edges = ["top", "left", "right"] }: {
+  children: ReactNode;
+  scroll?: boolean;
+  style?: StyleProp<ViewStyle>;
+  edges?: readonly ("top" | "right" | "bottom" | "left")[];
+}) {
   const { c, space } = useTheme();
-  const body = <View style={[{ padding: space.lg, gap: space.lg }, style]}>{children}</View>;
   return (
-    <SafeAreaView edges={["left", "right"]} style={{ flex: 1, backgroundColor: c.bg }}>
-      {scroll ? <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 48 }}>{body}</ScrollView> : body}
+    <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: c.bg }}>
+      {scroll ? (
+        <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: 48 }}>
+          <View style={[{ padding: space.lg, gap: space.lg }, style]}>{children}</View>
+        </ScrollView>
+      ) : (
+        <View style={[{ flex: 1, padding: space.lg, gap: space.lg }, style]}>{children}</View>
+      )}
     </SafeAreaView>
   );
 }
@@ -70,9 +80,11 @@ export function Button({ title, onPress, kind = "primary", disabled, kid, style,
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel ?? title} disabled={disabled} onPress={onPress}
       style={({ pressed }) => [{
-        minHeight: kid ? touch.kid : touch.min, paddingHorizontal: 18, borderRadius: radius.md, backgroundColor: bg,
-        alignItems: "center", justifyContent: "center", opacity: disabled ? 0.45 : pressed ? 0.8 : 1,
-        borderWidth: kind === "ghost" ? 1 : 0, borderColor: c.accent, flexDirection: "row", gap: 8,
+        minHeight: kid ? touch.kid : touch.min, paddingHorizontal: 20, borderRadius: radius.pill, backgroundColor: bg,
+        alignItems: "center", justifyContent: "center", opacity: disabled ? 0.45 : pressed ? 0.82 : 1,
+        borderWidth: kind === "ghost" ? 1.5 : 0, borderColor: c.accent, flexDirection: "row", gap: 8,
+        shadowColor: kind === "primary" || kind === "ok" ? bg : "transparent",
+        shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.15, shadowRadius: 4, elevation: kind === "ghost" ? 0 : 2,
       }, style]}>
       {I ? <I color={fg} size={kid ? 22 : 18} /> : null}
       {title ? <Text style={{ color: fg, fontFamily: fonts.uiBold, fontSize: kid ? size.geez : size.body }}>{title}</Text> : null}
@@ -85,23 +97,32 @@ export function Chip({ text, onPress, active, geez, icon: I }: { text: string; o
   const { c, radius, fonts, size } = useTheme();
   return (
     <Pressable accessibilityRole={onPress ? "button" : undefined} onPress={onPress}
-      style={{ minHeight: 40, justifyContent: "center", paddingHorizontal: 12, borderRadius: radius.pill,
-        backgroundColor: active ? c.accent : c.accentSoft, flexDirection: "row", alignItems: "center", gap: 6 }}>
+      style={({ pressed }) => [{ minHeight: 40, justifyContent: "center", paddingHorizontal: 14, borderRadius: radius.pill,
+        backgroundColor: active ? c.accent : c.accentSoft, flexDirection: "row", alignItems: "center", gap: 6,
+        borderWidth: 1, borderColor: active ? c.accent : c.line, opacity: pressed ? 0.8 : 1 }]}>
       {I ? <I color={active ? c.onAccent : c.accent} size={16} /> : null}
-      <Text style={{ color: active ? c.onAccent : c.accent, fontFamily: geez ? fonts.geez : fonts.ui, fontSize: geez ? size.geez - 2 : size.body }}>{text}</Text>
+      <Text style={{ color: active ? c.onAccent : c.ink, fontFamily: geez ? fonts.geez : fonts.uiBold, fontSize: geez ? size.geez - 2 : size.body - 1 }}>{text}</Text>
     </Pressable>
   );
 }
 
-export function Pill({ text, tone = "warn", icon: I }: { text: string; tone?: "warn" | "ok" | "accent"; icon?: Icon }) {
+export function Pill({ text, tone = "warn", icon: I }: { text: string; tone?: "warn" | "ok" | "accent" | "blue" | "pink" | "purple" | "gold"; icon?: Icon }) {
   const { c, radius, size, fonts } = useTheme();
-  const bg = { warn: c.warnSoft, ok: c.okSoft, accent: c.accentSoft }[tone];
-  const fg = { warn: c.warn, ok: c.ok, accent: c.accent }[tone];
+  const colors: Record<string, { bg: string; fg: string }> = {
+    warn: { bg: c.warnSoft, fg: c.warn },
+    ok: { bg: c.okSoft, fg: c.ok },
+    accent: { bg: c.accentSoft, fg: c.accent },
+    blue: { bg: "#EBF5FF", fg: c.kidBlue },
+    pink: { bg: "#FDF2F8", fg: c.kidPink },
+    purple: { bg: "#FAF5FF", fg: c.kidPurple },
+    gold: { bg: "#FEF9C3", fg: "#B45309" },
+  };
+  const { bg, fg } = colors[tone] ?? colors.warn;
   return (
-    <View style={{ alignSelf: "flex-start", backgroundColor: bg, borderRadius: radius.pill, paddingHorizontal: 8, paddingVertical: 2,
-      flexDirection: "row", alignItems: "center", gap: 4 }}>
+    <View style={{ alignSelf: "flex-start", backgroundColor: bg, borderRadius: radius.pill, paddingHorizontal: 10, paddingVertical: 4,
+      flexDirection: "row", alignItems: "center", gap: 5, borderWidth: 1, borderColor: `${fg}30` }}>
       {I ? <I color={fg} size={13} /> : null}
-      <Text style={{ color: fg, fontSize: size.caption, fontFamily: fonts.ui }}>{text}</Text>
+      <Text style={{ color: fg, fontSize: size.caption, fontFamily: fonts.uiBold }}>{text}</Text>
     </View>
   );
 }

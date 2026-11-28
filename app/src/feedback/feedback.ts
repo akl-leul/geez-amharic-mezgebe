@@ -9,14 +9,15 @@ import { useCallback } from "react";
 import { translate } from "../i18n";
 import { useSettings } from "../store/settings";
 
-export type Reaction = "correct" | "combo" | "wrong" | "celebrate";
+export type Reaction = "correct" | "combo" | "wrong" | "celebrate" | "roar" | "laugh";
 
- 
 const SOURCES: Record<Reaction, number> = {
   correct: require("../../assets/sounds/correct.wav"),
   combo: require("../../assets/sounds/combo.wav"),
   wrong: require("../../assets/sounds/wrong.wav"),
   celebrate: require("../../assets/sounds/celebrate.wav"),
+  roar: require("../../assets/sounds/roar.wav"),
+  laugh: require("../../assets/sounds/laugh.wav"),
 };
  
 
@@ -42,6 +43,7 @@ function voices() {
 export async function hasAmharicVoice() { return !!(await voices()).am; }
 
 function say(kind: Reaction, uiLang: string) {
+  if (kind === "combo" || kind === "roar" || kind === "laugh") return;
   void voices().then((v) => {
     const lang = uiLang === "am" && v.am ? "am" : "en";
     const phrases = translate(lang as "am" | "en", `voice.${kind}`).split("|");

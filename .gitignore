@@ -12,9 +12,19 @@ __pycache__/
 app/node_modules/
 app/.expo/
 app/dist/
-
 # OS / editors
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+# Generated native projects (Continuous Native Generation)
+app/android/
+app/ios/
+# Built APKs
+dist/*.log
+dist/*.txt
+dist/*.zip
+# Native module build artifacts
+app/modules/*/android/build/
+app/modules/*/android/.gradle/
+.expo/

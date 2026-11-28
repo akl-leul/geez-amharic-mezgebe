@@ -12,14 +12,14 @@
  */
 import { Flame } from "lucide-react-native";
 import { useEffect, useState } from "react";
-import { Text, View } from "react-native";
+import { Pressable, Text, View } from "react-native";
 import Animated, {
   Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming,
 } from "react-native-reanimated";
 import Svg, { Circle, Ellipse, G, Path, Rect } from "react-native-svg";
 import { useTheme } from "../theme/tokens";
 
-export type Mood = "idle" | "happy" | "wave" | "cheer" | "celebrate" | "think" | "sad" | "sleep";
+export type Mood = "idle" | "happy" | "wave" | "cheer" | "celebrate" | "think" | "sad" | "sleep" | "roar" | "laugh";
 export type Outfit = "none" | "scarf" | "crown" | "book";
 export const OUTFITS: readonly { id: Outfit; level: number }[] = [
   { id: "none", level: 1 }, { id: "scarf", level: 2 }, { id: "crown", level: 4 }, { id: "book", level: 6 },
@@ -41,8 +41,8 @@ function manePath(cx: number, cy: number, rx: number, ry: number, spikes: number
   return d + " Z";
 }
 
-export function Anbessie({ size = 140, mood = "idle", outfit = "none", say, xp, combo }: {
-  size?: number; mood?: Mood | "happy"; outfit?: Outfit; say?: string; xp?: number; combo?: number;
+export function Anbessie({ size = 140, mood = "idle", outfit = "none", say, xp, combo, onPress }: {
+  size?: number; mood?: Mood | "happy"; outfit?: Outfit; say?: string; xp?: number; combo?: number; onPress?: () => void;
 }) {
   const { c, fonts, radius } = useTheme();
   const reduce = useReducedMotion();
@@ -79,8 +79,19 @@ export function Anbessie({ size = 140, mood = "idle", outfit = "none", say, xp, 
         arm.value = withRepeat(withSequence(withTiming(-22, { duration: 260 }), withTiming(12, { duration: 260 })), 4, true);
         head.value = withTiming(-4, ease);
         break;
-      case "happy":
-        jump.value = withRepeat(withSequence(withTiming(-6 * k, { duration: 300 }), withTiming(0, { duration: 300 })), 3);
+      case "roar":
+        // Stand tall, chest puffed up, head tilted back, loud cub roar
+        squash.value = withSequence(withTiming(0.88, { duration: 100 }), withSpring(1.15, { damping: 6 }), withSpring(1));
+        jump.value = withSequence(withTiming(0, { duration: 100 }), withSpring(-28 * k, { damping: 6 }), withSpring(0));
+        headY.value = withSequence(withTiming(-14, { duration: 180 }), withTiming(0, { duration: 400 }));
+        arm.value = withSequence(withTiming(-40, { duration: 180 }), withTiming(20, { duration: 250 }), withTiming(0));
+        break;
+      case "laugh":
+        // Joyful rhythmic chuckling bounce
+        squash.value = withRepeat(withSequence(withTiming(0.95, { duration: 90 }), withTiming(1.05, { duration: 90 })), 6, true);
+        jump.value = withRepeat(withSequence(withTiming(-10 * k, { duration: 110 }), withTiming(0, { duration: 110 })), 5, true);
+        head.value = withRepeat(withSequence(withTiming(8, { duration: 120 }), withTiming(-8, { duration: 120 })), 4, true);
+        arm.value = withRepeat(withSequence(withTiming(-18, { duration: 120 }), withTiming(10, { duration: 120 })), 4, true);
         break;
       case "cheer":
       case "celebrate":
@@ -118,11 +129,11 @@ export function Anbessie({ size = 140, mood = "idle", outfit = "none", say, xp, 
 
   const layer = { position: "absolute" as const, left: 0, top: 0, width: size, height: H };
   const svg = (children: React.ReactNode) => <Svg width={size} height={H} viewBox={`0 0 ${VB_W} ${VB_H}`}>{children}</Svg>;
-  const waving = mood === "wave" || mood === "cheer" || mood === "celebrate";
+  const waving = mood === "wave" || mood === "cheer" || mood === "celebrate" || mood === "roar" || mood === "laugh";
   const eyesClosed = mood === "sleep" || blinking;
-  const happyEyes = mood === "cheer" || mood === "celebrate" || mood === "happy";
+  const happyEyes = mood === "cheer" || mood === "celebrate" || mood === "happy" || mood === "laugh" || mood === "roar";
 
-  return (
+  const content = (
     <View style={{ alignItems: "center", gap: 6 }} accessibilityRole="image" accessibilityLabel="አንበሴ Anbessie">
       {say ? (
         <Animated.View style={[bubbleS, {
@@ -260,6 +271,16 @@ export function Anbessie({ size = 140, mood = "idle", outfit = "none", say, xp, 
       </View>
     </View>
   );
+
+  if (onPress) {
+    return (
+      <Pressable onPress={onPress} accessibilityRole="button" accessibilityLabel="Interact with Anbessie">
+        {content}
+      </Pressable>
+    );
+  }
+
+  return content;
 }
 
 /** Three dots rising beside the head, one after another. */
