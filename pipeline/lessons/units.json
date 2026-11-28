@@ -1,0 +1,874 @@
+{
+  "_about": "The Ge'ez course outline: parts and units. Lessons (uNNN-lM-*.md) name their unit number. Draft for the owner's review (2026-11-28). Order follows the classical grammars (Dillmann; the church ሰዋስው tradition): script → nouns → particles → strong verb → weak verbs → derived stems → syntax → vocabulary → reading.",
+  "parts": [
+    {
+      "part": 1,
+      "title_am": "ፊደልና ንባብ",
+      "title_en": "Script and reading"
+    },
+    {
+      "part": 2,
+      "title_am": "ስም",
+      "title_en": "Nouns"
+    },
+    {
+      "part": 3,
+      "title_am": "ተውላጠ ስምና መስተዋድድ",
+      "title_en": "Pronouns and particles"
+    },
+    {
+      "part": 4,
+      "title_am": "ግስ፦ ጽኑዕ ግስ",
+      "title_en": "The strong verb"
+    },
+    {
+      "part": 5,
+      "title_am": "ግስ፦ ድኩማን ግሶች",
+      "title_en": "Weak verbs"
+    },
+    {
+      "part": 6,
+      "title_am": "የግስ ዘሮች (ቤቶች)",
+      "title_en": "Derived stems"
+    },
+    {
+      "part": 7,
+      "title_am": "አገባብ (ዓረፍተ ነገር)",
+      "title_en": "Syntax"
+    },
+    {
+      "part": 8,
+      "title_am": "ቃላት በርእስ",
+      "title_en": "Vocabulary by theme"
+    },
+    {
+      "part": 9,
+      "title_am": "ንባብ፦ መዝሙረ ዳዊት",
+      "title_en": "Reading: the Psalms"
+    }
+  ],
+  "units": [
+    {
+      "unit": 1,
+      "part": 1,
+      "title_am": "የግዕዝ ፊደል",
+      "title_en": "The Ge'ez alphabet"
+    },
+    {
+      "unit": 2,
+      "part": 1,
+      "title_am": "ፊደላት ፩፦ ሀ እስከ ሰ",
+      "title_en": "Letters 1: ሀ to ሰ"
+    },
+    {
+      "unit": 3,
+      "part": 1,
+      "title_am": "ፊደላት ፪፦ ቀ እስከ ከ",
+      "title_en": "Letters 2: ቀ to ከ"
+    },
+    {
+      "unit": 4,
+      "part": 1,
+      "title_am": "ፊደላት ፫፦ ወ እስከ ጠ",
+      "title_en": "Letters 3: ወ to ጠ"
+    },
+    {
+      "unit": 5,
+      "part": 1,
+      "title_am": "ፊደላት ፬፦ ጰ እስከ ፐ",
+      "title_en": "Letters 4: ጰ to ፐ"
+    },
+    {
+      "unit": 6,
+      "part": 1,
+      "title_am": "ሰባቱ ቤቶች",
+      "title_en": "The seven vowel orders"
+    },
+    {
+      "unit": 7,
+      "part": 1,
+      "title_am": "ዲቃላ ፊደላት (ቈ ኰ ጐ ኈ)",
+      "title_en": "Labiovelars"
+    },
+    {
+      "unit": 8,
+      "part": 1,
+      "title_am": "ተመሳሳይ ድምፅ ያላቸው ፊደላት",
+      "title_en": "Letters that sound alike"
+    },
+    {
+      "unit": 9,
+      "part": 1,
+      "title_am": "ሳድስና ንባብ",
+      "title_en": "The sixth order and reading"
+    },
+    {
+      "unit": 10,
+      "part": 1,
+      "title_am": "የግዕዝ ቍጥሮች ፩–፻",
+      "title_en": "Numerals 1–100"
+    },
+    {
+      "unit": 11,
+      "part": 1,
+      "title_am": "ትልልቅ ቍጥሮች",
+      "title_en": "Large numerals"
+    },
+    {
+      "unit": 12,
+      "part": 1,
+      "title_am": "ሥርዓተ ነጥብ",
+      "title_en": "Punctuation"
+    },
+    {
+      "unit": 13,
+      "part": 1,
+      "title_am": "የመጀመሪያ ቃላት",
+      "title_en": "First words"
+    },
+    {
+      "unit": 14,
+      "part": 1,
+      "title_am": "ቃላትን በላቲን ፊደል መጻፍ",
+      "title_en": "Transliteration"
+    },
+    {
+      "unit": 15,
+      "part": 2,
+      "title_am": "ስም ምንድን ነው?",
+      "title_en": "What is a noun?"
+    },
+    {
+      "unit": 16,
+      "part": 2,
+      "title_am": "ጾታ፦ ተባዕታይና አንስታይ",
+      "title_en": "Gender"
+    },
+    {
+      "unit": 17,
+      "part": 2,
+      "title_am": "ብዙ ቍጥር ፩፦ በቅጥያ",
+      "title_en": "Plural 1: suffix plurals"
+    },
+    {
+      "unit": 18,
+      "part": 2,
+      "title_am": "ብዙ ቍጥር ፪፦ ውስጣዊ ለውጥ",
+      "title_en": "Plural 2: broken plurals"
+    },
+    {
+      "unit": 19,
+      "part": 2,
+      "title_am": "ብዙ ቍጥር ፫፦ ልምምድ ከመዝገበ ቃላት",
+      "title_en": "Plural 3: practice from the dictionary"
+    },
+    {
+      "unit": 20,
+      "part": 2,
+      "title_am": "ተሳቢ ስም",
+      "title_en": "The accusative"
+    },
+    {
+      "unit": 21,
+      "part": 2,
+      "title_am": "ዘርፍ (ቃለ እግዚአብሔር)",
+      "title_en": "The construct state"
+    },
+    {
+      "unit": 22,
+      "part": 2,
+      "title_am": "ባለቤትነት በዘ፣ በእንተ፣ በእለ",
+      "title_en": "Possession with ዘ, እንተ, እለ"
+    },
+    {
+      "unit": 23,
+      "part": 2,
+      "title_am": "ቅጽል",
+      "title_en": "Adjectives"
+    },
+    {
+      "unit": 24,
+      "part": 2,
+      "title_am": "ቅጽልና ስም መስማማት",
+      "title_en": "Adjective agreement"
+    },
+    {
+      "unit": 25,
+      "part": 2,
+      "title_am": "የስም ዝርያዎች፦ መ- ስሞች",
+      "title_en": "Derived nouns with መ-"
+    },
+    {
+      "unit": 26,
+      "part": 2,
+      "title_am": "የስም ዝርያዎች፦ -ዊ፣ -ት",
+      "title_en": "Derived nouns: -awi, -t"
+    },
+    {
+      "unit": 27,
+      "part": 2,
+      "title_am": "ስመ ሰብእና ስመ ብሔር",
+      "title_en": "Names of people and places"
+    },
+    {
+      "unit": 28,
+      "part": 2,
+      "title_am": "የሥር ቤተሰብ",
+      "title_en": "Root families"
+    },
+    {
+      "unit": 29,
+      "part": 3,
+      "title_am": "ተውላጠ ስም ፩፦ አነ፣ አንተ፣ ውእቱ",
+      "title_en": "Pronouns 1: singular"
+    },
+    {
+      "unit": 30,
+      "part": 3,
+      "title_am": "ተውላጠ ስም ፪፦ ንሕነ፣ አንትሙ፣ ውእቶሙ",
+      "title_en": "Pronouns 2: plural"
+    },
+    {
+      "unit": 31,
+      "part": 3,
+      "title_am": "ባለቤትነት ፩፦ ቤትየ፣ ቤትከ",
+      "title_en": "Possessive suffixes 1"
+    },
+    {
+      "unit": 32,
+      "part": 3,
+      "title_am": "ባለቤትነት ፪፦ በብዙ ቍጥር",
+      "title_en": "Possessive suffixes 2: plural"
+    },
+    {
+      "unit": 33,
+      "part": 3,
+      "title_am": "አመልካች ተውላጠ ስም",
+      "title_en": "Demonstratives"
+    },
+    {
+      "unit": 34,
+      "part": 3,
+      "title_am": "መጠይቅ ቃላት",
+      "title_en": "Question words"
+    },
+    {
+      "unit": 35,
+      "part": 3,
+      "title_am": "ወ- እና ሌሎች መስተጻምር",
+      "title_en": "ወ- and other conjunctions"
+    },
+    {
+      "unit": 36,
+      "part": 3,
+      "title_am": "መስተዋድድ ፩፦ ለ-፣ በ-፣ እም-",
+      "title_en": "Prepositions 1: ለ, በ, እም"
+    },
+    {
+      "unit": 37,
+      "part": 3,
+      "title_am": "መስተዋድድ ፪፦ ውስተ፣ ላዕለ፣ ታሕተ",
+      "title_en": "Prepositions 2: place"
+    },
+    {
+      "unit": 38,
+      "part": 3,
+      "title_am": "መስተዋድድ ፫፦ ቅድመ፣ ድኅረ፣ እስከ",
+      "title_en": "Prepositions 3: time"
+    },
+    {
+      "unit": 39,
+      "part": 3,
+      "title_am": "መስተዋድድ ፬፦ ኀበ፣ ምስለ፣ እንበለ",
+      "title_en": "Prepositions 4: with, without"
+    },
+    {
+      "unit": 40,
+      "part": 3,
+      "title_am": "መስተዋድድ ከቅጥያ ጋር (ሊተ፣ ብየ)",
+      "title_en": "Prepositions with suffixes"
+    },
+    {
+      "unit": 41,
+      "part": 3,
+      "title_am": "ቦ፣ አልቦ፣ ሀሎ",
+      "title_en": "There is, there is not"
+    },
+    {
+      "unit": 42,
+      "part": 3,
+      "title_am": "አሉታ፦ ኢ-፣ አኮ",
+      "title_en": "Negation"
+    },
+    {
+      "unit": 43,
+      "part": 3,
+      "title_am": "ቀጽላት፦ -ሰ፣ -ሂ፣ -ኑ",
+      "title_en": "Enclitics"
+    },
+    {
+      "unit": 44,
+      "part": 3,
+      "title_am": "ተውሳከ ግስ",
+      "title_en": "Adverbs"
+    },
+    {
+      "unit": 45,
+      "part": 3,
+      "title_am": "ቍጥርና ስም",
+      "title_en": "Numbers with nouns"
+    },
+    {
+      "unit": 46,
+      "part": 3,
+      "title_am": "መደበኛ ቍጥሮች (ቀዳማዊ፣ ዳግማዊ)",
+      "title_en": "Ordinal numbers"
+    },
+    {
+      "unit": 47,
+      "part": 4,
+      "title_am": "ግስና ሥር",
+      "title_en": "Verbs and roots"
+    },
+    {
+      "unit": 48,
+      "part": 4,
+      "title_am": "ቀዳማይ ፩፦ ቀተለ፣ ቀተልኩ",
+      "title_en": "Perfect 1: singular"
+    },
+    {
+      "unit": 49,
+      "part": 4,
+      "title_am": "ቀዳማይ ፪፦ ቀተልነ፣ ቀተሉ",
+      "title_en": "Perfect 2: plural"
+    },
+    {
+      "unit": 50,
+      "part": 4,
+      "title_am": "ቀዳማይ ፫፦ ገብረ ዓይነት",
+      "title_en": "Perfect 3: the ገብረ type"
+    },
+    {
+      "unit": 51,
+      "part": 4,
+      "title_am": "ተሳቢ ቅጥያ ፩",
+      "title_en": "Object suffixes 1"
+    },
+    {
+      "unit": 52,
+      "part": 4,
+      "title_am": "ተሳቢ ቅጥያ ፪",
+      "title_en": "Object suffixes 2"
+    },
+    {
+      "unit": 53,
+      "part": 4,
+      "title_am": "ካልዓይ ፩፦ ይቀትል",
+      "title_en": "Imperfect 1"
+    },
+    {
+      "unit": 54,
+      "part": 4,
+      "title_am": "ካልዓይ ፪፦ ሁሉም መደብ",
+      "title_en": "Imperfect 2: all persons"
+    },
+    {
+      "unit": 55,
+      "part": 4,
+      "title_am": "ሣልሳይ (ይቅትል)",
+      "title_en": "The jussive"
+    },
+    {
+      "unit": 56,
+      "part": 4,
+      "title_am": "ትእዛዝ (ቅትል!)",
+      "title_en": "The imperative"
+    },
+    {
+      "unit": 57,
+      "part": 4,
+      "title_am": "ክልከላ (ኢትቅትል)",
+      "title_en": "Prohibition"
+    },
+    {
+      "unit": 58,
+      "part": 4,
+      "title_am": "ቦዝ አንቀጽ (ቀቲሎ)",
+      "title_en": "The gerund"
+    },
+    {
+      "unit": 59,
+      "part": 4,
+      "title_am": "ዘንድ (ቀቲል)",
+      "title_en": "The infinitive"
+    },
+    {
+      "unit": 60,
+      "part": 4,
+      "title_am": "ባለቤት ስምና ተገብሮ ቅጽል",
+      "title_en": "Participles"
+    },
+    {
+      "unit": 61,
+      "part": 4,
+      "title_am": "ጽኑዕ ግስ፦ ክለሳ",
+      "title_en": "Strong verb: review"
+    },
+    {
+      "unit": 62,
+      "part": 5,
+      "title_am": "ድኩማን ግሶች ምንድን ናቸው?",
+      "title_en": "What makes a verb weak"
+    },
+    {
+      "unit": 63,
+      "part": 5,
+      "title_am": "ጕሮሮ ፊደል በመጀመሪያ (አመነ)",
+      "title_en": "First-guttural verbs"
+    },
+    {
+      "unit": 64,
+      "part": 5,
+      "title_am": "ጕሮሮ ፊደል በመካከል (ሰአለ)",
+      "title_en": "Second-guttural verbs"
+    },
+    {
+      "unit": 65,
+      "part": 5,
+      "title_am": "ጕሮሮ ፊደል በመጨረሻ (ሰምዐ)",
+      "title_en": "Third-guttural verbs"
+    },
+    {
+      "unit": 66,
+      "part": 5,
+      "title_am": "ወ በመጀመሪያ (ወለደ፣ ይለድ)",
+      "title_en": "First-ወ verbs"
+    },
+    {
+      "unit": 67,
+      "part": 5,
+      "title_am": "ወ በመካከል (ቆመ፣ ይቀውም)",
+      "title_en": "Hollow verbs with ወ"
+    },
+    {
+      "unit": 68,
+      "part": 5,
+      "title_am": "የ በመካከል (ሤመ)",
+      "title_en": "Hollow verbs with የ"
+    },
+    {
+      "unit": 69,
+      "part": 5,
+      "title_am": "ወ/የ በመጨረሻ (ሰተየ)",
+      "title_en": "Final-ወ/የ verbs"
+    },
+    {
+      "unit": 70,
+      "part": 5,
+      "title_am": "ልዩ ግሶች ፩፦ ብህለ (አለ)",
+      "title_en": "Irregular 1: ብህለ 'say'"
+    },
+    {
+      "unit": 71,
+      "part": 5,
+      "title_am": "ልዩ ግሶች ፪፦ ሀለወ (ነበረ፣ አለ)",
+      "title_en": "Irregular 2: ሀለወ 'be'"
+    },
+    {
+      "unit": 72,
+      "part": 5,
+      "title_am": "ልዩ ግሶች ፫፦ ቦአ፣ ሖረ",
+      "title_en": "Irregular 3: ቦአ, ሖረ"
+    },
+    {
+      "unit": 73,
+      "part": 5,
+      "title_am": "ልዩ ግሶች ፬፦ ወሀበ",
+      "title_en": "Irregular 4: ወሀበ"
+    },
+    {
+      "unit": 74,
+      "part": 5,
+      "title_am": "ባለ አራት ፊደል ሥር",
+      "title_en": "Four-radical verbs"
+    },
+    {
+      "unit": 75,
+      "part": 5,
+      "title_am": "ድኩማን ግሶች፦ ክለሳ",
+      "title_en": "Weak verbs: review"
+    },
+    {
+      "unit": 76,
+      "part": 6,
+      "title_am": "የግስ ቤቶች፦ መግቢያ",
+      "title_en": "Stems: introduction"
+    },
+    {
+      "unit": 77,
+      "part": 6,
+      "title_am": "ቀደሰ ዓይነት (ጠበቅ ያለ)",
+      "title_en": "The ቀደሰ type (I,2)"
+    },
+    {
+      "unit": 78,
+      "part": 6,
+      "title_am": "ባረከ ዓይነት",
+      "title_en": "The ባረከ type (I,3)"
+    },
+    {
+      "unit": 79,
+      "part": 6,
+      "title_am": "አ- ቤት (አስደራጊ)",
+      "title_en": "The causative አ-"
+    },
+    {
+      "unit": 80,
+      "part": 6,
+      "title_am": "ተ- ቤት (ተገብሮ)",
+      "title_en": "The passive ተ-"
+    },
+    {
+      "unit": 81,
+      "part": 6,
+      "title_am": "ተቀደሰ፣ ተባረከ",
+      "title_en": "Passive of types B and C"
+    },
+    {
+      "unit": 82,
+      "part": 6,
+      "title_am": "ተ-ኣ- (ተቃተለ፦ ተገዳደለ)",
+      "title_en": "The reciprocal"
+    },
+    {
+      "unit": 83,
+      "part": 6,
+      "title_am": "አስተ- ቤት",
+      "title_en": "The አስተ- stem"
+    },
+    {
+      "unit": 84,
+      "part": 6,
+      "title_am": "ቤቶችና ድኩማን ሥሮች",
+      "title_en": "Stems of weak roots"
+    },
+    {
+      "unit": 85,
+      "part": 6,
+      "title_am": "የግስ ቤቶች፦ ክለሳ",
+      "title_en": "Stems: review"
+    },
+    {
+      "unit": 86,
+      "part": 7,
+      "title_am": "ስማዊ ዓረፍተ ነገር",
+      "title_en": "The nominal sentence"
+    },
+    {
+      "unit": 87,
+      "part": 7,
+      "title_am": "የቃላት ቅደም ተከተል",
+      "title_en": "Word order"
+    },
+    {
+      "unit": 88,
+      "part": 7,
+      "title_am": "ዘ፣ እንተ፣ እለ ከግስ ጋር",
+      "title_en": "Relative clauses"
+    },
+    {
+      "unit": 89,
+      "part": 7,
+      "title_am": "እንዘ (እያለ)",
+      "title_en": "እንዘ: while"
+    },
+    {
+      "unit": 90,
+      "part": 7,
+      "title_am": "ሶበ፣ አመ (በ… ጊዜ)",
+      "title_en": "When-clauses"
+    },
+    {
+      "unit": 91,
+      "part": 7,
+      "title_am": "እመ (ቢ…)",
+      "title_en": "If-clauses"
+    },
+    {
+      "unit": 92,
+      "part": 7,
+      "title_am": "ከመ (እንዲ…፣ ዘንድ)",
+      "title_en": "ከመ: that, so that"
+    },
+    {
+      "unit": 93,
+      "part": 7,
+      "title_am": "እስመ (ምክንያቱም)",
+      "title_en": "እስመ: because"
+    },
+    {
+      "unit": 94,
+      "part": 7,
+      "title_am": "ጥያቄ",
+      "title_en": "Questions"
+    },
+    {
+      "unit": 95,
+      "part": 7,
+      "title_am": "ጥሪ፦ ኦ…",
+      "title_en": "Address: ኦ…"
+    },
+    {
+      "unit": 96,
+      "part": 7,
+      "title_am": "ንጽጽር",
+      "title_en": "Comparison"
+    },
+    {
+      "unit": 97,
+      "part": 7,
+      "title_am": "ንግግርን መጥቀስ (ወይቤ)",
+      "title_en": "Reported speech"
+    },
+    {
+      "unit": 98,
+      "part": 7,
+      "title_am": "ርእስ (ራሱ)",
+      "title_en": "Reflexive: ርእስ"
+    },
+    {
+      "unit": 99,
+      "part": 7,
+      "title_am": "ጊዜና ቀን",
+      "title_en": "Time and days"
+    },
+    {
+      "unit": 100,
+      "part": 7,
+      "title_am": "አገባብ፦ ክለሳ",
+      "title_en": "Syntax: review"
+    },
+    {
+      "unit": 101,
+      "part": 8,
+      "title_am": "ቤተሰብና ሰዎች",
+      "title_en": "Family and people"
+    },
+    {
+      "unit": 102,
+      "part": 8,
+      "title_am": "የሰውነት ክፍሎች",
+      "title_en": "The body"
+    },
+    {
+      "unit": 103,
+      "part": 8,
+      "title_am": "ሰማይና ምድር",
+      "title_en": "Heaven and earth"
+    },
+    {
+      "unit": 104,
+      "part": 8,
+      "title_am": "እንስሳት",
+      "title_en": "Animals"
+    },
+    {
+      "unit": 105,
+      "part": 8,
+      "title_am": "ቤተ ክርስቲያን",
+      "title_en": "Church"
+    },
+    {
+      "unit": 106,
+      "part": 8,
+      "title_am": "ቤትና ምግብ",
+      "title_en": "Home and food"
+    },
+    {
+      "unit": 107,
+      "part": 8,
+      "title_am": "የእንቅስቃሴ ግሶች",
+      "title_en": "Verbs of motion"
+    },
+    {
+      "unit": 108,
+      "part": 8,
+      "title_am": "የንግግርና የማስተዋል ግሶች",
+      "title_en": "Verbs of speaking and sensing"
+    },
+    {
+      "unit": 109,
+      "part": 8,
+      "title_am": "ጊዜና ወቅት",
+      "title_en": "Time and seasons"
+    },
+    {
+      "unit": 110,
+      "part": 8,
+      "title_am": "በጎ ምግባርና ስሜት",
+      "title_en": "Virtues and feelings"
+    },
+    {
+      "unit": 111,
+      "part": 9,
+      "title_am": "ቃል በቃል ማንበብ",
+      "title_en": "Reading word by word"
+    },
+    {
+      "unit": 112,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፩",
+      "title_en": "Psalm 1"
+    },
+    {
+      "unit": 113,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፳፪",
+      "title_en": "Psalm 22"
+    },
+    {
+      "unit": 114,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፲፮",
+      "title_en": "Psalm 116"
+    },
+    {
+      "unit": 115,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፴፫",
+      "title_en": "Psalm 133"
+    },
+    {
+      "unit": 116,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፴፪",
+      "title_en": "Psalm 132"
+    },
+    {
+      "unit": 117,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፴",
+      "title_en": "Psalm 130"
+    },
+    {
+      "unit": 118,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፪",
+      "title_en": "Psalm 122"
+    },
+    {
+      "unit": 119,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፬",
+      "title_en": "Psalm 124"
+    },
+    {
+      "unit": 120,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፮",
+      "title_en": "Psalm 126"
+    },
+    {
+      "unit": 121,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፺፪",
+      "title_en": "Psalm 92"
+    },
+    {
+      "unit": 122,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፺፱",
+      "title_en": "Psalm 99"
+    },
+    {
+      "unit": 123,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፲፬",
+      "title_en": "Psalm 14"
+    },
+    {
+      "unit": 124,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፭",
+      "title_en": "Psalm 125"
+    },
+    {
+      "unit": 125,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፯",
+      "title_en": "Psalm 127"
+    },
+    {
+      "unit": 126,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፲፱",
+      "title_en": "Psalm 119"
+    },
+    {
+      "unit": 127,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳",
+      "title_en": "Psalm 120"
+    },
+    {
+      "unit": 128,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፩",
+      "title_en": "Psalm 121"
+    },
+    {
+      "unit": 129,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፫",
+      "title_en": "Psalm 123"
+    },
+    {
+      "unit": 130,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፳፱",
+      "title_en": "Psalm 129"
+    },
+    {
+      "unit": 131,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፵፮",
+      "title_en": "Psalm 46"
+    },
+    {
+      "unit": 132,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፷፮",
+      "title_en": "Psalm 66"
+    },
+    {
+      "unit": 133,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፰",
+      "title_en": "Psalm 8"
+    },
+    {
+      "unit": 134,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፪",
+      "title_en": "Psalm 2"
+    },
+    {
+      "unit": 135,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፳፫",
+      "title_en": "Psalm 23"
+    },
+    {
+      "unit": 136,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፶",
+      "title_en": "Psalm 150"
+    },
+    {
+      "unit": 137,
+      "part": 9,
+      "title_am": "መዝሙረ ዳዊት ፻፶፩",
+      "title_en": "Psalm 151"
+    }
+  ]
+}

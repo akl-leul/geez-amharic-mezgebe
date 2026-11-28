@@ -1,0 +1,22 @@
+# Search queries for the Phase 1 check. These are query strings, not dictionary data.
+# First five are from the project brief; edit freely.
+ቃል
+ብርሃን
+ቀደሰ
+ሰላም
+ማርያም
+እግዚአብሔር
+ንጉሥ
+ሰማይ
+ምድር
+ጸሎት
+መንፈስ
+ቅዱስ
+ልብ
+ቤት
+ብእሲ
+ሀገር
+ማይ
+ዐይን
+qadasa
+light

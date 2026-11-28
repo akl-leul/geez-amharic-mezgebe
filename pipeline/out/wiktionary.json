@@ -1,0 +1,5772 @@
+{
+ "source_id": "wiktionary",
+ "fetched_at": "2026-11-28T09:50:17Z",
+ "entries": [
+  {
+   "headword_gez": "ኢትዮጵያ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Ethiopia (a country in East Africa)",
+   "attach_headwords": [
+    "ኢትዮጵያ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኢትዮጵያ (name)"
+  },
+  {
+   "headword_gez": "እኅት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sister",
+   "attach_headwords": [
+    "እኅት"
+   ],
+   "confidence": 0.9,
+   "ref": "እኅት (noun)"
+  },
+  {
+   "headword_gez": "ቤት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "house",
+   "attach_headwords": [
+    "ቤት"
+   ],
+   "confidence": 0.9,
+   "ref": "ቤት (noun)"
+  },
+  {
+   "headword_gez": "ሠላሳ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "thirty",
+   "attach_headwords": [
+    "ሠላሳ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠላሳ (num)"
+  },
+  {
+   "headword_gez": "መስከረም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "First month of the Ethiopian calendar, roughly equivalent to September in the Gregorian Calendar.",
+   "attach_headwords": [
+    "መስከረም"
+   ],
+   "confidence": 0.9,
+   "ref": "መስከረም (noun)"
+  },
+  {
+   "headword_gez": "ዓዲ",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "yet, still, even now; still, further, moreover; again, once more; in addition, else; so many, so much, to such an extent; however; rather, instead; but also, yet also",
+   "attach_headwords": [
+    "ዓዲ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዓዲ (adv)"
+  },
+  {
+   "headword_gez": "ድንግል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "virgin (female but also male)",
+   "attach_headwords": [
+    "ድንግል"
+   ],
+   "confidence": 0.9,
+   "ref": "ድንግል (noun)"
+  },
+  {
+   "headword_gez": "ገጽ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "face; aspect, visage, eyes; form, appearance, physiognomy, complexion; presence, countenance",
+   "attach_headwords": [
+    "ገጽ"
+   ],
+   "confidence": 0.9,
+   "ref": "ገጽ (noun)"
+  },
+  {
+   "headword_gez": "ሎሚ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "lime, lemon, citrus",
+   "attach_headwords": [
+    "ሎሚ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሎሚ (noun)"
+  },
+  {
+   "headword_gez": "ሕፃን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "infant, young child, page",
+   "attach_headwords": [
+    "ሕፃን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕፃን (noun)"
+  },
+  {
+   "headword_gez": "ሙዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ensete",
+   "attach_headwords": [
+    "ሙዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሙዝ (noun)"
+  },
+  {
+   "headword_gez": "ማይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "water",
+   "attach_headwords": [
+    "ማይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ማይ (noun)"
+  },
+  {
+   "headword_gez": "ሥጋ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "flesh; meat; that which is human as opposed to that which is divine; that which is carnal, as opposed to that which is spiritual; that which is alive as opposed to that which is dead; pudendum, genitalia; the living body; corpse, cadaver",
+   "attach_headwords": [
+    "ሥጋ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥጋ (noun)"
+  },
+  {
+   "headword_gez": "ቅንፍዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ቍንፍዝ (ḳʷənfəz, “hedgehog, porcupine”)",
+   "attach_headwords": [
+    "ቅንፍዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቅንፍዝ (noun)"
+  },
+  {
+   "headword_gez": "በግዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sheep",
+   "attach_headwords": [
+    "በግዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "በግዕ (noun)"
+  },
+  {
+   "headword_gez": "ብዕራይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ox, buffalo",
+   "attach_headwords": [
+    "ብዕራይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ብዕራይ (noun)"
+  },
+  {
+   "headword_gez": "ተመን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "snake",
+   "attach_headwords": [
+    "ተመን"
+   ],
+   "confidence": 0.9,
+   "ref": "ተመን (noun)"
+  },
+  {
+   "headword_gez": "ትንቢት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prophecy; book of prophecy",
+   "attach_headwords": [
+    "ትንቢት"
+   ],
+   "confidence": 0.9,
+   "ref": "ትንቢት (noun)"
+  },
+  {
+   "headword_gez": "ነቢይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prophet",
+   "attach_headwords": [
+    "ነቢይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነቢይ (noun)"
+  },
+  {
+   "headword_gez": "ንጉሥ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "king; duke, prince, prefect, satrap, tyrant, emperor",
+   "attach_headwords": [
+    "ንጉሥ"
+   ],
+   "confidence": 0.9,
+   "ref": "ንጉሥ (noun)"
+  },
+  {
+   "headword_gez": "ክዳን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shelter, cover; veil, awning; garment; covering, sheath, drape; mantle, cloak; tunic",
+   "attach_headwords": [
+    "ክዳን"
+   ],
+   "confidence": 0.9,
+   "ref": "ክዳን (noun)"
+  },
+  {
+   "headword_gez": "ኮከብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "star",
+   "attach_headwords": [
+    "ኮከብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኮከብ (noun)"
+  },
+  {
+   "headword_gez": "ፈረስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "horse",
+   "attach_headwords": [
+    "ፈረስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈረስ (noun)"
+  },
+  {
+   "headword_gez": "ፀሓይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sun",
+   "attach_headwords": [
+    "ፀሓይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፀሓይ (noun)"
+  },
+  {
+   "headword_gez": "ሰላም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "peace; security, safety, incolumity; greeting",
+   "attach_headwords": [
+    "ሰላም"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰላም (noun)"
+  },
+  {
+   "headword_gez": "በዓል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "owner, paterfamilias, husband; the Phoenician god Baal",
+   "attach_headwords": [
+    "በዓል"
+   ],
+   "confidence": 0.9,
+   "ref": "በዓል (noun)"
+  },
+  {
+   "headword_gez": "በዓል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "festival, feast day, feast, banquet",
+   "attach_headwords": [
+    "በዓል"
+   ],
+   "confidence": 0.9,
+   "ref": "በዓል (noun)"
+  },
+  {
+   "headword_gez": "ስም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "name",
+   "attach_headwords": [
+    "ስም"
+   ],
+   "confidence": 0.9,
+   "ref": "ስም (noun)"
+  },
+  {
+   "headword_gez": "ርእስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "head; height, peak, summit, top; leader, prince, top person; front, beginning, start; title, heading, summary",
+   "attach_headwords": [
+    "ርእስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ርእስ (noun)"
+  },
+  {
+   "headword_gez": "እድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hand; arm; leg (of animals); part; side",
+   "attach_headwords": [
+    "እድ"
+   ],
+   "confidence": 0.9,
+   "ref": "እድ (noun)"
+  },
+  {
+   "headword_gez": "ደም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "blood",
+   "attach_headwords": [
+    "ደም"
+   ],
+   "confidence": 0.9,
+   "ref": "ደም (noun)"
+  },
+  {
+   "headword_gez": "ሶር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ox; bull",
+   "attach_headwords": [
+    "ሶር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሶር (noun)"
+  },
+  {
+   "headword_gez": "ኣብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of አብ (ʾäb)",
+   "attach_headwords": [
+    "ኣብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኣብ (noun)"
+  },
+  {
+   "headword_gez": "ከልብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "dog",
+   "attach_headwords": [
+    "ከልብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከልብ (noun)"
+  },
+  {
+   "headword_gez": "ዕፅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tree, shrub, bush; wood; stick, staff",
+   "attach_headwords": [
+    "ዕፅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዕፅ (noun)"
+  },
+  {
+   "headword_gez": "ልብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "heart",
+   "attach_headwords": [
+    "ልብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ልብ (noun)"
+  },
+  {
+   "headword_gez": "ልሳን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tongue; speech; an isthmus, peninsula",
+   "attach_headwords": [
+    "ልሳን"
+   ],
+   "confidence": 0.9,
+   "ref": "ልሳን (noun)"
+  },
+  {
+   "headword_gez": "ስን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tooth",
+   "attach_headwords": [
+    "ስን"
+   ],
+   "confidence": 0.9,
+   "ref": "ስን (noun)"
+  },
+  {
+   "headword_gez": "አፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mouth; orifice, entrance; cutting edge of a sword",
+   "attach_headwords": [
+    "አፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "አፍ (noun)"
+  },
+  {
+   "headword_gez": "ዝእብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hyena",
+   "attach_headwords": [
+    "ዝእብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዝእብ (noun)"
+  },
+  {
+   "headword_gez": "ምሴት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "evening",
+   "attach_headwords": [
+    "ምሴት"
+   ],
+   "confidence": 0.9,
+   "ref": "ምሴት (noun)"
+  },
+  {
+   "headword_gez": "ሌሊት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "night",
+   "attach_headwords": [
+    "ሌሊት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሌሊት (noun)"
+  },
+  {
+   "headword_gez": "ዘመን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "time; age (of a person); age, era, period, century; time of the year; season",
+   "attach_headwords": [
+    "ዘመን"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘመን (noun)"
+  },
+  {
+   "headword_gez": "እዝን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ear",
+   "attach_headwords": [
+    "እዝን"
+   ],
+   "confidence": 0.9,
+   "ref": "እዝን (noun)"
+  },
+  {
+   "headword_gez": "ንስር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "eagle",
+   "attach_headwords": [
+    "ንስር"
+   ],
+   "confidence": 0.9,
+   "ref": "ንስር (noun)"
+  },
+  {
+   "headword_gez": "ንስረ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "accusative singular of ንስር (nəsr)",
+   "attach_headwords": [
+    "ንስረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ንስረ (noun)"
+  },
+  {
+   "headword_gez": "መብረቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "lightning",
+   "attach_headwords": [
+    "መብረቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "መብረቅ (noun)"
+  },
+  {
+   "headword_gez": "ኮክ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "peach, plum",
+   "attach_headwords": [
+    "ኮክ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኮክ (noun)"
+  },
+  {
+   "headword_gez": "አቡነ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "our father",
+   "attach_headwords": [
+    "አቡነ"
+   ],
+   "confidence": 0.9,
+   "ref": "አቡነ (noun)"
+  },
+  {
+   "headword_gez": "እሳት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fire",
+   "attach_headwords": [
+    "እሳት"
+   ],
+   "confidence": 0.9,
+   "ref": "እሳት (noun)"
+  },
+  {
+   "headword_gez": "ሰይፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sword",
+   "attach_headwords": [
+    "ሰይፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰይፍ (noun)"
+  },
+  {
+   "headword_gez": "ሰማይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "heaven; sky",
+   "attach_headwords": [
+    "ሰማይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰማይ (noun)"
+  },
+  {
+   "headword_gez": "አንተ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "you, thou (masculine singular subject pronoun)",
+   "attach_headwords": [
+    "አንተ"
+   ],
+   "confidence": 0.9,
+   "ref": "አንተ (pron)"
+  },
+  {
+   "headword_gez": "ሁ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "him, his, it, its (bound object pronoun)",
+   "attach_headwords": [
+    "ሁ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሁ (pron)"
+  },
+  {
+   "headword_gez": "ነ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "us, our (bound object pronoun)",
+   "attach_headwords": [
+    "ነ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነ (pron)"
+  },
+  {
+   "headword_gez": "ከ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "you, your (masculine singular bound object pronoun)",
+   "attach_headwords": [
+    "ከ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከ (pron)"
+  },
+  {
+   "headword_gez": "የ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "my (bound object pronoun)",
+   "attach_headwords": [
+    "የ"
+   ],
+   "confidence": 0.9,
+   "ref": "የ (pron)"
+  },
+  {
+   "headword_gez": "ሃ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "her (bound object pronoun)",
+   "attach_headwords": [
+    "ሃ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሃ (pron)"
+  },
+  {
+   "headword_gez": "ድብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bear",
+   "attach_headwords": [
+    "ድብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ድብ (noun)"
+  },
+  {
+   "headword_gez": "አብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "father",
+   "attach_headwords": [
+    "አብ"
+   ],
+   "confidence": 0.9,
+   "ref": "አብ (noun)"
+  },
+  {
+   "headword_gez": "ሐም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "father-in-law; son-in-law",
+   "attach_headwords": [
+    "ሐም"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐም (noun)"
+  },
+  {
+   "headword_gez": "ክታብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "book, leaflet, document, chit; charm, spell, amulet, fetish",
+   "attach_headwords": [
+    "ክታብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክታብ (noun)"
+  },
+  {
+   "headword_gez": "ግዕዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Ge'ez (language)",
+   "attach_headwords": [
+    "ግዕዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ግዕዝ (noun)"
+  },
+  {
+   "headword_gez": "ቅዱስ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "holy, sacred",
+   "attach_headwords": [
+    "ቅዱስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቅዱስ (adj)"
+  },
+  {
+   "headword_gez": "ቅዱስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "a saint",
+   "attach_headwords": [
+    "ቅዱስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቅዱስ (noun)"
+  },
+  {
+   "headword_gez": "እግዚአብሔር",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "God",
+   "attach_headwords": [
+    "እግዚአብሔር"
+   ],
+   "confidence": 0.9,
+   "ref": "እግዚአብሔር (name)"
+  },
+  {
+   "headword_gez": "ጽላሎት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shade; dimness; shadow, darkness; protection; shade-shelter",
+   "attach_headwords": [
+    "ጽላሎት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽላሎት (noun)"
+  },
+  {
+   "headword_gez": "አሐዱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "one (1)",
+   "attach_headwords": [
+    "አሐዱ"
+   ],
+   "confidence": 0.9,
+   "ref": "አሐዱ (num)"
+  },
+  {
+   "headword_gez": "ክልኤቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "two (2)",
+   "attach_headwords": [
+    "ክልኤቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክልኤቱ (num)"
+  },
+  {
+   "headword_gez": "አሐቲ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "one (1)",
+   "attach_headwords": [
+    "አሐቲ"
+   ],
+   "confidence": 0.9,
+   "ref": "አሐቲ (num)"
+  },
+  {
+   "headword_gez": "ክልኤቲ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "two (2)",
+   "attach_headwords": [
+    "ክልኤቲ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክልኤቲ (num)"
+  },
+  {
+   "headword_gez": "ሠለስቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "three (3)",
+   "attach_headwords": [
+    "ሠለስቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠለስቱ (num)"
+  },
+  {
+   "headword_gez": "አርባዕቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "four (4)",
+   "attach_headwords": [
+    "አርባዕቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "አርባዕቱ (num)"
+  },
+  {
+   "headword_gez": "ኀምስቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "five (5)",
+   "attach_headwords": [
+    "ኀምስቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀምስቱ (num)"
+  },
+  {
+   "headword_gez": "ስድስቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "six (6)",
+   "attach_headwords": [
+    "ስድስቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስድስቱ (num)"
+  },
+  {
+   "headword_gez": "ሰብዐቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "seven (7)",
+   "attach_headwords": [
+    "ሰብዐቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰብዐቱ (num)"
+  },
+  {
+   "headword_gez": "ሰማንቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "eight (8)",
+   "attach_headwords": [
+    "ሰማንቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰማንቱ (num)"
+  },
+  {
+   "headword_gez": "ተስዐቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "nine (9)",
+   "attach_headwords": [
+    "ተስዐቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተስዐቱ (num)"
+  },
+  {
+   "headword_gez": "ዐሠርቱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "ten (10)",
+   "attach_headwords": [
+    "ዐሠርቱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐሠርቱ (num)"
+  },
+  {
+   "headword_gez": "ሠላስ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "three (3)",
+   "attach_headwords": [
+    "ሠላስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠላስ (num)"
+  },
+  {
+   "headword_gez": "ሠልስ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "third (3rd)",
+   "attach_headwords": [
+    "ሠልስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠልስ (num)"
+  },
+  {
+   "headword_gez": "አርባዕ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "four (4)",
+   "attach_headwords": [
+    "አርባዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "አርባዕ (num)"
+  },
+  {
+   "headword_gez": "ኀምስ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "five (5)",
+   "attach_headwords": [
+    "ኀምስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀምስ (num)"
+  },
+  {
+   "headword_gez": "ስሱ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "six (6)",
+   "attach_headwords": [
+    "ስሱ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስሱ (num)"
+  },
+  {
+   "headword_gez": "ሰብዑ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "seven (7)",
+   "attach_headwords": [
+    "ሰብዑ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰብዑ (num)"
+  },
+  {
+   "headword_gez": "ሰማኒ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "eight (8)",
+   "attach_headwords": [
+    "ሰማኒ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰማኒ (num)"
+  },
+  {
+   "headword_gez": "ትስዑ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "nine (9)",
+   "attach_headwords": [
+    "ትስዑ"
+   ],
+   "confidence": 0.9,
+   "ref": "ትስዑ (num)"
+  },
+  {
+   "headword_gez": "ዐሥሩ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "ten (10)",
+   "attach_headwords": [
+    "ዐሥሩ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐሥሩ (num)"
+  },
+  {
+   "headword_gez": "ዳግም",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "second (2nd)",
+   "attach_headwords": [
+    "ዳግም"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳግም (num)"
+  },
+  {
+   "headword_gez": "ቀዳሚ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "first; early, original; ancient, prior",
+   "attach_headwords": [
+    "ቀዳሚ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀዳሚ (adj)"
+  },
+  {
+   "headword_gez": "ቀዳሚ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "beginning",
+   "attach_headwords": [
+    "ቀዳሚ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀዳሚ (noun)"
+  },
+  {
+   "headword_gez": "ካዕብ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "second (2nd)",
+   "attach_headwords": [
+    "ካዕብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ካዕብ (num)"
+  },
+  {
+   "headword_gez": "ቀዳሚት",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "feminine singular of ቀዳሚ (ḳädami)",
+   "attach_headwords": [
+    "ቀዳሚት"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀዳሚት (adj)"
+  },
+  {
+   "headword_gez": "ካልእ",
+   "pos": "num",
+   "pos_detail": null,
+   "meaning_en": "second (2nd)",
+   "attach_headwords": [
+    "ካልእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ካልእ (num)"
+  },
+  {
+   "headword_gez": "ከተማ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "extremity, fine, end; tip, apex, summit, cusp; military camp, garrison, cantonment",
+   "attach_headwords": [
+    "ከተማ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከተማ (noun)"
+  },
+  {
+   "headword_gez": "አመት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "handmaid, female slave",
+   "attach_headwords": [
+    "አመት"
+   ],
+   "confidence": 0.9,
+   "ref": "አመት (noun)"
+  },
+  {
+   "headword_gez": "ቆበረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to become black, dark, or foggy",
+   "attach_headwords": [
+    "ቆበረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቆበረ (verb)"
+  },
+  {
+   "headword_gez": "ቆባረ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "blackness, darkness; fog, mist, dust",
+   "attach_headwords": [
+    "ቆባረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቆባረ (noun)"
+  },
+  {
+   "headword_gez": "መስኮት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "window",
+   "attach_headwords": [
+    "መስኮት"
+   ],
+   "confidence": 0.9,
+   "ref": "መስኮት (noun)"
+  },
+  {
+   "headword_gez": "መንግሥት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "kingdom; the power or dignity of kings; the royal family, the progeny of a king",
+   "attach_headwords": [
+    "መንግሥት"
+   ],
+   "confidence": 0.9,
+   "ref": "መንግሥት (noun)"
+  },
+  {
+   "headword_gez": "ዘነብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tail",
+   "attach_headwords": [
+    "ዘነብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘነብ (noun)"
+  },
+  {
+   "headword_gez": "መንፈስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "breath; wind; spirit, vital force, life; soul, conscience; divine spirit, incorporeal spirits (I.e. angels, demons etc...); spirit (of the dead); ghost, spectre",
+   "attach_headwords": [
+    "መንፈስ"
+   ],
+   "confidence": 0.9,
+   "ref": "መንፈስ (noun)"
+  },
+  {
+   "headword_gez": "እንስሳ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "animal",
+   "attach_headwords": [
+    "እንስሳ"
+   ],
+   "confidence": 0.9,
+   "ref": "እንስሳ (noun)"
+  },
+  {
+   "headword_gez": "ነፋስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wind; air, breeze",
+   "attach_headwords": [
+    "ነፋስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነፋስ (noun)"
+  },
+  {
+   "headword_gez": "ሰበረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to break",
+   "attach_headwords": [
+    "ሰበረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰበረ (verb)"
+  },
+  {
+   "headword_gez": "ጸሊም",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "black, dark-colored; dark",
+   "attach_headwords": [
+    "ጸሊም"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸሊም (adj)"
+  },
+  {
+   "headword_gez": "ምስማዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hearing, the sense of hearing; obedience; a hearing, an audience of listeners",
+   "attach_headwords": [
+    "ምስማዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምስማዕ (noun)"
+  },
+  {
+   "headword_gez": "ከበሮ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "drum, timbrel",
+   "attach_headwords": [
+    "ከበሮ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከበሮ (noun)"
+  },
+  {
+   "headword_gez": "ከበሮ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ከረቦ (käräbo, “basket”)",
+   "attach_headwords": [
+    "ከበሮ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከበሮ (noun)"
+  },
+  {
+   "headword_gez": "ሣጹን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "chest, box, casket, coffer",
+   "attach_headwords": [
+    "ሣጹን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሣጹን (noun)"
+  },
+  {
+   "headword_gez": "በለስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fig, also sycomore (fruit and tree)",
+   "attach_headwords": [
+    "በለስ"
+   ],
+   "confidence": 0.9,
+   "ref": "በለስ (noun)"
+  },
+  {
+   "headword_gez": "ሣፁን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "later form of ሣጹን (śaṣun)",
+   "attach_headwords": [
+    "ሣፁን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሣፁን (noun)"
+  },
+  {
+   "headword_gez": "በልዐ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to eat, consume; to consume (of fire, the sword etc...)",
+   "attach_headwords": [
+    "በልዐ"
+   ],
+   "confidence": 0.9,
+   "ref": "በልዐ (verb)"
+  },
+  {
+   "headword_gez": "ሰዓት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሰዐት (säʿät)",
+   "attach_headwords": [
+    "ሰዓት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰዓት (noun)"
+  },
+  {
+   "headword_gez": "እስራኤል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Israel (a Biblical region of Western Asia roughly coextensive with the modern State of Israel, known in the Bible as the Land of Israel and considered the ancestral homeland of the Jewish people)",
+   "attach_headwords": [
+    "እስራኤል"
+   ],
+   "confidence": 0.9,
+   "ref": "እስራኤል (noun)"
+  },
+  {
+   "headword_gez": "ሕግ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "law; any divine command or mandate; covenant",
+   "attach_headwords": [
+    "ሕግ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕግ (noun)"
+  },
+  {
+   "headword_gez": "ባሕር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sea, large lake",
+   "attach_headwords": [
+    "ባሕር"
+   ],
+   "confidence": 0.9,
+   "ref": "ባሕር (noun)"
+  },
+  {
+   "headword_gez": "ሓሳብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "account, accounting, reckoning, calculation, chronology, price, portion, share",
+   "attach_headwords": [
+    "ሓሳብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሓሳብ (noun)"
+  },
+  {
+   "headword_gez": "ሕዝብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tribe, people, nation; a group of people, mob, crowd, men, inhabitants",
+   "attach_headwords": [
+    "ሕዝብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕዝብ (noun)"
+  },
+  {
+   "headword_gez": "መምክር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "counselor, adviser",
+   "attach_headwords": [
+    "መምክር"
+   ],
+   "confidence": 0.9,
+   "ref": "መምክር (noun)"
+  },
+  {
+   "headword_gez": "ማእድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "table; food, banquet; Eucharistic offering",
+   "attach_headwords": [
+    "ማእድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ማእድ (noun)"
+  },
+  {
+   "headword_gez": "ክንፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wing, fin (of fish), branch (of tree) , border, edge",
+   "attach_headwords": [
+    "ክንፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክንፍ (noun)"
+  },
+  {
+   "headword_gez": "ካህን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "priest, clergyman; kahen",
+   "attach_headwords": [
+    "ካህን"
+   ],
+   "confidence": 0.9,
+   "ref": "ካህን (noun)"
+  },
+  {
+   "headword_gez": "እንቁጣጣሽ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "The first day of the Ethiopian calendar Year, celebrated as a New Year festival",
+   "attach_headwords": [
+    "እንቁጣጣሽ"
+   ],
+   "confidence": 0.9,
+   "ref": "እንቁጣጣሽ (noun)"
+  },
+  {
+   "headword_gez": "የካቲት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "The sixth month of the Ethiopic calendar, corresponding in non-leap years to 8 February - 7 March.",
+   "attach_headwords": [
+    "የካቲት"
+   ],
+   "confidence": 0.9,
+   "ref": "የካቲት (noun)"
+  },
+  {
+   "headword_gez": "ጥልቀት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "contamination, pollution, impurity, blemish",
+   "attach_headwords": [
+    "ጥልቀት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጥልቀት (noun)"
+  },
+  {
+   "headword_gez": "ዓለም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "universe, world",
+   "attach_headwords": [
+    "ዓለም"
+   ],
+   "confidence": 0.9,
+   "ref": "ዓለም (noun)"
+  },
+  {
+   "headword_gez": "ነፍስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "breath, soul, spirit",
+   "attach_headwords": [
+    "ነፍስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነፍስ (noun)"
+  },
+  {
+   "headword_gez": "ብርክ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "knee",
+   "attach_headwords": [
+    "ብርክ"
+   ],
+   "confidence": 0.9,
+   "ref": "ብርክ (noun)"
+  },
+  {
+   "headword_gez": "ኀሪፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "this year, current year, current season",
+   "attach_headwords": [
+    "ኀሪፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀሪፍ (noun)"
+  },
+  {
+   "headword_gez": "ለያልይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ሌሊት (lelit)",
+   "attach_headwords": [
+    "ለያልይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ለያልይ (noun)"
+  },
+  {
+   "headword_gez": "አስዋር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ሶር (sor)",
+   "attach_headwords": [
+    "አስዋር"
+   ],
+   "confidence": 0.9,
+   "ref": "አስዋር (noun)"
+  },
+  {
+   "headword_gez": "አንቲ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "you, thou (feminine singular subject pronoun)",
+   "attach_headwords": [
+    "አንቲ"
+   ],
+   "confidence": 0.9,
+   "ref": "አንቲ (pron)"
+  },
+  {
+   "headword_gez": "ምንዳቤ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "anguish; suffering, torment; hardship, distress; trouble, vexation",
+   "attach_headwords": [
+    "ምንዳቤ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምንዳቤ (noun)"
+  },
+  {
+   "headword_gez": "ምንዳቤያት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ምንዳቤ (məndabe)",
+   "attach_headwords": [
+    "ምንዳቤያት"
+   ],
+   "confidence": 0.9,
+   "ref": "ምንዳቤያት (noun)"
+  },
+  {
+   "headword_gez": "ምንዳብያት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ምንዳቤ (məndabe)",
+   "attach_headwords": [
+    "ምንዳብያት"
+   ],
+   "confidence": 0.9,
+   "ref": "ምንዳብያት (noun)"
+  },
+  {
+   "headword_gez": "ኪ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "you, your (feminine singular bound object pronoun)",
+   "attach_headwords": [
+    "ኪ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኪ (pron)"
+  },
+  {
+   "headword_gez": "ኒ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "me (bound object pronoun)",
+   "attach_headwords": [
+    "ኒ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኒ (pron)"
+  },
+  {
+   "headword_gez": "ነቢያት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ነቢይ (näbiy)",
+   "attach_headwords": [
+    "ነቢያት"
+   ],
+   "confidence": 0.9,
+   "ref": "ነቢያት (noun)"
+  },
+  {
+   "headword_gez": "ነብያት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ነቢይ (näbiy)",
+   "attach_headwords": [
+    "ነብያት"
+   ],
+   "confidence": 0.9,
+   "ref": "ነብያት (noun)"
+  },
+  {
+   "headword_gez": "ነጥብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "speck, spot; full stop, period (indicating the end of a sentence)",
+   "attach_headwords": [
+    "ነጥብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነጥብ (noun)"
+  },
+  {
+   "headword_gez": "ቀደምት",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "masculine plural of ቀዳሚ (ḳädami)",
+   "attach_headwords": [
+    "ቀደምት"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀደምት (adj)"
+  },
+  {
+   "headword_gez": "ቀዳምያት",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "feminine plural of ቀዳሚ (ḳädami)",
+   "attach_headwords": [
+    "ቀዳምያት"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀዳምያት (adj)"
+  },
+  {
+   "headword_gez": "ኦ",
+   "pos": null,
+   "pos_detail": "interjection",
+   "meaning_en": "Interjection expressing pain, threat, wonder, or admiration; The vocative marker, which may stand alone from, be prefixed, or suffixed to one or more words in an exclamation.",
+   "attach_headwords": [
+    "ኦ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኦ (intj)"
+  },
+  {
+   "headword_gez": "ኢ",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "Negating adverb which is always prefixed to the verb, \"not\".; Negation prefix of nouns and adjectives, \"un-\", \"in-\", \"dis-\"",
+   "attach_headwords": [
+    "ኢ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኢ (adv)"
+  },
+  {
+   "headword_gez": "እግር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "foot; foot (the measurement); ray of sunshine; prow",
+   "attach_headwords": [
+    "እግር"
+   ],
+   "confidence": 0.9,
+   "ref": "እግር (noun)"
+  },
+  {
+   "headword_gez": "ልብስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "clothes, clothing, tunic, veil",
+   "attach_headwords": [
+    "ልብስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ልብስ (noun)"
+  },
+  {
+   "headword_gez": "መርከብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "boat, ship",
+   "attach_headwords": [
+    "መርከብ"
+   ],
+   "confidence": 0.9,
+   "ref": "መርከብ (noun)"
+  },
+  {
+   "headword_gez": "ዘይት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "olive tree; olive; oil",
+   "attach_headwords": [
+    "ዘይት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘይት (noun)"
+  },
+  {
+   "headword_gez": "ፍቅር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "love, fondness; charity; hospitality; agape",
+   "attach_headwords": [
+    "ፍቅር"
+   ],
+   "confidence": 0.9,
+   "ref": "ፍቅር (noun)"
+  },
+  {
+   "headword_gez": "እኤል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "trellis, lattice, grate, post",
+   "attach_headwords": [
+    "እኤል"
+   ],
+   "confidence": 0.9,
+   "ref": "እኤል (noun)"
+  },
+  {
+   "headword_gez": "አበቢ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "flow, wave",
+   "attach_headwords": [
+    "አበቢ"
+   ],
+   "confidence": 0.9,
+   "ref": "አበቢ (noun)"
+  },
+  {
+   "headword_gez": "እባል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "flesh; member; limb; genitals",
+   "attach_headwords": [
+    "እባል"
+   ],
+   "confidence": 0.9,
+   "ref": "እባል (noun)"
+  },
+  {
+   "headword_gez": "እብል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "jackal, lion",
+   "attach_headwords": [
+    "እብል"
+   ],
+   "confidence": 0.9,
+   "ref": "እብል (noun)"
+  },
+  {
+   "headword_gez": "ኤዶም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "paradise, Eden",
+   "attach_headwords": [
+    "ኤዶም"
+   ],
+   "confidence": 0.9,
+   "ref": "ኤዶም (noun)"
+  },
+  {
+   "headword_gez": "አድግ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ass, donkey",
+   "attach_headwords": [
+    "አድግ"
+   ],
+   "confidence": 0.9,
+   "ref": "አድግ (noun)"
+  },
+  {
+   "headword_gez": "በቅል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mule",
+   "attach_headwords": [
+    "በቅል"
+   ],
+   "confidence": 0.9,
+   "ref": "በቅል (noun)"
+  },
+  {
+   "headword_gez": "ጽልመት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "darkness",
+   "attach_headwords": [
+    "ጽልመት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽልመት (noun)"
+  },
+  {
+   "headword_gez": "ዓም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "year",
+   "attach_headwords": [
+    "ዓም"
+   ],
+   "confidence": 0.9,
+   "ref": "ዓም (noun)"
+  },
+  {
+   "headword_gez": "ወልድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "son, child",
+   "attach_headwords": [
+    "ወልድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወልድ (noun)"
+  },
+  {
+   "headword_gez": "ሙሴ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Moses",
+   "attach_headwords": [
+    "ሙሴ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሙሴ (name)"
+  },
+  {
+   "headword_gez": "ላህም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cow, bull; cattle",
+   "attach_headwords": [
+    "ላህም"
+   ],
+   "confidence": 0.9,
+   "ref": "ላህም (noun)"
+  },
+  {
+   "headword_gez": "ጢሮስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Tyre",
+   "attach_headwords": [
+    "ጢሮስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጢሮስ (name)"
+  },
+  {
+   "headword_gez": "ጋዛ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Gaza",
+   "attach_headwords": [
+    "ጋዛ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጋዛ (name)"
+  },
+  {
+   "headword_gez": "ሐሊብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "milk",
+   "attach_headwords": [
+    "ሐሊብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐሊብ (noun)"
+  },
+  {
+   "headword_gez": "ሐሊብ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Aleppo",
+   "attach_headwords": [
+    "ሐሊብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐሊብ (name)"
+  },
+  {
+   "headword_gez": "ሰርዴስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Sardis, Sardes",
+   "attach_headwords": [
+    "ሰርዴስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰርዴስ (name)"
+  },
+  {
+   "headword_gez": "እስክንድርያ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Alexandria",
+   "attach_headwords": [
+    "እስክንድርያ"
+   ],
+   "confidence": 0.9,
+   "ref": "እስክንድርያ (name)"
+  },
+  {
+   "headword_gez": "መዲና",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Medina",
+   "attach_headwords": [
+    "መዲና"
+   ],
+   "confidence": 0.9,
+   "ref": "መዲና (name)"
+  },
+  {
+   "headword_gez": "መካ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Mecca",
+   "attach_headwords": [
+    "መካ"
+   ],
+   "confidence": 0.9,
+   "ref": "መካ (name)"
+  },
+  {
+   "headword_gez": "በግዳድ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Baghdad",
+   "attach_headwords": [
+    "በግዳድ"
+   ],
+   "confidence": 0.9,
+   "ref": "በግዳድ (name)"
+  },
+  {
+   "headword_gez": "በዐልበክ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Baalbek",
+   "attach_headwords": [
+    "በዐልበክ"
+   ],
+   "confidence": 0.9,
+   "ref": "በዐልበክ (name)"
+  },
+  {
+   "headword_gez": "ቃህራ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Cairo",
+   "attach_headwords": [
+    "ቃህራ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቃህራ (name)"
+  },
+  {
+   "headword_gez": "ሲዶና",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Sidon",
+   "attach_headwords": [
+    "ሲዶና"
+   ],
+   "confidence": 0.9,
+   "ref": "ሲዶና (name)"
+  },
+  {
+   "headword_gez": "ሐራቅሊ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Heraclea",
+   "attach_headwords": [
+    "ሐራቅሊ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐራቅሊ (name)"
+  },
+  {
+   "headword_gez": "ማእረር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "harvest, the action of reaping crops; harvest-time; the crops harvested, the crop; Shavuot, Pentecost",
+   "attach_headwords": [
+    "ማእረር"
+   ],
+   "confidence": 0.9,
+   "ref": "ማእረር (noun)"
+  },
+  {
+   "headword_gez": "ኀጺን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "iron, iron tool; sword; armor; chain, band",
+   "attach_headwords": [
+    "ኀጺን"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀጺን (noun)"
+  },
+  {
+   "headword_gez": "ሐመዳ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "snow, frost",
+   "attach_headwords": [
+    "ሐመዳ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐመዳ (noun)"
+  },
+  {
+   "headword_gez": "ጊሜ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cloud; snow, snowy weather",
+   "attach_headwords": [
+    "ጊሜ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጊሜ (noun)"
+  },
+  {
+   "headword_gez": "ምድር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "earth, world; land, nation; field, lands; soil, ground; dust; floor, pavement",
+   "attach_headwords": [
+    "ምድር"
+   ],
+   "confidence": 0.9,
+   "ref": "ምድር (noun)"
+  },
+  {
+   "headword_gez": "ጽናዔ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "constance, firmness",
+   "attach_headwords": [
+    "ጽናዔ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽናዔ (noun)"
+  },
+  {
+   "headword_gez": "ሕምሥ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "belly, stomach",
+   "attach_headwords": [
+    "ሕምሥ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕምሥ (noun)"
+  },
+  {
+   "headword_gez": "እልኅቡስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Abyssinia",
+   "attach_headwords": [
+    "እልኅቡስ"
+   ],
+   "confidence": 0.9,
+   "ref": "እልኅቡስ (name)"
+  },
+  {
+   "headword_gez": "ዐሞን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Ammon, the Ammonites",
+   "attach_headwords": [
+    "ዐሞን"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐሞን (name)"
+  },
+  {
+   "headword_gez": "አራራት",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Ararat",
+   "attach_headwords": [
+    "አራራት"
+   ],
+   "confidence": 0.9,
+   "ref": "አራራት (name)"
+  },
+  {
+   "headword_gez": "ዳንያ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "judge",
+   "attach_headwords": [
+    "ዳንያ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳንያ (noun)"
+  },
+  {
+   "headword_gez": "ከላድዮን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Chaldaea",
+   "attach_headwords": [
+    "ከላድዮን"
+   ],
+   "confidence": 0.9,
+   "ref": "ከላድዮን (name)"
+  },
+  {
+   "headword_gez": "ቀሬጢን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Crete",
+   "attach_headwords": [
+    "ቀሬጢን"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀሬጢን (name)"
+  },
+  {
+   "headword_gez": "ኵርጅ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Georgia (a transcontinental country in the Caucasus region of Europe and Asia, on the coast of the Black Sea)",
+   "attach_headwords": [
+    "ኵርጅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኵርጅ (name)"
+  },
+  {
+   "headword_gez": "ጌርጌሴዎን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "the Girgashites",
+   "attach_headwords": [
+    "ጌርጌሴዎን"
+   ],
+   "confidence": 0.9,
+   "ref": "ጌርጌሴዎን (name)"
+  },
+  {
+   "headword_gez": "ከናኔዎን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "the Canaanites",
+   "attach_headwords": [
+    "ከናኔዎን"
+   ],
+   "confidence": 0.9,
+   "ref": "ከናኔዎን (name)"
+  },
+  {
+   "headword_gez": "ጽርእ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Greece",
+   "attach_headwords": [
+    "ጽርእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽርእ (name)"
+  },
+  {
+   "headword_gez": "አለዳስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Greece",
+   "attach_headwords": [
+    "አለዳስ"
+   ],
+   "confidence": 0.9,
+   "ref": "አለዳስ (name)"
+  },
+  {
+   "headword_gez": "ሐብስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prison, jail",
+   "attach_headwords": [
+    "ሐብስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐብስ (noun)"
+  },
+  {
+   "headword_gez": "ሞቅሕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "chain, shackles; jail, confinement, imprisonment",
+   "attach_headwords": [
+    "ሞቅሕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሞቅሕ (noun)"
+  },
+  {
+   "headword_gez": "ቆመ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to stand; to stop moving, remain in place; to stand around; to remain, persist, endure, withstand; to resist, stand firm; to stand apart, be separated",
+   "attach_headwords": [
+    "ቆመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቆመ (verb)"
+  },
+  {
+   "headword_gez": "ዘመረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to sing; to praise with songs, to sing psalms",
+   "attach_headwords": [
+    "ዘመረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘመረ (verb)"
+  },
+  {
+   "headword_gez": "መዝሙር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "psalm, hymn, sacred ode; book of psalms, psalter; psaltery, psalterium; a choir singing songs",
+   "attach_headwords": [
+    "መዝሙር"
+   ],
+   "confidence": 0.9,
+   "ref": "መዝሙር (noun)"
+  },
+  {
+   "headword_gez": "መዘምር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "singer of psalms; psalmist; cantor",
+   "attach_headwords": [
+    "መዘምር"
+   ],
+   "confidence": 0.9,
+   "ref": "መዘምር (noun)"
+  },
+  {
+   "headword_gez": "ጸሓፊ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "scribe; man of letters, scholar; writer; author of books; historian",
+   "attach_headwords": [
+    "ጸሓፊ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸሓፊ (noun)"
+  },
+  {
+   "headword_gez": "ሀገር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cultivated field, inhabited land, province, country; countryside, hamlet, villa; town, city; farmer, inhabitant of a land, urban resident",
+   "attach_headwords": [
+    "ሀገር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሀገር (noun)"
+  },
+  {
+   "headword_gez": "ደቂቅና",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "childhood",
+   "attach_headwords": [
+    "ደቂቅና"
+   ],
+   "confidence": 0.9,
+   "ref": "ደቂቅና (noun)"
+  },
+  {
+   "headword_gez": "ኖባ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Nubia",
+   "attach_headwords": [
+    "ኖባ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኖባ (name)"
+  },
+  {
+   "headword_gez": "ቃዴስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Mount Sinai",
+   "attach_headwords": [
+    "ቃዴስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቃዴስ (name)"
+  },
+  {
+   "headword_gez": "አልአሕመር",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "the Red Sea",
+   "attach_headwords": [
+    "አልአሕመር"
+   ],
+   "confidence": 0.9,
+   "ref": "አልአሕመር (name)"
+  },
+  {
+   "headword_gez": "ስርየት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "remission, forgiveness; expiation",
+   "attach_headwords": [
+    "ስርየት"
+   ],
+   "confidence": 0.9,
+   "ref": "ስርየት (noun)"
+  },
+  {
+   "headword_gez": "ጽዮን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Zion",
+   "attach_headwords": [
+    "ጽዮን"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽዮን (name)"
+  },
+  {
+   "headword_gez": "መስፍሕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "anvil; surface; measure; hammer, mallet",
+   "attach_headwords": [
+    "መስፍሕ"
+   ],
+   "confidence": 0.9,
+   "ref": "መስፍሕ (noun)"
+  },
+  {
+   "headword_gez": "ስግድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "almond tree; any nut tree",
+   "attach_headwords": [
+    "ስግድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስግድ (noun)"
+  },
+  {
+   "headword_gez": "ከርካዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "almond (fruit and tree); walnut (fruit and tree)",
+   "attach_headwords": [
+    "ከርካዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከርካዕ (noun)"
+  },
+  {
+   "headword_gez": "ለውዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "almond",
+   "attach_headwords": [
+    "ለውዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ለውዝ (noun)"
+  },
+  {
+   "headword_gez": "እም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mother",
+   "attach_headwords": [
+    "እም"
+   ],
+   "confidence": 0.9,
+   "ref": "እም (noun)"
+  },
+  {
+   "headword_gez": "እም",
+   "pos": "conj",
+   "pos_detail": null,
+   "meaning_en": "if, introduces the protasis of a conditional sentence",
+   "attach_headwords": [
+    "እም"
+   ],
+   "confidence": 0.9,
+   "ref": "እም (conj)"
+  },
+  {
+   "headword_gez": "ጸብእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "army, armed forces; host; war expedition, battle",
+   "attach_headwords": [
+    "ጸብእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸብእ (noun)"
+  },
+  {
+   "headword_gez": "ምጽባእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "castle, fortress, citadel",
+   "attach_headwords": [
+    "ምጽባእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምጽባእ (noun)"
+  },
+  {
+   "headword_gez": "ጸባኢ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "soldier, warrior, fighter",
+   "attach_headwords": [
+    "ጸባኢ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸባኢ (noun)"
+  },
+  {
+   "headword_gez": "ገውዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "walnut; nut in general (because the walnut isn’t really known in Ethiopia); odoriferous substance from hard plant products, perfume",
+   "attach_headwords": [
+    "ገውዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ገውዝ (noun)"
+  },
+  {
+   "headword_gez": "ጽሩር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cuirass; armor",
+   "attach_headwords": [
+    "ጽሩር"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽሩር (noun)"
+  },
+  {
+   "headword_gez": "ረክብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "assembly, meeting",
+   "attach_headwords": [
+    "ረክብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ረክብ (noun)"
+  },
+  {
+   "headword_gez": "ገብር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "servant, slave",
+   "attach_headwords": [
+    "ገብር"
+   ],
+   "confidence": 0.9,
+   "ref": "ገብር (noun)"
+  },
+  {
+   "headword_gez": "ሰንቡላ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "virgin",
+   "attach_headwords": [
+    "ሰንቡላ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰንቡላ (noun)"
+  },
+  {
+   "headword_gez": "መስፍን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prince, prefect, governor, satrap; judges of Israel",
+   "attach_headwords": [
+    "መስፍን"
+   ],
+   "confidence": 0.9,
+   "ref": "መስፍን (noun)"
+  },
+  {
+   "headword_gez": "ዶርሆ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "chicken; bird",
+   "attach_headwords": [
+    "ዶርሆ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዶርሆ (noun)"
+  },
+  {
+   "headword_gez": "ብሔር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "place, location; region, province, country; population, inhabitants, nations, dwellers; tribe, clan; parish, bishopric; world, earth",
+   "attach_headwords": [
+    "ብሔር"
+   ],
+   "confidence": 0.9,
+   "ref": "ብሔር (noun)"
+  },
+  {
+   "headword_gez": "ውሒዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "river, stream",
+   "attach_headwords": [
+    "ውሒዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ውሒዝ (noun)"
+  },
+  {
+   "headword_gez": "መካን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "place; space; occasion; inhabited place, region, land, seat; number place",
+   "attach_headwords": [
+    "መካን"
+   ],
+   "confidence": 0.9,
+   "ref": "መካን (noun)"
+  },
+  {
+   "headword_gez": "ግልባብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "veil; covering",
+   "attach_headwords": [
+    "ግልባብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ግልባብ (noun)"
+  },
+  {
+   "headword_gez": "ተክሪዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "proclamation, promulgation, edict (often clerical); blessing, sanctification",
+   "attach_headwords": [
+    "ተክሪዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተክሪዝ (noun)"
+  },
+  {
+   "headword_gez": "ከረዘ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to proclaim, preach",
+   "attach_headwords": [
+    "ከረዘ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከረዘ (verb)"
+  },
+  {
+   "headword_gez": "ዐምድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "column supporting member in a structure; stylite; obelisk, pillar; mast; stele, statue; scapus, pole of a candlestick; a column of text",
+   "attach_headwords": [
+    "ዐምድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐምድ (noun)"
+  },
+  {
+   "headword_gez": "መሀረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to teach, instruct; to educate, train, discipline",
+   "attach_headwords": [
+    "መሀረ"
+   ],
+   "confidence": 0.9,
+   "ref": "መሀረ (verb)"
+  },
+  {
+   "headword_gez": "ተመሀረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to be taught, be instructed; to learn; to consider, pay attention to",
+   "attach_headwords": [
+    "ተመሀረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተመሀረ (verb)"
+  },
+  {
+   "headword_gez": "ምልሓ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "knowledge, judgement, wisdom; wit",
+   "attach_headwords": [
+    "ምልሓ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምልሓ (noun)"
+  },
+  {
+   "headword_gez": "አእምሮ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "thought, knowledge; intelligence, intellect, discipline",
+   "attach_headwords": [
+    "አእምሮ"
+   ],
+   "confidence": 0.9,
+   "ref": "አእምሮ (noun)"
+  },
+  {
+   "headword_gez": "ናሕስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "copper; bronze",
+   "attach_headwords": [
+    "ናሕስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ናሕስ (noun)"
+  },
+  {
+   "headword_gez": "አርዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cedar",
+   "attach_headwords": [
+    "አርዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "አርዝ (noun)"
+  },
+  {
+   "headword_gez": "ዜና",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "announcement, message, news; rumor, reputation, fame; story, narration",
+   "attach_headwords": [
+    "ዜና"
+   ],
+   "confidence": 0.9,
+   "ref": "ዜና (noun)"
+  },
+  {
+   "headword_gez": "መልዕልተ",
+   "pos": "prep",
+   "pos_detail": null,
+   "meaning_en": "on, upon, on top of",
+   "attach_headwords": [
+    "መልዕልተ"
+   ],
+   "confidence": 0.9,
+   "ref": "መልዕልተ (prep)"
+  },
+  {
+   "headword_gez": "ጸለለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to hover, float; to fly",
+   "attach_headwords": [
+    "ጸለለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸለለ (verb)"
+  },
+  {
+   "headword_gez": "ብህለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to say; to speak; to call, name; to respond, answer; inquire, ask; to opine, relate",
+   "attach_headwords": [
+    "ብህለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ብህለ (verb)"
+  },
+  {
+   "headword_gez": "ብዙኅ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "much; long; many; more; truly, strongly, very; often, frequently, many times",
+   "attach_headwords": [
+    "ብዙኅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ብዙኅ (adj)"
+  },
+  {
+   "headword_gez": "ብዝኀት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "multitude",
+   "attach_headwords": [
+    "ብዝኀት"
+   ],
+   "confidence": 0.9,
+   "ref": "ብዝኀት (noun)"
+  },
+  {
+   "headword_gez": "ሰምዐ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to hear; to have the sense of hearing; to perceive with the ears, apprehend comprehend, discover, learn; to listen to, pay attention to, lend one's ears to; to hearken, hear the complaint, counsel, prayer of someone; to obey, comply with; to approve, assent, accept; to bear witness",
+   "attach_headwords": [
+    "ሰምዐ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰምዐ (verb)"
+  },
+  {
+   "headword_gez": "ዖፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bird",
+   "attach_headwords": [
+    "ዖፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዖፍ (noun)"
+  },
+  {
+   "headword_gez": "ኀይል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "life, power, force, energy; cause of strength; violence; a contest of strength; virtue, goodness, fortitude; power, ability",
+   "attach_headwords": [
+    "ኀይል"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀይል (noun)"
+  },
+  {
+   "headword_gez": "ትእዛዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "imperial power; order, mandate, edict, statute, command; law; testament; obedience",
+   "attach_headwords": [
+    "ትእዛዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ትእዛዝ (noun)"
+  },
+  {
+   "headword_gez": "ቈጽል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "leaf, leaves; page",
+   "attach_headwords": [
+    "ቈጽል"
+   ],
+   "confidence": 0.9,
+   "ref": "ቈጽል (noun)"
+  },
+  {
+   "headword_gez": "ተመሃሪ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "student, pupil, disciple",
+   "attach_headwords": [
+    "ተመሃሪ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተመሃሪ (noun)"
+  },
+  {
+   "headword_gez": "ተልሚድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "student, pupil, disciple",
+   "attach_headwords": [
+    "ተልሚድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተልሚድ (noun)"
+  },
+  {
+   "headword_gez": "ታሕት",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "below, under, underneath, beneath, downwards",
+   "attach_headwords": [
+    "ታሕት"
+   ],
+   "confidence": 0.9,
+   "ref": "ታሕት (adv)"
+  },
+  {
+   "headword_gez": "በረቀ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to lightning; to thunder",
+   "attach_headwords": [
+    "በረቀ"
+   ],
+   "confidence": 0.9,
+   "ref": "በረቀ (verb)"
+  },
+  {
+   "headword_gez": "ቀንአት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "galbanum or stacta",
+   "attach_headwords": [
+    "ቀንአት"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀንአት (noun)"
+  },
+  {
+   "headword_gez": "ሠቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sackcloth; a coarse fabric such as to make sacks; a vestment of such a fabric; a sack",
+   "attach_headwords": [
+    "ሠቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠቅ (noun)"
+  },
+  {
+   "headword_gez": "አቅሌስያ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "church",
+   "attach_headwords": [
+    "አቅሌስያ"
+   ],
+   "confidence": 0.9,
+   "ref": "አቅሌስያ (noun)"
+  },
+  {
+   "headword_gez": "መብልዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "food, sustenance",
+   "attach_headwords": [
+    "መብልዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "መብልዕ (noun)"
+  },
+  {
+   "headword_gez": "ደብር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mountain; mountain range, hills; city, metropolis; boundary, border; diocese; monastery, convent; church; alternative spelling of ዳብር (dabr)",
+   "attach_headwords": [
+    "ደብር"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብር (noun)"
+  },
+  {
+   "headword_gez": "ፄዋ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "exile; captivity",
+   "attach_headwords": [
+    "ፄዋ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፄዋ (noun)"
+  },
+  {
+   "headword_gez": "ፄወወ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to capture, take captive; to lead off, plunder, loot ( as cattle, goods); to lead people into exile; to conquer, subdue",
+   "attach_headwords": [
+    "ፄወወ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፄወወ (verb)"
+  },
+  {
+   "headword_gez": "ዐዋዲ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "herald",
+   "attach_headwords": [
+    "ዐዋዲ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐዋዲ (noun)"
+  },
+  {
+   "headword_gez": "ምዕዋድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "circuit, orbit; circle; sphere, globe",
+   "attach_headwords": [
+    "ምዕዋድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምዕዋድ (noun)"
+  },
+  {
+   "headword_gez": "ዕዋዴ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "globe, circuit, revolution; circle, cycle",
+   "attach_headwords": [
+    "ዕዋዴ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዕዋዴ (noun)"
+  },
+  {
+   "headword_gez": "ሠያጢ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "seller, vendor; merchant",
+   "attach_headwords": [
+    "ሠያጢ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠያጢ (noun)"
+  },
+  {
+   "headword_gez": "ክመ",
+   "pos": "prep",
+   "pos_detail": null,
+   "meaning_en": "like as",
+   "attach_headwords": [
+    "ክመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክመ (prep)"
+  },
+  {
+   "headword_gez": "ክመ",
+   "pos": "conj",
+   "pos_detail": null,
+   "meaning_en": "like, as; but, however, yet",
+   "attach_headwords": [
+    "ክመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክመ (conj)"
+  },
+  {
+   "headword_gez": "ክመ",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "almost, like; yourself, hisself, itself; not only _x_but also_y_; somewhat; only, just",
+   "attach_headwords": [
+    "ክመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ክመ (adv)"
+  },
+  {
+   "headword_gez": "ሰገም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "barley",
+   "attach_headwords": [
+    "ሰገም"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰገም (noun)"
+  },
+  {
+   "headword_gez": "አክሊል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "crown, diadem, tiara, mitre; taenia (a ribbon worn in the hair)",
+   "attach_headwords": [
+    "አክሊል"
+   ],
+   "confidence": 0.9,
+   "ref": "አክሊል (noun)"
+  },
+  {
+   "headword_gez": "ሥርው",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "root; origin, cause, beginning, principle; base, foundation; nerve, muscle",
+   "attach_headwords": [
+    "ሥርው"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥርው (noun)"
+  },
+  {
+   "headword_gez": "ሠርዌ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "beam, rafter, timber, column; trunk, stem, stalk; mast; beam of a weaver's loom",
+   "attach_headwords": [
+    "ሠርዌ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠርዌ (noun)"
+  },
+  {
+   "headword_gez": "ፈትል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "thread, yarn, cord; metallic wire; lamp-wick; spiderweb",
+   "attach_headwords": [
+    "ፈትል"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈትል (noun)"
+  },
+  {
+   "headword_gez": "ለፌ",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "thence, here and there, hither thither, from there; since, thenceforth; above, higher, over",
+   "attach_headwords": [
+    "ለፌ"
+   ],
+   "confidence": 0.9,
+   "ref": "ለፌ (adv)"
+  },
+  {
+   "headword_gez": "ህየ",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "there",
+   "attach_headwords": [
+    "ህየ"
+   ],
+   "confidence": 0.9,
+   "ref": "ህየ (adv)"
+  },
+  {
+   "headword_gez": "አላ",
+   "pos": "conj",
+   "pos_detail": null,
+   "meaning_en": "but, yet; however",
+   "attach_headwords": [
+    "አላ"
+   ],
+   "confidence": 0.9,
+   "ref": "አላ (conj)"
+  },
+  {
+   "headword_gez": "እመ",
+   "pos": "conj",
+   "pos_detail": null,
+   "meaning_en": "if, introduces the protasis of a conditional sentence",
+   "attach_headwords": [
+    "እመ"
+   ],
+   "confidence": 0.9,
+   "ref": "እመ (conj)"
+  },
+  {
+   "headword_gez": "ዝፍት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "pitch, tar, latex, even resin of a pine as well as asphalt",
+   "attach_headwords": [
+    "ዝፍት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዝፍት (noun)"
+  },
+  {
+   "headword_gez": "ተርጐመ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to translate",
+   "attach_headwords": [
+    "ተርጐመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተርጐመ (verb)"
+  },
+  {
+   "headword_gez": "ሞተ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to die",
+   "attach_headwords": [
+    "ሞተ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሞተ (verb)"
+  },
+  {
+   "headword_gez": "ፈጸመ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to execute, complete, carry out, fulfil; to finish, conclude",
+   "attach_headwords": [
+    "ፈጸመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈጸመ (verb)"
+  },
+  {
+   "headword_gez": "ውሉድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ወልድ (wäld)",
+   "attach_headwords": [
+    "ውሉድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ውሉድ (noun)"
+  },
+  {
+   "headword_gez": "ጸሐፈ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to write",
+   "attach_headwords": [
+    "ጸሐፈ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸሐፈ (verb)"
+  },
+  {
+   "headword_gez": "መጽሐፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "book; document; writing; inscription",
+   "attach_headwords": [
+    "መጽሐፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "መጽሐፍ (noun)"
+  },
+  {
+   "headword_gez": "ቀበረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to bury",
+   "attach_headwords": [
+    "ቀበረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀበረ (verb)"
+  },
+  {
+   "headword_gez": "መልአክ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "angel; messenger, legate; commander, ruler",
+   "attach_headwords": [
+    "መልአክ"
+   ],
+   "confidence": 0.9,
+   "ref": "መልአክ (noun)"
+  },
+  {
+   "headword_gez": "ቍንፍዝ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hedgehog; porcupine",
+   "attach_headwords": [
+    "ቍንፍዝ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቍንፍዝ (noun)"
+  },
+  {
+   "headword_gez": "ውዕላ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "an antelope or mountain goat",
+   "attach_headwords": [
+    "ውዕላ"
+   ],
+   "confidence": 0.9,
+   "ref": "ውዕላ (noun)"
+  },
+  {
+   "headword_gez": "ርግብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "dove, pigeon",
+   "attach_headwords": [
+    "ርግብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ርግብ (noun)"
+  },
+  {
+   "headword_gez": "መሀር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "The meaning of this term is uncertain. Possibilities include:; camels; goats; horses; camel foals",
+   "attach_headwords": [
+    "መሀር"
+   ],
+   "confidence": 0.9,
+   "ref": "መሀር (noun)"
+  },
+  {
+   "headword_gez": "መሀር",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "imperative of መሀረ (mähärä, “to teach”)",
+   "attach_headwords": [
+    "መሀር"
+   ],
+   "confidence": 0.9,
+   "ref": "መሀር (verb)"
+  },
+  {
+   "headword_gez": "ገብገብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "entrance room, vestibule, atrium",
+   "attach_headwords": [
+    "ገብገብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ገብገብ (noun)"
+  },
+  {
+   "headword_gez": "ጠሊ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "goat-child, kid; goat",
+   "attach_headwords": [
+    "ጠሊ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጠሊ (noun)"
+  },
+  {
+   "headword_gez": "ሀየል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ibex",
+   "attach_headwords": [
+    "ሀየል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሀየል (noun)"
+  },
+  {
+   "headword_gez": "እማት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of እም (ʾəmm, “mother”)",
+   "attach_headwords": [
+    "እማት"
+   ],
+   "confidence": 0.9,
+   "ref": "እማት (noun)"
+  },
+  {
+   "headword_gez": "ሳሬት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሣሬት (śaret)",
+   "attach_headwords": [
+    "ሳሬት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሳሬት (noun)"
+  },
+  {
+   "headword_gez": "ሣሬት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "spider; cobweb",
+   "attach_headwords": [
+    "ሣሬት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሣሬት (noun)"
+  },
+  {
+   "headword_gez": "ዘበጠ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to beat, to hit, to strike, to blow; to chastise, to beat for punishment etc.; to beat or strike as on an instrument to play, to pluck (as Serbo-Croatian svírati)",
+   "attach_headwords": [
+    "ዘበጠ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘበጠ (verb)"
+  },
+  {
+   "headword_gez": "ስብጥ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "rod, pointed shaft",
+   "attach_headwords": [
+    "ስብጥ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስብጥ (noun)"
+  },
+  {
+   "headword_gez": "ሐማሴን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Hamasien (a historical province of Eritrea)",
+   "attach_headwords": [
+    "ሐማሴን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐማሴን (name)"
+  },
+  {
+   "headword_gez": "ገቦ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "side, flank of the body and other things",
+   "attach_headwords": [
+    "ገቦ"
+   ],
+   "confidence": 0.9,
+   "ref": "ገቦ (noun)"
+  },
+  {
+   "headword_gez": "እክል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "food; corn, grain, field crop",
+   "attach_headwords": [
+    "እክል"
+   ],
+   "confidence": 0.9,
+   "ref": "እክል (noun)"
+  },
+  {
+   "headword_gez": "ሥራይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "piece of witchcraft, spell; healing, medical application; pharmacon, medicament",
+   "attach_headwords": [
+    "ሥራይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥራይ (noun)"
+  },
+  {
+   "headword_gez": "ሥራይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሢራይ (śiray, “a kind of costly vestment”)",
+   "attach_headwords": [
+    "ሥራይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥራይ (noun)"
+  },
+  {
+   "headword_gez": "ሢራይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "a kind of costly vestment",
+   "attach_headwords": [
+    "ሢራይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሢራይ (noun)"
+  },
+  {
+   "headword_gez": "ልጓም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bridle; halter, band, holdfast",
+   "attach_headwords": [
+    "ልጓም"
+   ],
+   "confidence": 0.9,
+   "ref": "ልጓም (noun)"
+  },
+  {
+   "headword_gez": "ሣዕር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "herb, grass, herbage, vegetation, hay",
+   "attach_headwords": [
+    "ሣዕር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሣዕር (noun)"
+  },
+  {
+   "headword_gez": "ዕጣን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "incense, odorament",
+   "attach_headwords": [
+    "ዕጣን"
+   ],
+   "confidence": 0.9,
+   "ref": "ዕጣን (noun)"
+  },
+  {
+   "headword_gez": "ልብን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "storax (Styrax officinalis, in particular the resin thereof)",
+   "attach_headwords": [
+    "ልብን"
+   ],
+   "confidence": 0.9,
+   "ref": "ልብን (noun)"
+  },
+  {
+   "headword_gez": "ዕንጐት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mountain plum (Ximenia americana)",
+   "attach_headwords": [
+    "ዕንጐት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዕንጐት (noun)"
+  },
+  {
+   "headword_gez": "ትርንጐ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "citron (Citrus medica)",
+   "attach_headwords": [
+    "ትርንጐ"
+   ],
+   "confidence": 0.9,
+   "ref": "ትርንጐ (noun)"
+  },
+  {
+   "headword_gez": "ትርንጕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ትርንጐ (tərəngʷä)",
+   "attach_headwords": [
+    "ትርንጕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ትርንጕ (noun)"
+  },
+  {
+   "headword_gez": "ዮም",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "today",
+   "attach_headwords": [
+    "ዮም"
+   ],
+   "confidence": 0.9,
+   "ref": "ዮም (adv)"
+  },
+  {
+   "headword_gez": "ገነት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "garden, park, or any luxuriant stead; Paradise",
+   "attach_headwords": [
+    "ገነት"
+   ],
+   "confidence": 0.9,
+   "ref": "ገነት (noun)"
+  },
+  {
+   "headword_gez": "ሥርናይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wheat",
+   "attach_headwords": [
+    "ሥርናይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥርናይ (noun)"
+  },
+  {
+   "headword_gez": "ተምር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "date (fruit and tree)",
+   "attach_headwords": [
+    "ተምር"
+   ],
+   "confidence": 0.9,
+   "ref": "ተምር (noun)"
+  },
+  {
+   "headword_gez": "እራሕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "palm of the hand; foot of a plant",
+   "attach_headwords": [
+    "እራሕ"
+   ],
+   "confidence": 0.9,
+   "ref": "እራሕ (noun)"
+  },
+  {
+   "headword_gez": "ሰበን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "kerchief, miter, scarf; handkerchief, sudary",
+   "attach_headwords": [
+    "ሰበን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰበን (noun)"
+  },
+  {
+   "headword_gez": "ከላዴዎን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Chaldean; magician",
+   "attach_headwords": [
+    "ከላዴዎን"
+   ],
+   "confidence": 0.9,
+   "ref": "ከላዴዎን (noun)"
+  },
+  {
+   "headword_gez": "ስናፔ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mustard (plant and spice)",
+   "attach_headwords": [
+    "ስናፔ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስናፔ (noun)"
+  },
+  {
+   "headword_gez": "ጻጾት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ጻጹት (ṣaṣut)",
+   "attach_headwords": [
+    "ጻጾት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጻጾት (noun)"
+  },
+  {
+   "headword_gez": "ጻጹት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "gnat; red ant",
+   "attach_headwords": [
+    "ጻጹት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጻጹት (noun)"
+  },
+  {
+   "headword_gez": "ፃፄ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "moth; worm",
+   "attach_headwords": [
+    "ፃፄ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፃፄ (noun)"
+  },
+  {
+   "headword_gez": "ዕፄ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "moth; worm",
+   "attach_headwords": [
+    "ዕፄ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዕፄ (noun)"
+  },
+  {
+   "headword_gez": "ሮማን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "pomegranate",
+   "attach_headwords": [
+    "ሮማን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሮማን (noun)"
+  },
+  {
+   "headword_gez": "ሞት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "death",
+   "attach_headwords": [
+    "ሞት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሞት (noun)"
+  },
+  {
+   "headword_gez": "ብርስን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "lentil",
+   "attach_headwords": [
+    "ብርስን"
+   ],
+   "confidence": 0.9,
+   "ref": "ብርስን (noun)"
+  },
+  {
+   "headword_gez": "ዲበ",
+   "pos": "prep",
+   "pos_detail": null,
+   "meaning_en": "to, on, for, imminent to, indicates direction, particularly movement over a thing; on account of, for the sake of; amongst, in addition to, on top of",
+   "attach_headwords": [
+    "ዲበ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዲበ (prep)"
+  },
+  {
+   "headword_gez": "ነቢት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ነቢይት (näbiyyət, “prophetess”)",
+   "attach_headwords": [
+    "ነቢት"
+   ],
+   "confidence": 0.9,
+   "ref": "ነቢት (noun)"
+  },
+  {
+   "headword_gez": "ነቢይት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prophetess",
+   "attach_headwords": [
+    "ነቢይት"
+   ],
+   "confidence": 0.9,
+   "ref": "ነቢይት (noun)"
+  },
+  {
+   "headword_gez": "ጎር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "neighbour",
+   "attach_headwords": [
+    "ጎር"
+   ],
+   "confidence": 0.9,
+   "ref": "ጎር (noun)"
+  },
+  {
+   "headword_gez": "ዐርክት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "female friend; snake",
+   "attach_headwords": [
+    "ዐርክት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐርክት (noun)"
+  },
+  {
+   "headword_gez": "ዐርክ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "friend; best man",
+   "attach_headwords": [
+    "ዐርክ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐርክ (noun)"
+  },
+  {
+   "headword_gez": "ገይስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "departure, journey, leave particularly in the morning, verbal noun of ጌሰ (gesä, “to go in the morning”)",
+   "attach_headwords": [
+    "ገይስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ገይስ (noun)"
+  },
+  {
+   "headword_gez": "ጌሰ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to depart, journey, to go or leave particularly in the morning",
+   "attach_headwords": [
+    "ጌሰ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጌሰ (verb)"
+  },
+  {
+   "headword_gez": "ጌሰም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tomorrow, morrow",
+   "attach_headwords": [
+    "ጌሰም"
+   ],
+   "confidence": 0.9,
+   "ref": "ጌሰም (noun)"
+  },
+  {
+   "headword_gez": "ጌሰም",
+   "pos": "adv",
+   "pos_detail": null,
+   "meaning_en": "tomorrow",
+   "attach_headwords": [
+    "ጌሰም"
+   ],
+   "confidence": 0.9,
+   "ref": "ጌሰም (adv)"
+  },
+  {
+   "headword_gez": "እብን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "stone",
+   "attach_headwords": [
+    "እብን"
+   ],
+   "confidence": 0.9,
+   "ref": "እብን (noun)"
+  },
+  {
+   "headword_gez": "አንቄ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hawk, kite",
+   "attach_headwords": [
+    "አንቄ"
+   ],
+   "confidence": 0.9,
+   "ref": "አንቄ (noun)"
+  },
+  {
+   "headword_gez": "ሲላን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "dill (Anethum graveolens)",
+   "attach_headwords": [
+    "ሲላን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሲላን (noun)"
+  },
+  {
+   "headword_gez": "ስለን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሲላን (silan)",
+   "attach_headwords": [
+    "ስለን"
+   ],
+   "confidence": 0.9,
+   "ref": "ስለን (noun)"
+  },
+  {
+   "headword_gez": "ሲለን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሲላን (silan)",
+   "attach_headwords": [
+    "ሲለን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሲለን (noun)"
+  },
+  {
+   "headword_gez": "ሰሊካ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cassia, Cinnamomum cassia syn. Cinnamomum aromaticum",
+   "attach_headwords": [
+    "ሰሊካ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰሊካ (noun)"
+  },
+  {
+   "headword_gez": "ጸልመት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "darkness, shade, shadow, dimness",
+   "attach_headwords": [
+    "ጸልመት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸልመት (noun)"
+  },
+  {
+   "headword_gez": "ጾላዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "stone, rock, cliff",
+   "attach_headwords": [
+    "ጾላዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጾላዕ (noun)"
+  },
+  {
+   "headword_gez": "ጽሌ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tablet",
+   "attach_headwords": [
+    "ጽሌ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽሌ (noun)"
+  },
+  {
+   "headword_gez": "ውሳጤ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "the inside (of something), the innermost part, the interior; chamber, room",
+   "attach_headwords": [
+    "ውሳጤ"
+   ],
+   "confidence": 0.9,
+   "ref": "ውሳጤ (noun)"
+  },
+  {
+   "headword_gez": "ስብከት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "preaching, proclaiming, announcing",
+   "attach_headwords": [
+    "ስብከት"
+   ],
+   "confidence": 0.9,
+   "ref": "ስብከት (noun)"
+  },
+  {
+   "headword_gez": "ፍሬ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fruit; seed; progeny, offspring",
+   "attach_headwords": [
+    "ፍሬ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፍሬ (noun)"
+  },
+  {
+   "headword_gez": "ፈርየ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to flower, to emit flowers; bear fruit; to come forth (of fruit)",
+   "attach_headwords": [
+    "ፈርየ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈርየ (verb)"
+  },
+  {
+   "headword_gez": "ሣህል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "mercy, clemency, leniency",
+   "attach_headwords": [
+    "ሣህል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሣህል (noun)"
+  },
+  {
+   "headword_gez": "ሰብእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "man, human, mankind; household servants, relatives, one's household (those living in the house); inhabitants, people, citizens, people of a country",
+   "attach_headwords": [
+    "ሰብእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰብእ (noun)"
+  },
+  {
+   "headword_gez": "ጽድቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "law, right, justness; merit; justice; innocence, piety, probity, uprightness, virtue, sanctity; imputed justice, justification; beneficence, mercy; restitution, absolution; wellbeing, health, safety; truth",
+   "attach_headwords": [
+    "ጽድቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽድቅ (noun)"
+  },
+  {
+   "headword_gez": "ድርዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "breastplate, coat of mail, harness",
+   "attach_headwords": [
+    "ድርዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ድርዕ (noun)"
+  },
+  {
+   "headword_gez": "ድርገት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "union, association, congregation; order, rank, class",
+   "attach_headwords": [
+    "ድርገት"
+   ],
+   "confidence": 0.9,
+   "ref": "ድርገት (noun)"
+  },
+  {
+   "headword_gez": "ጻህቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "desire; petition; lack, dearth, impecuniosity; care; study, effort, zeal; solicitude",
+   "attach_headwords": [
+    "ጻህቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጻህቅ (noun)"
+  },
+  {
+   "headword_gez": "ርትዐ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "rectitude, uprightness; probity, integrity, candor; rightness, legality; truth",
+   "attach_headwords": [
+    "ርትዐ"
+   ],
+   "confidence": 0.9,
+   "ref": "ርትዐ (noun)"
+  },
+  {
+   "headword_gez": "መላጼ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "knife, blade, razor used for shaving",
+   "attach_headwords": [
+    "መላጼ"
+   ],
+   "confidence": 0.9,
+   "ref": "መላጼ (noun)"
+  },
+  {
+   "headword_gez": "ሄኖክ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Enoch",
+   "attach_headwords": [
+    "ሄኖክ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሄኖክ (name)"
+  },
+  {
+   "headword_gez": "ጠራው",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "the Pleiades",
+   "attach_headwords": [
+    "ጠራው"
+   ],
+   "confidence": 0.9,
+   "ref": "ጠራው (noun)"
+  },
+  {
+   "headword_gez": "ሰይል",
+   "pos": null,
+   "pos_detail": "interjection",
+   "meaning_en": "woe! alas!",
+   "attach_headwords": [
+    "ሰይል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰይል (intj)"
+  },
+  {
+   "headword_gez": "ሰይል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "woe, sorrow, malum, calamity",
+   "attach_headwords": [
+    "ሰይል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰይል (noun)"
+  },
+  {
+   "headword_gez": "ሰይል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "foetus, embryo",
+   "attach_headwords": [
+    "ሰይል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰይል (noun)"
+  },
+  {
+   "headword_gez": "ሰይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "woe, anguish, malum, dolour",
+   "attach_headwords": [
+    "ሰይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰይ (noun)"
+  },
+  {
+   "headword_gez": "ከተበ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to write, to register",
+   "attach_headwords": [
+    "ከተበ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከተበ (verb)"
+  },
+  {
+   "headword_gez": "ዓመት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "year; era, epoch",
+   "attach_headwords": [
+    "ዓመት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዓመት (noun)"
+  },
+  {
+   "headword_gez": "አማዑት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bowels, entrails",
+   "attach_headwords": [
+    "አማዑት"
+   ],
+   "confidence": 0.9,
+   "ref": "አማዑት (noun)"
+  },
+  {
+   "headword_gez": "ባቄላ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "broad bean (Vicia faba)",
+   "attach_headwords": [
+    "ባቄላ"
+   ],
+   "confidence": 0.9,
+   "ref": "ባቄላ (noun)"
+  },
+  {
+   "headword_gez": "ንግሥት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "queen",
+   "attach_headwords": [
+    "ንግሥት"
+   ],
+   "confidence": 0.9,
+   "ref": "ንግሥት (noun)"
+  },
+  {
+   "headword_gez": "ጥንፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "prominence, superstructure; cornice, crossbeam of a building, joint between pillars etc.",
+   "attach_headwords": [
+    "ጥንፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጥንፍ (noun)"
+  },
+  {
+   "headword_gez": "ወቅፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bracelet, armlet",
+   "attach_headwords": [
+    "ወቅፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወቅፍ (noun)"
+  },
+  {
+   "headword_gez": "ባቢሎን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Babylon",
+   "attach_headwords": [
+    "ባቢሎን"
+   ],
+   "confidence": 0.9,
+   "ref": "ባቢሎን (name)"
+  },
+  {
+   "headword_gez": "አቶር",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Assyria",
+   "attach_headwords": [
+    "አቶር"
+   ],
+   "confidence": 0.9,
+   "ref": "አቶር (name)"
+  },
+  {
+   "headword_gez": "ፋርስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Persia, the Persians; Chaldaea, the Chaldaeans; Assyria, the Assyrians",
+   "attach_headwords": [
+    "ፋርስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፋርስ (name)"
+  },
+  {
+   "headword_gez": "ልብያ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Libya (Greco-Roman client state)",
+   "attach_headwords": [
+    "ልብያ"
+   ],
+   "confidence": 0.9,
+   "ref": "ልብያ (name)"
+  },
+  {
+   "headword_gez": "መቄዶንያ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Macedonia (an ancient Greek kingdom in Southeastern Europe)",
+   "attach_headwords": [
+    "መቄዶንያ"
+   ],
+   "confidence": 0.9,
+   "ref": "መቄዶንያ (name)"
+  },
+  {
+   "headword_gez": "ኖኅ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Noah",
+   "attach_headwords": [
+    "ኖኅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኖኅ (name)"
+  },
+  {
+   "headword_gez": "ሳሙኤል",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Samuel",
+   "attach_headwords": [
+    "ሳሙኤል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሳሙኤል (name)"
+  },
+  {
+   "headword_gez": "ስምዖን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Simon, Simeon",
+   "attach_headwords": [
+    "ስምዖን"
+   ],
+   "confidence": 0.9,
+   "ref": "ስምዖን (name)"
+  },
+  {
+   "headword_gez": "ስቅራጥ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Socrates",
+   "attach_headwords": [
+    "ስቅራጥ"
+   ],
+   "confidence": 0.9,
+   "ref": "ስቅራጥ (name)"
+  },
+  {
+   "headword_gez": "ሳባ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Sheba, Saba; the Sabaeans",
+   "attach_headwords": [
+    "ሳባ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሳባ (name)"
+  },
+  {
+   "headword_gez": "አስብስጥያ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Sebastia (Ancient Greco-Roman City), modern Sivas in Turkey",
+   "attach_headwords": [
+    "አስብስጥያ"
+   ],
+   "confidence": 0.9,
+   "ref": "አስብስጥያ (name)"
+  },
+  {
+   "headword_gez": "ሳኦል",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Saul",
+   "attach_headwords": [
+    "ሳኦል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሳኦል (name)"
+  },
+  {
+   "headword_gez": "ሲድራስ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Isidorus",
+   "attach_headwords": [
+    "ሲድራስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሲድራስ (name)"
+  },
+  {
+   "headword_gez": "ዝክር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "memory, remembrance, record, mention; sacrifice, memorial; commemoration, ode; grave, sepulcher; fame, renown",
+   "attach_headwords": [
+    "ዝክር"
+   ],
+   "confidence": 0.9,
+   "ref": "ዝክር (noun)"
+  },
+  {
+   "headword_gez": "ይስሐቅ",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Isaac",
+   "attach_headwords": [
+    "ይስሐቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ይስሐቅ (name)"
+  },
+  {
+   "headword_gez": "ሰዐት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "hour; specified term or moment in time",
+   "attach_headwords": [
+    "ሰዐት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰዐት (noun)"
+  },
+  {
+   "headword_gez": "ኀንዚር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "pig, swine",
+   "attach_headwords": [
+    "ኀንዚር"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀንዚር (noun)"
+  },
+  {
+   "headword_gez": "መዘነ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to weigh",
+   "attach_headwords": [
+    "መዘነ"
+   ],
+   "confidence": 0.9,
+   "ref": "መዘነ (verb)"
+  },
+  {
+   "headword_gez": "ሚዛን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "balance, scales; Libra",
+   "attach_headwords": [
+    "ሚዛን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሚዛን (noun)"
+  },
+  {
+   "headword_gez": "መትከፍት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shoulder; the yoke as the body part where a beast of burden carries load",
+   "attach_headwords": [
+    "መትከፍት"
+   ],
+   "confidence": 0.9,
+   "ref": "መትከፍት (noun)"
+  },
+  {
+   "headword_gez": "መትከፍ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of መትከፍት (mätkäft, “shoulder”)",
+   "attach_headwords": [
+    "መትከፍ"
+   ],
+   "confidence": 0.9,
+   "ref": "መትከፍ (noun)"
+  },
+  {
+   "headword_gez": "ኵናት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "lance, javelin, shorter or generic spear; sword; arms; war",
+   "attach_headwords": [
+    "ኵናት"
+   ],
+   "confidence": 0.9,
+   "ref": "ኵናት (noun)"
+  },
+  {
+   "headword_gez": "ከኒሳ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "congregation, synagogue, religion meeting",
+   "attach_headwords": [
+    "ከኒሳ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከኒሳ (noun)"
+  },
+  {
+   "headword_gez": "ኮር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "saddle",
+   "attach_headwords": [
+    "ኮር"
+   ],
+   "confidence": 0.9,
+   "ref": "ኮር (noun)"
+  },
+  {
+   "headword_gez": "ፋሲካ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Easter; Passover, Pesach; paschal lamb",
+   "attach_headwords": [
+    "ፋሲካ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፋሲካ (noun)"
+  },
+  {
+   "headword_gez": "አስተስርዮ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "atonement; Yom Kippur, the Day of Atonement",
+   "attach_headwords": [
+    "አስተስርዮ"
+   ],
+   "confidence": 0.9,
+   "ref": "አስተስርዮ (noun)"
+  },
+  {
+   "headword_gez": "ምዕራብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "west",
+   "attach_headwords": [
+    "ምዕራብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምዕራብ (noun)"
+  },
+  {
+   "headword_gez": "ጾም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fast",
+   "attach_headwords": [
+    "ጾም"
+   ],
+   "confidence": 0.9,
+   "ref": "ጾም (noun)"
+  },
+  {
+   "headword_gez": "ግብር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "action; labor, work; business; a (holy) office, ministry; art, work, craft; a workman",
+   "attach_headwords": [
+    "ግብር"
+   ],
+   "confidence": 0.9,
+   "ref": "ግብር (noun)"
+  },
+  {
+   "headword_gez": "ድንጋጌ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shore, bank",
+   "attach_headwords": [
+    "ድንጋጌ"
+   ],
+   "confidence": 0.9,
+   "ref": "ድንጋጌ (noun)"
+  },
+  {
+   "headword_gez": "ዘመድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "kin, family, relation, race",
+   "attach_headwords": [
+    "ዘመድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘመድ (noun)"
+  },
+  {
+   "headword_gez": "ወሰን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "limit, boundary, end",
+   "attach_headwords": [
+    "ወሰን"
+   ],
+   "confidence": 0.9,
+   "ref": "ወሰን (noun)"
+  },
+  {
+   "headword_gez": "ወረደ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to descend, go down (past tense)",
+   "attach_headwords": [
+    "ወረደ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወረደ (verb)"
+  },
+  {
+   "headword_gez": "ልደት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "birth",
+   "attach_headwords": [
+    "ልደት"
+   ],
+   "confidence": 0.9,
+   "ref": "ልደት (noun)"
+  },
+  {
+   "headword_gez": "ግዝረት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "circumcision",
+   "attach_headwords": [
+    "ግዝረት"
+   ],
+   "confidence": 0.9,
+   "ref": "ግዝረት (noun)"
+  },
+  {
+   "headword_gez": "ኖላዊ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shepherd",
+   "attach_headwords": [
+    "ኖላዊ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኖላዊ (noun)"
+  },
+  {
+   "headword_gez": "ኖመ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to sleep; to fall asleep; to rest; to die",
+   "attach_headwords": [
+    "ኖመ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኖመ (verb)"
+  },
+  {
+   "headword_gez": "ነውር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "blemish, stain, flaw, spot, defect",
+   "attach_headwords": [
+    "ነውር"
+   ],
+   "confidence": 0.9,
+   "ref": "ነውር (noun)"
+  },
+  {
+   "headword_gez": "ሢመት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "location, position, (place where something is put); office, function, position (as a clerical, ecclesiastical or civil office)",
+   "attach_headwords": [
+    "ሢመት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሢመት (noun)"
+  },
+  {
+   "headword_gez": "ፈርዖን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Pharaoh",
+   "attach_headwords": [
+    "ፈርዖን"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈርዖን (name)"
+  },
+  {
+   "headword_gez": "ጽዋዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "cup, chalice, goblet",
+   "attach_headwords": [
+    "ጽዋዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽዋዕ (noun)"
+  },
+  {
+   "headword_gez": "ጸባሕት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tax, tribute",
+   "attach_headwords": [
+    "ጸባሕት"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸባሕት (noun)"
+  },
+  {
+   "headword_gez": "ሕፄ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "dowry, bride-price",
+   "attach_headwords": [
+    "ሕፄ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕፄ (noun)"
+  },
+  {
+   "headword_gez": "ሕፍን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "handful",
+   "attach_headwords": [
+    "ሕፍን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕፍን (noun)"
+  },
+  {
+   "headword_gez": "ቍርባን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "sacrifice, offering, burnt-offering, oblation; the eucharist, the eucharistic bread",
+   "attach_headwords": [
+    "ቍርባን"
+   ],
+   "confidence": 0.9,
+   "ref": "ቍርባን (noun)"
+  },
+  {
+   "headword_gez": "ምሥዋዕ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "altar; sacrarium, adytum; sacrifice",
+   "attach_headwords": [
+    "ምሥዋዕ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምሥዋዕ (noun)"
+  },
+  {
+   "headword_gez": "ለብሰ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to clothe, dress",
+   "attach_headwords": [
+    "ለብሰ"
+   ],
+   "confidence": 0.9,
+   "ref": "ለብሰ (verb)"
+  },
+  {
+   "headword_gez": "ማእነም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "weaving, sewing",
+   "attach_headwords": [
+    "ማእነም"
+   ],
+   "confidence": 0.9,
+   "ref": "ማእነም (noun)"
+  },
+  {
+   "headword_gez": "ትጳዝዮን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "topaz",
+   "attach_headwords": [
+    "ትጳዝዮን"
+   ],
+   "confidence": 0.9,
+   "ref": "ትጳዝዮን (noun)"
+  },
+  {
+   "headword_gez": "ዘመረግድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "emerald",
+   "attach_headwords": [
+    "ዘመረግድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘመረግድ (noun)"
+  },
+  {
+   "headword_gez": "ሐመር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ship",
+   "attach_headwords": [
+    "ሐመር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐመር (noun)"
+  },
+  {
+   "headword_gez": "ሐመር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሖመር (ḥomär, “tamarind”)",
+   "attach_headwords": [
+    "ሐመር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐመር (noun)"
+  },
+  {
+   "headword_gez": "ፀምር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wool; a woolen garment, fleece",
+   "attach_headwords": [
+    "ፀምር"
+   ],
+   "confidence": 0.9,
+   "ref": "ፀምር (noun)"
+  },
+  {
+   "headword_gez": "ተድባብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "roof, canopy; cover, lid, shade",
+   "attach_headwords": [
+    "ተድባብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተድባብ (noun)"
+  },
+  {
+   "headword_gez": "ሐቅል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "field; desert, wilderness",
+   "attach_headwords": [
+    "ሐቅል"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐቅል (noun)"
+  },
+  {
+   "headword_gez": "ጸወን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fortress, citadel, stronghold",
+   "attach_headwords": [
+    "ጸወን"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸወን (noun)"
+  },
+  {
+   "headword_gez": "ማኅፈድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tower",
+   "attach_headwords": [
+    "ማኅፈድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ማኅፈድ (noun)"
+  },
+  {
+   "headword_gez": "ሞዐልት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "day; daytime, midday, noon; time",
+   "attach_headwords": [
+    "ሞዐልት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሞዐልት (noun)"
+  },
+  {
+   "headword_gez": "ሰቀለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to hang; kill by hanging, crucify",
+   "attach_headwords": [
+    "ሰቀለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰቀለ (verb)"
+  },
+  {
+   "headword_gez": "ሰቈረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to perforate, bore, pierce",
+   "attach_headwords": [
+    "ሰቈረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰቈረ (verb)"
+  },
+  {
+   "headword_gez": "ሰቆቃው",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "lamentation, mourning, wailing, dirge",
+   "attach_headwords": [
+    "ሰቆቃው"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰቆቃው (noun)"
+  },
+  {
+   "headword_gez": "ምሕረት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "compassion, pity, commiseration",
+   "attach_headwords": [
+    "ምሕረት"
+   ],
+   "confidence": 0.9,
+   "ref": "ምሕረት (noun)"
+  },
+  {
+   "headword_gez": "ምረር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bitterness, acridity, acerbity",
+   "attach_headwords": [
+    "ምረር"
+   ],
+   "confidence": 0.9,
+   "ref": "ምረር (noun)"
+  },
+  {
+   "headword_gez": "ጽላተ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "baldness; that on which something is written, tablet, stele, slab",
+   "attach_headwords": [
+    "ጽላተ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽላተ (noun)"
+  },
+  {
+   "headword_gez": "ምርዓይ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "pasture, fold",
+   "attach_headwords": [
+    "ምርዓይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ምርዓይ (noun)"
+  },
+  {
+   "headword_gez": "ወቀረ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to excavate, dig, cut",
+   "attach_headwords": [
+    "ወቀረ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወቀረ (verb)"
+  },
+  {
+   "headword_gez": "ድልው",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "worthy; deserving, meriting; prepared, ready, instructed",
+   "attach_headwords": [
+    "ድልው"
+   ],
+   "confidence": 0.9,
+   "ref": "ድልው (adj)"
+  },
+  {
+   "headword_gez": "ቀተለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to kill, slay; to commit murder; to fight, battle",
+   "attach_headwords": [
+    "ቀተለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀተለ (verb)"
+  },
+  {
+   "headword_gez": "ቀትል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "killing, murder",
+   "attach_headwords": [
+    "ቀትል"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀትል (noun)"
+  },
+  {
+   "headword_gez": "በከ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "vanity, emptiness, vacuousness",
+   "attach_headwords": [
+    "በከ"
+   ],
+   "confidence": 0.9,
+   "ref": "በከ (noun)"
+  },
+  {
+   "headword_gez": "ዐርብ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "eve of the sabbath, parasceue, Friday",
+   "attach_headwords": [
+    "ዐርብ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐርብ (noun)"
+  },
+  {
+   "headword_gez": "ምስትግባር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "market",
+   "attach_headwords": [
+    "ምስትግባር"
+   ],
+   "confidence": 0.9,
+   "ref": "ምስትግባር (noun)"
+  },
+  {
+   "headword_gez": "ዮናን",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Greece (an ancient region of Southeastern Europe, home of the Greeks)",
+   "attach_headwords": [
+    "ዮናን"
+   ],
+   "confidence": 0.9,
+   "ref": "ዮናን (name)"
+  },
+  {
+   "headword_gez": "ኦሪት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "the Torah, the Law; octateuch; Tanakh",
+   "attach_headwords": [
+    "ኦሪት"
+   ],
+   "confidence": 0.9,
+   "ref": "ኦሪት (noun)"
+  },
+  {
+   "headword_gez": "ሊሎ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "vulture",
+   "attach_headwords": [
+    "ሊሎ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሊሎ (noun)"
+  },
+  {
+   "headword_gez": "ድልጕማ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bangle, armlet or necklace",
+   "attach_headwords": [
+    "ድልጕማ"
+   ],
+   "confidence": 0.9,
+   "ref": "ድልጕማ (noun)"
+  },
+  {
+   "headword_gez": "ሕፅን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bosom, womb, lap; embrace; armpit; tutelage, guardianship; afterbirth",
+   "attach_headwords": [
+    "ሕፅን"
+   ],
+   "confidence": 0.9,
+   "ref": "ሕፅን (noun)"
+  },
+  {
+   "headword_gez": "መግል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "pus; blister, fester",
+   "attach_headwords": [
+    "መግል"
+   ],
+   "confidence": 0.9,
+   "ref": "መግል (noun)"
+  },
+  {
+   "headword_gez": "አነ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "I (first person singular subject pronoun)",
+   "attach_headwords": [
+    "አነ"
+   ],
+   "confidence": 0.9,
+   "ref": "አነ (pron)"
+  },
+  {
+   "headword_gez": "ሖመር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "tamarind (fruit and tree)",
+   "attach_headwords": [
+    "ሖመር"
+   ],
+   "confidence": 0.9,
+   "ref": "ሖመር (noun)"
+  },
+  {
+   "headword_gez": "አድባራት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ደብር m (däbr); a bishop's jurisdiction",
+   "attach_headwords": [
+    "አድባራት"
+   ],
+   "confidence": 0.9,
+   "ref": "አድባራት (noun)"
+  },
+  {
+   "headword_gez": "አድባር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ደብር m (däbr, “mountain”); mountains, hill country",
+   "attach_headwords": [
+    "አድባር"
+   ],
+   "confidence": 0.9,
+   "ref": "አድባር (noun)"
+  },
+  {
+   "headword_gez": "ዳብር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "territory; city; village",
+   "attach_headwords": [
+    "ዳብር"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳብር (noun)"
+  },
+  {
+   "headword_gez": "ዳብራት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ዳብር m (dabr, “territory”)",
+   "attach_headwords": [
+    "ዳብራት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳብራት (noun)"
+  },
+  {
+   "headword_gez": "ደብራት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "plural of ዳብር m (dabr, “territory”); mountains, hill country",
+   "attach_headwords": [
+    "ደብራት"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብራት (noun)"
+  },
+  {
+   "headword_gez": "ደብር ቅዱስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "according to tradition, a holy mountain on which the angles lived before the Deluge",
+   "attach_headwords": [
+    "ደብር ቅዱስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብር ቅዱስ (noun)"
+  },
+  {
+   "headword_gez": "ደብረ ሀገር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "metropolis",
+   "attach_headwords": [
+    "ደብረ ሀገር"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብረ ሀገር (noun)"
+  },
+  {
+   "headword_gez": "ዘደብረ ታቦር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Feast of the Transfiguration, celebrated in the Ethiopic calendar on the 13th of ነሐሴ (näḥäse, “August 7th - September 6th”), i.e., August 19th.",
+   "attach_headwords": [
+    "ዘደብረ ታቦር"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘደብረ ታቦር (noun)"
+  },
+  {
+   "headword_gez": "ደብረ ዘይት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Mount of Olives",
+   "attach_headwords": [
+    "ደብረ ዘይት"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብረ ዘይት (noun)"
+  },
+  {
+   "headword_gez": "ዘደብረ ዘይት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "name of the fourth Sunday of the fast before Easter.",
+   "attach_headwords": [
+    "ዘደብረ ዘይት"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘደብረ ዘይት (noun)"
+  },
+  {
+   "headword_gez": "ደብራዊ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "mountainous",
+   "attach_headwords": [
+    "ደብራዊ"
+   ],
+   "confidence": 0.9,
+   "ref": "ደብራዊ (adj)"
+  },
+  {
+   "headword_gez": "ዳቤር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shrine; sanctuary; innermost room; ecclesiastical council",
+   "attach_headwords": [
+    "ዳቤር"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳቤር (noun)"
+  },
+  {
+   "headword_gez": "ዳቢር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ዳቤር (daber, “shrine”); Debir, name of a Canaanite people in the Hebrew Bible, Judges 1:11.",
+   "attach_headwords": [
+    "ዳቢር"
+   ],
+   "confidence": 0.9,
+   "ref": "ዳቢር (noun)"
+  },
+  {
+   "headword_gez": "ዴቤቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fort, fortress; tower",
+   "attach_headwords": [
+    "ዴቤቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዴቤቅ (noun)"
+  },
+  {
+   "headword_gez": "ዘርቤን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "perfume",
+   "attach_headwords": [
+    "ዘርቤን"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘርቤን (noun)"
+  },
+  {
+   "headword_gez": "ዘርቤዶ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "guinea fowl",
+   "attach_headwords": [
+    "ዘርቤዶ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘርቤዶ (noun)"
+  },
+  {
+   "headword_gez": "የካ፟ቲት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Alternative spelling with gemination points of የካቲት (yäkkatit)",
+   "attach_headwords": [
+    "የካ፟ቲት"
+   ],
+   "confidence": 0.9,
+   "ref": "የካ፟ቲት (noun)"
+  },
+  {
+   "headword_gez": "ሎሎ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "alternative form of ሊሎ (lilo, “vulture”)",
+   "attach_headwords": [
+    "ሎሎ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሎሎ (noun)"
+  },
+  {
+   "headword_gez": "አጽባዕት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "finger, toe; a unit of measure",
+   "attach_headwords": [
+    "አጽባዕት"
+   ],
+   "confidence": 0.9,
+   "ref": "አጽባዕት (noun)"
+  },
+  {
+   "headword_gez": "ዐፅም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "bone",
+   "attach_headwords": [
+    "ዐፅም"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐፅም (noun)"
+  },
+  {
+   "headword_gez": "ጋንን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "demon",
+   "attach_headwords": [
+    "ጋንን"
+   ],
+   "confidence": 0.9,
+   "ref": "ጋንን (noun)"
+  },
+  {
+   "headword_gez": "ነግሠ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to rule, reign; to become king, ruler",
+   "attach_headwords": [
+    "ነግሠ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነግሠ (verb)"
+  },
+  {
+   "headword_gez": "ሐፀነ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to nurse, nourish; to suckle; to rear, bring up; to train, educate; to foster, take care of",
+   "attach_headwords": [
+    "ሐፀነ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐፀነ (verb)"
+  },
+  {
+   "headword_gez": "ላዕለ",
+   "pos": "prep",
+   "pos_detail": null,
+   "meaning_en": "above, on, upon; over; against; about, concerning",
+   "attach_headwords": [
+    "ላዕለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ላዕለ (prep)"
+  },
+  {
+   "headword_gez": "ጸምአ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to thirst",
+   "attach_headwords": [
+    "ጸምአ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸምአ (verb)"
+  },
+  {
+   "headword_gez": "ጽምእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "thirst",
+   "attach_headwords": [
+    "ጽምእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽምእ (noun)"
+  },
+  {
+   "headword_gez": "ጽሙእ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "thirsty, parched",
+   "attach_headwords": [
+    "ጽሙእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጽሙእ (adj)"
+  },
+  {
+   "headword_gez": "አጽምአ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to make thirsty, cause thirst",
+   "attach_headwords": [
+    "አጽምአ"
+   ],
+   "confidence": 0.9,
+   "ref": "አጽምአ (verb)"
+  },
+  {
+   "headword_gez": "አርስጣጣሉ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wizard",
+   "attach_headwords": [
+    "አርስጣጣሉ"
+   ],
+   "confidence": 0.9,
+   "ref": "አርስጣጣሉ (noun)"
+  },
+  {
+   "headword_gez": "ፈየተ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to rob, to plunder, to spoliate",
+   "attach_headwords": [
+    "ፈየተ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈየተ (verb)"
+  },
+  {
+   "headword_gez": "ብሉይ ኪዳን",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "Old Testament",
+   "attach_headwords": [
+    "ብሉይ ኪዳን"
+   ],
+   "confidence": 0.9,
+   "ref": "ብሉይ ኪዳን (noun)"
+  },
+  {
+   "headword_gez": "ሐበሠ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to collect; to gather together (objects, people, or resources).; to unite as a people; to belong to the Habash people.",
+   "attach_headwords": [
+    "ሐበሠ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐበሠ (verb)"
+  },
+  {
+   "headword_gez": "ውስተ",
+   "pos": "prep",
+   "pos_detail": null,
+   "meaning_en": "In, into",
+   "attach_headwords": [
+    "ውስተ"
+   ],
+   "confidence": 0.9,
+   "ref": "ውስተ (prep)"
+  },
+  {
+   "headword_gez": "ፈጽሐ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to crush, grind, mill, smash, hew",
+   "attach_headwords": [
+    "ፈጽሐ"
+   ],
+   "confidence": 0.9,
+   "ref": "ፈጽሐ (verb)"
+  },
+  {
+   "headword_gez": "ዐቢይ",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "large, big, great",
+   "attach_headwords": [
+    "ዐቢይ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዐቢይ (adj)"
+  },
+  {
+   "headword_gez": "ከይሲ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "dragon, serpent",
+   "attach_headwords": [
+    "ከይሲ"
+   ],
+   "confidence": 0.9,
+   "ref": "ከይሲ (noun)"
+  },
+  {
+   "headword_gez": "ራድእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "helper, disciple",
+   "attach_headwords": [
+    "ራድእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ራድእ (noun)"
+  },
+  {
+   "headword_gez": "ታቦት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "ark",
+   "attach_headwords": [
+    "ታቦት"
+   ],
+   "confidence": 0.9,
+   "ref": "ታቦት (noun)"
+  },
+  {
+   "headword_gez": "አርዌ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "wild animal, beast",
+   "attach_headwords": [
+    "አርዌ"
+   ],
+   "confidence": 0.9,
+   "ref": "አርዌ (noun)"
+  },
+  {
+   "headword_gez": "ሰማዒ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "listener, hearer, audience; witness; martyr",
+   "attach_headwords": [
+    "ሰማዒ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰማዒ (noun)"
+  },
+  {
+   "headword_gez": "ፀር",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "enemy, foe",
+   "attach_headwords": [
+    "ፀር"
+   ],
+   "confidence": 0.9,
+   "ref": "ፀር (noun)"
+  },
+  {
+   "headword_gez": "ፍርሀት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "fear",
+   "attach_headwords": [
+    "ፍርሀት"
+   ],
+   "confidence": 0.9,
+   "ref": "ፍርሀት (noun)"
+  },
+  {
+   "headword_gez": "ዘርእ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "seed; issue, offspring, progeny",
+   "attach_headwords": [
+    "ዘርእ"
+   ],
+   "confidence": 0.9,
+   "ref": "ዘርእ (noun)"
+  },
+  {
+   "headword_gez": "እኅው",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "brother; countryman, neighbor, compatriate, tribesman",
+   "attach_headwords": [
+    "እኅው"
+   ],
+   "confidence": 0.9,
+   "ref": "እኅው (noun)"
+  },
+  {
+   "headword_gez": "ርዴ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "usury, interest",
+   "attach_headwords": [
+    "ርዴ"
+   ],
+   "confidence": 0.9,
+   "ref": "ርዴ (noun)"
+  },
+  {
+   "headword_gez": "አጋር",
+   "pos": "noun",
+   "pos_detail": "proper",
+   "meaning_en": "Hagar, the handmaiden of Sarah, Abraham's wife, who she gave to him to bear him children",
+   "attach_headwords": [
+    "አጋር"
+   ],
+   "confidence": 0.9,
+   "ref": "አጋር (name)"
+  },
+  {
+   "headword_gez": "ሤጥ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "trade, business, buying and selling; price, estimation, value",
+   "attach_headwords": [
+    "ሤጥ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሤጥ (noun)"
+  },
+  {
+   "headword_gez": "አስተብቋዒ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "supplicant, requester",
+   "attach_headwords": [
+    "አስተብቋዒ"
+   ],
+   "confidence": 0.9,
+   "ref": "አስተብቋዒ (noun)"
+  },
+  {
+   "headword_gez": "ወይጠል",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "roe-deer, a wild female goat",
+   "attach_headwords": [
+    "ወይጠል"
+   ],
+   "confidence": 0.9,
+   "ref": "ወይጠል (noun)"
+  },
+  {
+   "headword_gez": "ምኔት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "monastery",
+   "attach_headwords": [
+    "ምኔት"
+   ],
+   "confidence": 0.9,
+   "ref": "ምኔት (noun)"
+  },
+  {
+   "headword_gez": "ተጽናስ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "poverty, need, want, penury",
+   "attach_headwords": [
+    "ተጽናስ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተጽናስ (noun)"
+  },
+  {
+   "headword_gez": "ሰትየ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to drink",
+   "attach_headwords": [
+    "ሰትየ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሰትየ (verb)"
+  },
+  {
+   "headword_gez": "ኀርየ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to choose, select, prefer, opt for",
+   "attach_headwords": [
+    "ኀርየ"
+   ],
+   "confidence": 0.9,
+   "ref": "ኀርየ (verb)"
+  },
+  {
+   "headword_gez": "ጸግበ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to be satisfied, be sated, eat enough, eat one's fill",
+   "attach_headwords": [
+    "ጸግበ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጸግበ (verb)"
+  },
+  {
+   "headword_gez": "አእመነ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to cause to believe; to persuade; to convert",
+   "attach_headwords": [
+    "አእመነ"
+   ],
+   "confidence": 0.9,
+   "ref": "አእመነ (verb)"
+  },
+  {
+   "headword_gez": "ነሥአ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to take up, pick up, raise up; to take away; to capture, seize",
+   "attach_headwords": [
+    "ነሥአ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነሥአ (verb)"
+  },
+  {
+   "headword_gez": "ወፅአ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to leave, go out, exit; to depart, set out; to come out, emerge; to emigrate; to go up, proceed from",
+   "attach_headwords": [
+    "ወፅአ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወፅአ (verb)"
+  },
+  {
+   "headword_gez": "ልማድ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "custom, norm, usage, habit, practice",
+   "attach_headwords": [
+    "ልማድ"
+   ],
+   "confidence": 0.9,
+   "ref": "ልማድ (noun)"
+  },
+  {
+   "headword_gez": "ቀለለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to be light (in weight); to be tolerable, convenient; to be swift, quick",
+   "attach_headwords": [
+    "ቀለለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ቀለለ (verb)"
+  },
+  {
+   "headword_gez": "አዳም",
+   "pos": "adj",
+   "pos_detail": null,
+   "meaning_en": "delightful, pleasant, sweet, beautiful; venerable, good",
+   "attach_headwords": [
+    "አዳም"
+   ],
+   "confidence": 0.9,
+   "ref": "አዳም (adj)"
+  },
+  {
+   "headword_gez": "ተወለጠ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to be changed, altered, transformed, transmuted; to be transfigured; to be transferred to another; to change one's clothing, dress",
+   "attach_headwords": [
+    "ተወለጠ"
+   ],
+   "confidence": 0.9,
+   "ref": "ተወለጠ (verb)"
+  },
+  {
+   "headword_gez": "ወለጠ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to change alter; to change clothing",
+   "attach_headwords": [
+    "ወለጠ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወለጠ (verb)"
+  },
+  {
+   "headword_gez": "ሠርም",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "the abyss, the deep",
+   "attach_headwords": [
+    "ሠርም"
+   ],
+   "confidence": 0.9,
+   "ref": "ሠርም (noun)"
+  },
+  {
+   "headword_gez": "ለሀበ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to burn, emit flames",
+   "attach_headwords": [
+    "ለሀበ"
+   ],
+   "confidence": 0.9,
+   "ref": "ለሀበ (verb)"
+  },
+  {
+   "headword_gez": "ነተገ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to decrease diminish, to take away; to decrease, wane, diminish, fail, lack, fall",
+   "attach_headwords": [
+    "ነተገ"
+   ],
+   "confidence": 0.9,
+   "ref": "ነተገ (verb)"
+  },
+  {
+   "headword_gez": "ወደየ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to cast, throw, put on",
+   "attach_headwords": [
+    "ወደየ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወደየ (verb)"
+  },
+  {
+   "headword_gez": "ወረወ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to cast, throw, put on",
+   "attach_headwords": [
+    "ወረወ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወረወ (verb)"
+  },
+  {
+   "headword_gez": "ጋግ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "chain, irons, yoke",
+   "attach_headwords": [
+    "ጋግ"
+   ],
+   "confidence": 0.9,
+   "ref": "ጋግ (noun)"
+  },
+  {
+   "headword_gez": "ወዐለ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to delay, stay, linger, tarry; to remain in a state, continue doing a thing",
+   "attach_headwords": [
+    "ወዐለ"
+   ],
+   "confidence": 0.9,
+   "ref": "ወዐለ (verb)"
+  },
+  {
+   "headword_gez": "ፍኖት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "journey, way; road, path, way",
+   "attach_headwords": [
+    "ፍኖት"
+   ],
+   "confidence": 0.9,
+   "ref": "ፍኖት (noun)"
+  },
+  {
+   "headword_gez": "ሥንት",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "urine",
+   "attach_headwords": [
+    "ሥንት"
+   ],
+   "confidence": 0.9,
+   "ref": "ሥንት (noun)"
+  },
+  {
+   "headword_gez": "ንሕነ",
+   "pos": "pron",
+   "pos_detail": null,
+   "meaning_en": "we (first person plural subject pronoun)",
+   "attach_headwords": [
+    "ንሕነ"
+   ],
+   "confidence": 0.9,
+   "ref": "ንሕነ (pron)"
+  },
+  {
+   "headword_gez": "ራፋኢ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "reparator, restitutor, medicus, repairer, restorer, doctor",
+   "attach_headwords": [
+    "ራፋኢ"
+   ],
+   "confidence": 0.9,
+   "ref": "ራፋኢ (noun)"
+  },
+  {
+   "headword_gez": "ናፋያ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to fan, winnow, sift",
+   "attach_headwords": [
+    "ናፋያ"
+   ],
+   "confidence": 0.9,
+   "ref": "ናፋያ (verb)"
+  },
+  {
+   "headword_gez": "ሐይቅ",
+   "pos": "noun",
+   "pos_detail": null,
+   "meaning_en": "shore, seashore, riverbank",
+   "attach_headwords": [
+    "ሐይቅ"
+   ],
+   "confidence": 0.9,
+   "ref": "ሐይቅ (noun)"
+  },
+  {
+   "headword_gez": "አኀዘ",
+   "pos": "verb",
+   "pos_detail": null,
+   "meaning_en": "to take, catch",
+   "attach_headwords": [
+    "አኀዘ"
+   ],
+   "confidence": 0.9,
+   "ref": "አኀዘ (verb)"
+  }
+ ],
+ "sentences": [],
+ "translations": []
+}

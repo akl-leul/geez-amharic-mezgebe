@@ -1,0 +1,6848 @@
+{
+ "source_id": "geezswitch",
+ "fetched_at": "2026-11-28T10:12:13Z",
+ "entries": [],
+ "sentences": [
+  {
+   "text_gez": "ውእቱ አሚረ ተናገርኮሙ በራእይ ለደቂቅከ ፤ ወትቤ እሬሲ ረድኤተ በላዕለ ኀይል ወአልዐልኩ ኅሩየ እምሕዝብየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 1,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:18"
+  },
+  {
+   "text_gez": "ወተምዕዐ እግዚአብሔር መዐተ ላዕለ ሕዝቡ ፤ ወአስቆረሮሙ ለርስቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 2,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:37"
+  },
+  {
+   "text_gez": "ለይኩን እዴከ ላዕለ ብእሴ የማንከ ፤ በወልደ እጓለ እመሕያው ዘአጽናዕከ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 3,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:55"
+  },
+  {
+   "text_gez": "ሰብእሰ ከንቶ ይመስል ፤ ወመዋዕሊሁኒ ከመ ጽላሎት የኀልፍ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 4,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:56"
+  },
+  {
+   "text_gez": "ዘይዔዝዝ ትፍሥሕተ ለኰሉ ምድር ፤ አድባረ ጽዮን በገቦ መስዕ ሀገሩ ለንጉሥ ዐቢይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 5,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:57"
+  },
+  {
+   "text_gez": "ዘይገለብቦ ለሰማይ በደመና ወያስተዴሉ ክረምተ ለምድር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 6,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:85"
+  },
+  {
+   "text_gez": "ለይግብኡ ድኅሬሆሙ ወይትኀፈሩ እለ መከሩ እኩየ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 7,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:95"
+  },
+  {
+   "text_gez": "ብዙኅ ሕማሞሙ ለጻድቃን ፤ ወእምኵሉ ያድኅኖሙ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 8,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:117"
+  },
+  {
+   "text_gez": "ውስተ ባሕር ፍኖትከ ወአሰርከኒ ውስተ ማይ ብዙኅ ፤ ወኢይትዐወቅ አሰርከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 9,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:152"
+  },
+  {
+   "text_gez": "ወአጽንዓ ለዓለም ከመ ኢታንቀልቅል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 10,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:158"
+  },
+  {
+   "text_gez": "እስመ ሠምረ እግዚአብሔር በሕዝብ ፤ ወያሌዕሎሙ ለየዋሃን በአድኅኖቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 11,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:169"
+  },
+  {
+   "text_gez": "እስመ ከመ ሣዕር ፍጡነ ይየብሱ ፤ ወከመ ኀመልማል ኀምል ፍጡነ ይወድቁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 12,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:227"
+  },
+  {
+   "text_gez": "እስመ እቤ ኢትረስየኒ ስላተ ጸላእየ ፤ ወእመኒ ድኅፀ ሰኰናየ ያዐብዩ አፉሆሙ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 13,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:234"
+  },
+  {
+   "text_gez": "ርድእኒ ወአድኅነኒ ፤ ወኣነብብ በኵነኔከ በኵሉ ጊዜ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 14,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:237"
+  },
+  {
+   "text_gez": "አድለቅለቃ ለምድር ወሆካ ፤ ወፈወስከ ቍስላ እስመ ምንቀልቀለት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 15,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:282"
+  },
+  {
+   "text_gez": "መሐለ እግዚአብሔር ወኢይኔስሕ ፤ አንተ ካህኑ ለዓለም ፤ በከመ ሢመቱ ለመልከ ጼዴቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 16,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:310"
+  },
+  {
+   "text_gez": "እምነ ጽዮን ይብል ሰብእ ወብእሲ ተወልደ በውስቴታ ፤ ወወእቱ ልዑል ሳረራ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 17,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:317"
+  },
+  {
+   "text_gez": "ሰላም ብዙኅ ለእለ ያፍቅሩ ስመከ ፤ ወአልቦሙ ዕቅፍተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 18,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:318"
+  },
+  {
+   "text_gez": "ወቈጽላኒ ኢይትነገፍ ፤ ወኵሎ ዘገብረ ይፌጽም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 19,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:324"
+  },
+  {
+   "text_gez": "እግዚአብሔር አምላከ መድኀኒትየ ፤ ዕለትየ ጸራኅኩ ኀቤከ ወሌሊትየኒ ቅድሜከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 20,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:330"
+  },
+  {
+   "text_gez": "አፉየ ይነግር ጥበበ ፤ ወሕሊና ልብየ ምክረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 21,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:349"
+  },
+  {
+   "text_gez": "ወይስግዱ ቅድሜሁ ኵሎሙ በሐውርተ አሕዛብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 22,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:353"
+  },
+  {
+   "text_gez": "በከመ ሰማዕነ ከማሁ ርኢነ በሀገረ እግዚአ ኀያላን በሀገረ አምላክነ ፤ እግዚአብሔር ሳረራ ለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 23,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:375"
+  },
+  {
+   "text_gez": "ለምንት እግዚኦ ትገድፍ ጸሎትየ ፤ ወትመይጥ ገጸከ እምኔየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 24,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:404"
+  },
+  {
+   "text_gez": "ይትባረክ እግዚአብሔር በኵሉ መዋዕል ፤ ይረድአነ አምላክነ ወመድኀኒነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 25,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:420"
+  },
+  {
+   "text_gez": "ይነግራ ሰማያት ጽድቀ ዚአሁ ፤ እስመ እግዚአብሔር መኰንን ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 26,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:495"
+  },
+  {
+   "text_gez": "ወኢዕረፍተ ለመላትሕየ ። እስከ እረክብ መካኖ ለእግዚአብሔር ፤ ወማኅደሮ ለአምላከ ያዕቆብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 27,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:500"
+  },
+  {
+   "text_gez": "ለምንት እፈርህ እምዕለት እኪት ፤ ኃጢአተ ሰኰናየ ዐገተኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 28,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:541"
+  },
+  {
+   "text_gez": "ተሰፈውኩ አድኅኖተከ እግዚኦ ፤ ወዐቀብኩ ትእዛዘከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 29,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:549"
+  },
+  {
+   "text_gez": "እመኒ ርኀብኩ ኢይስእለከ ፤ እስመ ዚአየ ውእቱ ኵሉ ዓለም በምልኡ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 30,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:572"
+  },
+  {
+   "text_gez": "ሕማም ወምንዳቤ ረከበኒ ፤ ወትእዛዝከሰ ተመሀርየ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 31,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:612"
+  },
+  {
+   "text_gez": "ወይቤልዎ ሰብኡ ለዳዊት ናሁኬ ንሕነ ሀለውነ ውስተ ይሁዳ ወንፈርሀ ወእፎኬ ንከውን ለእመ ሖርነ ውስተ ቄዐላ ወቦእነ ውስተ በርባሮሙ ለኢሎፍሊ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 32,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:616"
+  },
+  {
+   "text_gez": "እስመ ሰበረ ኆኃተ ብርት ፤ ወቀጥቀጠ መናስግተ ኀጺን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 33,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:639"
+  },
+  {
+   "text_gez": "ለምንት ትቴክዚ ነፍስየ ወለምንት ተሀውክኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 34,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:648"
+  },
+  {
+   "text_gez": "ስምዐነ አምላክነ ወመድኀኒነ ፤ ተስፋሆሙ ለኵሎሙ አጽናፈ ምድር ወለእለሂ ውስተ ባሕር ርሑቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 35,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:655"
+  },
+  {
+   "text_gez": "እግዚኦ በከመ ብዙኀ ሕማማ ለልብየ ፤ ናዝዞትከ አስተፈሥሓ ለነፍስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 36,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:662"
+  },
+  {
+   "text_gez": "ደቀሰት ነፍስየ እምሐዘን ፤ አጽንዐኒ በነቢብከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 37,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:704"
+  },
+  {
+   "text_gez": "ውስተ ኲሓቲሃ ሰቀልነ ዕንዚራቲነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 38,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:705"
+  },
+  {
+   "text_gez": "እስመ ዐሠርቱ ምእት ዐመት በቅድሜከ ከመ ዕለት እንተ ትማልም ኀለፈት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 39,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:728"
+  },
+  {
+   "text_gez": "ይትባረክ እግዚአብሔር አምላከ እስራኤል ፤ ዘገብረ መንክረ ባሕቲቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 40,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:762"
+  },
+  {
+   "text_gez": "ከመ ኢይንብብ አፉየ ግብረ እጓለ እመሕያው በእንተ ቃለ ከናፍሪከ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 41,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:787"
+  },
+  {
+   "text_gez": "ወተዘርዉ ሕዝብ እምነ ሰቂማ ወአተዉ ኵሎሙ ውስተ አብያቲሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 42,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:790"
+  },
+  {
+   "text_gez": "ይቤ እግዚአብሔር ወፂእየ እገብእ ፤ ወእትመየጥ እንተ ቀላየ ባሕር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 43,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:797"
+  },
+  {
+   "text_gez": "ወወሀበ ኀይሎሙ ለተፄውዎ ፤ ወሥኖሙኒ ውስተ እደ ፀሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 44,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:799"
+  },
+  {
+   "text_gez": "ይትመየጡ ሰርከ ወይርኀቡ ከመ ከልብ ፤ ወይዑዱ ሀገር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 45,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:852"
+  },
+  {
+   "text_gez": "ወባሕቱ እግዚአብሔር ይሰብር አርእስተ ጸላእቱ ፤ ወበከተማ ሥዕርቶሙ የሐውር ጌጋዮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 46,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:963"
+  },
+  {
+   "text_gez": "ተዘከሮሙ እግዚኦ ለደቂቀ ኤዶም በዕለተ ኢየሩሳሌም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 47,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:964"
+  },
+  {
+   "text_gez": "ወርእዩ እስራኤል እደ ዐቢየ ዘገብረ እግዚአብሔር ለግብጽ ወፈርሀ ሕዝብ እግዚአብሔር ወአምኑ በእግዚአብሔር ወሙሴሃኒ አዕበዩ ላእኮ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 48,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:968"
+  },
+  {
+   "text_gez": "እስመ ምክሐ ኀይሎሙ እንተ ፤ ወበሣህልከ ይትሌዐል ቀርንነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 49,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:987"
+  },
+  {
+   "text_gez": "ዝንቱ ነዳይ ጸርኀ ወእግዚአብሔር ሰምዖ ፤ ወእምኵሉ ምንዳቤሁ አድኀኖ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 50,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:996"
+  },
+  {
+   "text_gez": "ፈነወ እምአርያም ወነሥአኒ ፤ ወተመጠወኒ እማይ ብዙኅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 51,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:999"
+  },
+  {
+   "text_gez": "ወደወዩ ወውኅዱ ፤ በሕማም እኩይ ወበጻዕር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 52,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1036"
+  },
+  {
+   "text_gez": "እስመ ሐወጸ እምሰማየ መቅደሱ ፤ እግዚአብሔር ሐወጸ እምሰማይ ዲበ ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 53,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1059"
+  },
+  {
+   "text_gez": "ጸገብነ እምበረከተ ቤትከ ቅዱስ ጽርሕከ ወመንክር በጽዱቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 54,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1073"
+  },
+  {
+   "text_gez": "እስመ ውእቱ ይቤ ወኮኑ ፤ ወውእቱ አዘዘ ወተፈጥሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 55,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1076"
+  },
+  {
+   "text_gez": "ወአቀመ ስምዐ ለያዕቆብ ፤ ወለእስራኤል ኪዳኖ ዘለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 56,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1165"
+  },
+  {
+   "text_gez": "ሰማያት ይነግራ ስብሐተ እግዚአብሔር ፤ ወግብረ እደዊሁ ያየድዓ ሰማያት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 57,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1169"
+  },
+  {
+   "text_gez": "አፉየ ከሠትከ ወነፍስየ አናኅኩ ፤ እስመ ትእዛዘከ አፍቀርኩ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 58,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1204"
+  },
+  {
+   "text_gez": "እዝነ ቦሙ ወኢይሰምዑ ፤ አንፈ ቦሙ ወኢያጼንዉ ። እደ ቦሙ ወኢይገሱ ፤ እግረ ቦሙ ወኢየሐውሩ ፤ ወኢይነቡ በጐራዒቶሙ ። ወአልቦሙ መንፈሰ ውስተ አፉሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 59,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1223"
+  },
+  {
+   "text_gez": "ደምፁ ወተሐመጉ ማያቲሆሙ ፤ ወአድለቅለቁ አድባር እምኀይሉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 60,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1235"
+  },
+  {
+   "text_gez": "ወደንገፀኒ ልብየ በላዕሌየ ፤ ወመጽአኒ ድንጋፄ ሞት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 61,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1249"
+  },
+  {
+   "text_gez": "ናሁ እግዚአብሔር ይረድአኒ ፤ ወእግዚእየ ያድኅና ለነፍስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 62,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1266"
+  },
+  {
+   "text_gez": "ንዑ ስምዑኒ ወእንግርክሙ ኵልክሙ እለ ትፈርህዎ ለእግዚአብሔር ፤ መጠነ ገብረ ላቲ ለነፍስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 63,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1302"
+  },
+  {
+   "text_gez": "ወደቂቆሙኒ እስከ ለዓለም ፤ ይበንሩ ዲበ መንበርከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 64,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1349"
+  },
+  {
+   "text_gez": "ወኢይሁቦን ሁከተ ለእገሪከ ፤ ወኢይዴቅስ ዘየዐቅበከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 65,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1388"
+  },
+  {
+   "text_gez": "ወኢያዕር ወልደ ማናሴ ሖረ ወነሥአ አዕጻዳቲሆሙ ወሰመይዎን አዕጻዳተ ኢያዕር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 66,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1393"
+  },
+  {
+   "text_gez": "ዕቀበኒ እግዚኦ እስመ ኪያከ ተወከልኩ ። እብሉ ለእግዚአብሔር እግዚእየ አንተ ፤ እስመ ኢትፈቅዳ ለሠናይትየ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 67,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1420"
+  },
+  {
+   "text_gez": "እምሥራቀ ፀሐይ ወእስከነ ዐርብ ፤ ይትአኰት ስሙ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 68,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1423"
+  },
+  {
+   "text_gez": "አፉሁ ለጻድቅ ይትሜሀር ጥበበ ፤ ወልሳኑ ይነብብ ጽድቀ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 69,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1440"
+  },
+  {
+   "text_gez": "ተዘከርኩ በሌሊት ስመከ እግዚኦ ፤ ወዐቀብኩ ሕገከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 70,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1452"
+  },
+  {
+   "text_gez": "ዘገብረ ተአምረ በግብጽ ፤ ወመንክረ በሐቅለ ጣኔዎስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 71,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1471"
+  },
+  {
+   "text_gez": "አፅምኡ ሕዝብየ ሕግየ ፤ ወጽልዉ እዝነክሙ ኀበ ቃለ አፉየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 72,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1472"
+  },
+  {
+   "text_gez": "ርዕደት ወአድለቅለቀት ምድር ወአንቀልቀሉ መሰረታተ አድባር ፤ ወተሀውኩ እስመ ተምዖሙ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 73,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1496"
+  },
+  {
+   "text_gez": "ወሣህልየሰ ኢይበልእ እምኔሆሙ ፤ ወኢይዔምፅ በጸድቅየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 74,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1507"
+  },
+  {
+   "text_gez": "እስመ ናሁ ጽድቀ አፍቀርከ ፤ ዘኢይትነበብ ኅቡአ ጥበብከ አይዳዕከኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 75,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1522"
+  },
+  {
+   "text_gez": "ወያእምሩ ከመ አምላከ ያዕቆብ ይኴንን እስከ አጽናፈ ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 76,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1525"
+  },
+  {
+   "text_gez": "ወእምብርሃነ ገጹ ኀለፋ ደመናት ቅድሜሁ ፤ በረድ ወአፍሓመ እሳት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 77,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1532"
+  },
+  {
+   "text_gez": "ይገንዩ ለከ እግዚኦ ኵሎሙ ነገሥተ ምድር ፤ እስመ ሰምዑ ኵሎ ቃለ አፉከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 78,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1534"
+  },
+  {
+   "text_gez": "ወኰነኖሙ ለእስራኤል በመዋዕለ አሎፍል መጽሐፈ-መሳፍንት- ዓመተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 79,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1559"
+  },
+  {
+   "text_gez": "ፍኖተከ እግዚኦ አምረኒ ፤ ወአሰረ ዚአከ ምህረኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 80,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1561"
+  },
+  {
+   "text_gez": "ዘረወ ወወሀበ ለነዳይ ወጽድቁኒ ይነብር ለዓለመ ዓለም ፤ ወይትሌዐል ቀርኑ በክብር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 81,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1582"
+  },
+  {
+   "text_gez": "ወትዘከር ኅጢአተ አቡሁ በቅድመ እግዚአብሔር ፤ ወኢይደምሰስ ጌጋያ ለእሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 82,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1661"
+  },
+  {
+   "text_gez": "ብፁዕ ብእሲ ዘይፈርሆ ለእግዚአብሔር ፤ ወዘይፈቅድ ትእዛዞ ፈድፋደ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 83,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1673"
+  },
+  {
+   "text_gez": "ሰብአ ወእንስሳ ታድኅን እግዚኦ ። በከመ አብዛኅከ ምሕረተከ እግዚኦ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 84,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1675"
+  },
+  {
+   "text_gez": "ወእምድልው ጽርሐ መቅደሱ ፤ ወርእየ ላዕለ ኵሎሙ እለ ኅዱራን ዲበ ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 85,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1695"
+  },
+  {
+   "text_gez": "እስመ አልቦ ጽድቀ ውስተ አፉሆሙ ፤ ወልቦሙኒ ከንቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 86,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1752"
+  },
+  {
+   "text_gez": "እለ አብልኁ ልሳኖሙ ከመ አርዌ ምድር ፤ ወወሰቁ ቀስቶሙ ለገቢረ መሪር ። ከመ ይቅትልዎ ለንጹሕ በጽሚት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 87,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1763"
+  },
+  {
+   "text_gez": "አሕባለ ወረው ሊተ የአኅዙኒ ፤ ወርስትየሰ እኁዝ ውእቱ ሊተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 88,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1786"
+  },
+  {
+   "text_gez": "ወወደየ እዴሁ ላዕሌሁ ወሤሞ በከመ አዘዞ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 89,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1799"
+  },
+  {
+   "text_gez": "አዝዝ እግዚኦ በኀይልከ ፤ ወአጽንዖ እግዚኦ ለዝንቱ ዘሠራዕከ ለነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 90,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1812"
+  },
+  {
+   "text_gez": "ወጻድቃንሰ ይወርስዋ ለምድር ፤ ወይነብሩ ውስቴታ ለዓለመ ዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 91,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1828"
+  },
+  {
+   "text_gez": "ምንት እማንቱ ኈልቆን ለመዋዕልየ ከመ ኣእምር ለምንት እዴኀር አነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 92,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1832"
+  },
+  {
+   "text_gez": "ዘያወፅኦሙ ለነፋሳት እመዛግብቲሆሙ ። ዘቀተለ ኵሎ በኵሮሙ ለግብጽ ፤ እምሰብእ ወእስከ እንስሳ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 93,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1868"
+  },
+  {
+   "text_gez": "ወእቤሎ ለእግዚአብሔር አምላኪየ አንተ ፤ ወአፅምአኒ ቃለ ስእለትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 94,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1869"
+  },
+  {
+   "text_gez": "ዘየኀድር በረድኤተ ልዑል ፤ ወይነብር ውስተ ጽላሎቱ ለአምላከ ሰማይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 95,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1906"
+  },
+  {
+   "text_gez": "ወትእምርቶሂ ኢናአምር ፤ ወአልቦ እንከ ነቢየ ፤ ወንሕነሂ ኢናአምር እንከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 96,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:1984"
+  },
+  {
+   "text_gez": "ዘይፈልጥ ማእከለ ርኩስ ወማእከለ ንጹሕ ወታሌብዎሙ ለደቂቀ እስራኤል እምነ ሕያው ዘይበልዑ ወእምነ ሕያው ዘኢይበልዑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 97,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2000"
+  },
+  {
+   "text_gez": "ኢይምጽአኒ እግረ ትዕቢት ፤ ወእደ ኃጥእ ኢይሁከኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 98,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2002"
+  },
+  {
+   "text_gez": "በቃለ አሚን ወትፍሥሕት ደምፁ እለ ይገብሩ በዓለ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 99,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2060"
+  },
+  {
+   "text_gez": "እለ ትፈርህዎ ልእግዚአብሔር ሰብሕዎ ፤ ኵልክሙ ዘርዐ ያዕቆብ አክብርዎ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 100,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2072"
+  },
+  {
+   "text_gez": "ኩነኒ አምላኪየ ወመድኀንየ ውስተ ብሔር ጽኑዕ ከመ ታድኅነኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 101,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2101"
+  },
+  {
+   "text_gez": "ወአርአይኮሙ ዕፁባተ ለሕዝብከ ፤ ወአስተይከነ ወይነ መደንግፀ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 102,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2106"
+  },
+  {
+   "text_gez": "ክብር ሞቱ ለጻድቅ በቅድመ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 103,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2119"
+  },
+  {
+   "text_gez": "በዝኁ እምስዕርተ ርእስየ እለ ይጸልኡኒ በከንቱ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 104,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2132"
+  },
+  {
+   "text_gez": "ወከመ ሞጣሕት ትዌልጦሙ ወይትዌለጡ ። ወአንተሰ አንተ ክመ ፤ ወዐመቲከኒ ዘኢየኀልቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 105,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2148"
+  },
+  {
+   "text_gez": "ምንተ ይሁብከ ወምንተ ይዌስኩከ በእንተ ከናፍረ ጕሕሉት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 106,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2174"
+  },
+  {
+   "text_gez": "ዘአኮ ምዉታን ይሴብሑከ እግዚኦ ፤ ወኢኵሎሙ እለ ይወርዱ ውስተ ሲኦል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 107,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2180"
+  },
+  {
+   "text_gez": "ወለትውልደ ትውልድ ጽድቅከ ፤ ሳረርካ ለምድር ወትነብር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 108,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2198"
+  },
+  {
+   "text_gez": "ትነዝኀኒ በአዛብ ወእነጽሕ ፤ ተኀፅበኒ እምበረድ እጸዐዱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 109,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2202"
+  },
+  {
+   "text_gez": "ውስተ ክብየ ኀባእኩ ነቢበከ ፤ ከመ ኢየአብስ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 110,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2256"
+  },
+  {
+   "text_gez": "ወደቂቀ ብንያም ባዕል ወቦኮር ወአሲቤር ወእሉ እሙንቱ ደቂቀ ባዕል ጌራ ወኖሔማን ወኤሒ ወሮስ ወመፊም ወጌራ ወለዶ ለአራድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 111,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2268"
+  },
+  {
+   "text_gez": "ተሣሀለኒ እግዚኦ እስመ ኀቤከ እጸርኅ ኵሎ አሚረ ። ወአስተፈሥሓ ለነፍሰ ገብርከ ፤ እስመ ኀቤከ አንቃዕደውኩ ነፍስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 112,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2276"
+  },
+  {
+   "text_gez": "ወአንሰ ኪያከ ተወከልኩ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 113,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2278"
+  },
+  {
+   "text_gez": "ወደንገፁ ኵሎሙ እለ ርእይዎሙ ። ወፈርሁ ኵሉ ሰብእ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 114,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2291"
+  },
+  {
+   "text_gez": "ወይወስዱ ለንጉሥ ደናግለ ድኅሬሃ ፤ ወቢጻሂ ይወስዱ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 115,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2349"
+  },
+  {
+   "text_gez": "ይኄይስ ኅዳጥ ዘበጽድቅ ፤ እምብዙኅ ብዕለ ኃጥኣን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 116,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2378"
+  },
+  {
+   "text_gez": "ዝናመ ፈቃዱ ዘፈለጠ እግዚአብሔር ለርስትከ ፤ እመኒ ደክመ አንተ ታጸንዖ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 117,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2401"
+  },
+  {
+   "text_gez": "ፍርሀት ወረዐድ አኀዘኒ ፤ ወደፈነኒ ጽልመት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 118,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2469"
+  },
+  {
+   "text_gez": "ወሶበሂ ይትዋቀሥ ይፃእ ተመዊኦ ፤ ወጸሎቱሂ ትኩኖ ጌጋየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 119,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2488"
+  },
+  {
+   "text_gez": "ወአንሰ በጸሎትየ ኀበ እግዚአብሔር ሣህሉ ለእግዚአብሔር በጊዜሁ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 120,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2518"
+  },
+  {
+   "text_gez": "መጦከ ሕዝበከ ዘእንበለ ሤጥ ፤ ወአልቦ ብዝኀ ለይባቤነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 121,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2539"
+  },
+  {
+   "text_gez": "እስመ ኮንኩ ከመ ዝቅ ውስተ አስሐትያ ፤ ወኵነኔከሰ ኢረሳዕኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 122,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2588"
+  },
+  {
+   "text_gez": "፮ ፤ ዋው ። ወይምጻእ ላዕሌየ ምሕረትከ እግዚኦ ፤ እግዚኦ አድኅኖትከ በከመ ነቢብከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 123,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2590"
+  },
+  {
+   "text_gez": "እሙንቱሰ ለከንተ ኀሠሥዌ ለነፍስየ ፤ ለይባኡ ውስተ መዓምቅቲሃ ለምድር ። ወይግብኡ ውስተ እደ ሰይፍ ፤ ክፍለ ቈናጽል ለይኩኑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 124,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2642"
+  },
+  {
+   "text_gez": "ቃለ ትፍሥሕት ውስተ አብያቲሆሙ ለጻድቃን ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 125,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2695"
+  },
+  {
+   "text_gez": "ወይጸንሕ ወይንዑ ምስለ ብዑላን ከመ ይቅትሎ ለንጹሕ በጽሚት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 126,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2730"
+  },
+  {
+   "text_gez": "ዘይሁቦሙ ለነገሥት መድኀኒተ ፤ ዘአድኀኖ ለዳዊት ገብሩ አምኲናት እኪት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 127,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2753"
+  },
+  {
+   "text_gez": "እለ ይትናገሩ ሰላመ ምስለ ቢጾሙ ፤ ወእኩይ ውስተ ልቦሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 128,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2760"
+  },
+  {
+   "text_gez": "ኢትፍርሆ ለሰብእ ሶበ ይብዕል ፤ ወሶበ ይበዝኅ ክብረ ቤቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 129,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2774"
+  },
+  {
+   "text_gez": "ብዙኃን እለ ይቤሉ መኑ ያርእየነ ሠናይቶ ፤ ተዐውቀ በላዕሌነ ብርሃነ ገጽከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 130,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2800"
+  },
+  {
+   "text_gez": "ንበውእ እንከሰ ውስተ አብያቲሁ ፤ ወንሰግድ ውስተ መካን ኀበ ቆመ እግረ እግዚእነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 131,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2834"
+  },
+  {
+   "text_gez": "ዘይፌውሶሙ ለቍሱላነ ልብ ፤ ወይፀምም ሎሙ ቍስሎሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 132,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2871"
+  },
+  {
+   "text_gez": "ደክመ በተጽናስ ኀይልየ ፤ ወአንቀልቀለ ኵሉ አዕጽምትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 133,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2919"
+  },
+  {
+   "text_gez": "ወኢይትኃበር ውስተ ማኅበሮሙ ዘደም ወኢይዜከር አስማቲሆሙ በአፉየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 134,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2958"
+  },
+  {
+   "text_gez": "ሲሳየ ኮነኒ አንብዕየ መዐልተ ወሌሊተ ፤ እስመ ይብሉኒ ኵሎ አሚረ አይቴ ውእቱ አምላክከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 135,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2959"
+  },
+  {
+   "text_gez": "እግዚአብሔር የዐቅቦሙ ለፈላስያን ወይትወከፎሙ ለአቤራት ወለእጓለ ማውታ ፤ ወያመስን ፍኖተ ኃጥኣን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 136,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2973"
+  },
+  {
+   "text_gez": "ልብየኒ ወሥጋየኒ ተፈሥሐ በእግዚአብሔር ሕያው ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 137,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:2993"
+  },
+  {
+   "text_gez": "ታድለቀልቅ እምቅድመ ገጹ ኵላ ምድር ። በልዎሙ ለኣሕዛብ ከመ እግዚአብሔር ነግሠ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 138,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3006"
+  },
+  {
+   "text_gez": "ወይሡዑ ሎቱ መሥዋዕተ ስብሐት ፤ ወይንግሩ ግብሮ በትፍሥሕት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 139,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3012"
+  },
+  {
+   "text_gez": "ፈላሲ አነ ውስተ ምድር ፤ ኢትኅባእ እምኔየ ትእዛዘከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 140,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3040"
+  },
+  {
+   "text_gez": "ንዑ ወትርአዩ ገብሮ ለእግዚአብሔር ፤ ዘገብረ መንክረ በዲበ ምድር ። ይስዕር ፀብአ እስከ አጽናፈ ምድር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 141,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3077"
+  },
+  {
+   "text_gez": "ምንተኑ አዐስዮ ለእግዚአብሔር ፤ በእንተ ኵሉ ዘገብረ ሊተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 142,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3079"
+  },
+  {
+   "text_gez": "በእንተዝ ይጼሊ ኀቤከ ኵሉ ጻድቅ በጊዜ ርቱዕ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 143,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3119"
+  },
+  {
+   "text_gez": "ይትፌሥሓ ሰማያት ወትትሐሠይ ምድር ፤ ወትትከወስ ባሕር በምልኣ ። ትትሐሠይ ገዳም ወኵሉ ዘውስቴታ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 144,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3145"
+  },
+  {
+   "text_gez": "ሰብሑ ለስመ እግዚአብሔር ፤ ሰብሕዎ አግብርቲሁ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 145,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3199"
+  },
+  {
+   "text_gez": "ወአንሰ በእግዚአብሔር እወከልኩ ። እትፌሣሕ ወእትሐሠይ በአድኅኖትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 146,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3213"
+  },
+  {
+   "text_gez": "ናሁ ኢይዴቅስ ወኢይነውም ዘየዐቅቦ ለእስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 147,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3236"
+  },
+  {
+   "text_gez": "ገባሬ ሣህል እግዚአብሔር ፤ ወይፈትሕ ለኵሉ ግፉዓን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 148,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3244"
+  },
+  {
+   "text_gez": "አኀዝከኒ እዴየ ዘየማን ። ወበምክረ ዚአከ መራሕከኒ ፤ ወምስለ ስብሐት ተወከፍከኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 149,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3252"
+  },
+  {
+   "text_gez": "እስመ ኀይልየ ወጸወንየ አንተ ፤ ወበእንተ ስምከ ምርሐኒ ወሴስየኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 150,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3258"
+  },
+  {
+   "text_gez": "ወአንጐድጐደ እግዚአብሔር በሰማያት ወልዑል ወሀበ ቃሉ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 151,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3280"
+  },
+  {
+   "text_gez": "ወበትእዛዝከ ይቀውም ዕለት ፤ እስመ ኵሎ ቀነይከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 152,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3288"
+  },
+  {
+   "text_gez": "ከመዝ አርኢ የማነከ ፤ ለምሁራን ልብ በጥበብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 153,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3344"
+  },
+  {
+   "text_gez": "ተዘከር ሣህለከ እግዚኦ ወምሕረተከኒ ፤ እስመ ለዓለም ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 154,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3347"
+  },
+  {
+   "text_gez": "ይብልዑ ነዳያን ወይጽገቡ ወይሴብሕዎ ለእግዚአብሔር ኵሎሙ እለ የኀሥዎ ፤ ወየሐዩ ልቦሙ ለዓለመ ዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 155,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3348"
+  },
+  {
+   "text_gez": "ወተንሥአ ፊንሐስ ወአድኀኖሙ ፤ ወኀደገ ብድብድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 156,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3353"
+  },
+  {
+   "text_gez": "ደንገፁ አሕዛብ ወተመይጡ ነገሥት ፤ ወሀበ ቃሎ ልዑል ወአድለቅለቀት ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 157,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3401"
+  },
+  {
+   "text_gez": "ኣምኀፅን ኀቤከ ኀይልየ ፤ እስመ አምላኪየ ወምስካይየ አንተ ። ይብጽሐኒ ሣህሉ ለአምላኪየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 158,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3417"
+  },
+  {
+   "text_gez": "ወሠራዕከ ማእደ በቅድሜየ በአንጻሪሆሙ ለእለ ይሣቅዩኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 159,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3494"
+  },
+  {
+   "text_gez": "ወአድባር አንፈርዐጹ ከመ ሐራጊት ፤ ወአውግርኒ ከመ መሓስአ አባግዕ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 160,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3538"
+  },
+  {
+   "text_gez": "እምሥራቀ ፀሓይ እስከነ ዐረብ ። ወእምጽዮን ሥነ ስብሐቲሁ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 161,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3547"
+  },
+  {
+   "text_gez": "ወኢተለወኒ ልብ ጠዋይ ። ሶበ ተግሕሠ እኩይ እምኔየ ኢያእመርኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 162,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3562"
+  },
+  {
+   "text_gez": "ቃለ እግዚአብሔር ላዕለ መየት ። አምላከ ስብሐት አንጐድጐደ ፤ እግዚአብሔር ላዕለ ማያት ብዙኅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 163,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3584"
+  },
+  {
+   "text_gez": "ወተለዐለ ማይ መልዕልተ ምድር ምእተ ወኀምሳ ዕለተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 164,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3635"
+  },
+  {
+   "text_gez": "ናሁ ከመዝ ይትባረክ ብእሲ ዘይፈርሆ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 165,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3661"
+  },
+  {
+   "text_gez": "የዐስየኒ እግዚአብሔር በከመ ጽድቅየ ፤ ወይፈድየኒ በከመ ንጹሐ እደውየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 166,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3664"
+  },
+  {
+   "text_gez": "ወእሙን ኵሉ ትእዛዙ ። ወጽኑዕ ለዓለመ ዓለም ፤ ወግቡር በጽድቅ ወበርትዕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 167,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3677"
+  },
+  {
+   "text_gez": "እስመ መዐልተ ወሌሊተ ዕጉት ውስተ አረፋቲሃ ፤ ዐመፃ ወስራሕ ወኀጢአት ማእከላ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 168,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3722"
+  },
+  {
+   "text_gez": "ወባረኮሙ ወበዝኁ ፈድፋደ ፤ ወኢያውኀደ ሎሙ እንስሳሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 169,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3724"
+  },
+  {
+   "text_gez": "እግዚኦ ነጽር ውስተ ረዲኦትየ ፤ እግዚኦ አፍጥን ረዳኦትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 170,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3743"
+  },
+  {
+   "text_gez": "ወኮንኩ ከመ ንዋይ ዘተሐጕለ ። እስመ ሰማዕኩ ድምፀ ብዙኃን እለ ዐገቱኒ ዐውድየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 171,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3756"
+  },
+  {
+   "text_gez": "እስመ አንተ ተስፋየ እግዚኦ ፤ እግዚእየ ተሰፈውኩከ እምንእስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 172,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3761"
+  },
+  {
+   "text_gez": "ላዕለ ጻድቃኑ ወላዕለ እለ ይመይጡ ልቦሙ ኀቤሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 173,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3801"
+  },
+  {
+   "text_gez": "ወይሁዳ ንጉሥየ ። ወሞአብ ካህን ተስፋየ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 174,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3807"
+  },
+  {
+   "text_gez": "ደቂቀ ስምዖን የምኤል ወያሚን ወአኦድ ወያክን ወሳኦር ወሰኡል ዘእምነ ፈኒስ ከናናዊት ዝውእቱ ትውልዱ ለስምዖን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 175,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3825"
+  },
+  {
+   "text_gez": "ናሁ ሠናይ ወናሁ አዳም ፤ ሶበ ይሄልዉ አኀው ኅቡረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 176,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3828"
+  },
+  {
+   "text_gez": "አንተ እግዚኦ ኢታርሕቅ ሣህለከ እምኔየ ፤ ምሕረትከ ወጽድቅከ ዘልፈ ይርከባኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 177,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3844"
+  },
+  {
+   "text_gez": "አምላከ ኀያላን ተመየጥሶ ፤ ሐውጽ እምሰማይ ወርኢ ወተሣሀላ ለዛ ዐጸደ ወይን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 178,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3849"
+  },
+  {
+   "text_gez": "ወአቀሞኒ ውስተ ኰኵሕ ለእገርየ ወአጽንዖኒ ለመካይድየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 179,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:3969"
+  },
+  {
+   "text_gez": "እግዚአብሔር ነግሠ ስብሐቲሁ ለብሰ ፤ ለብሰ እግዚአብሔር ኀይሎ ወቀነተ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 180,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4026"
+  },
+  {
+   "text_gez": "አልቦ ዘይመስለከ እምነ አማልክት እግዚኦ ፤ ወአልቦ ዘከመ ምግባሪከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 181,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4029"
+  },
+  {
+   "text_gez": "እምትእዛዝከ ለበውኩ ፤ በእንተዝ ኵሎ ፍኖተ ዐመፃ ጸላእኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 182,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4031"
+  },
+  {
+   "text_gez": "ብእሲ አብድ ኢያአምር ፤ ወዘአልቦ ልበ ኢይሌብዎ ለዝንቱ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 183,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4033"
+  },
+  {
+   "text_gez": "ሰርከ ወነግሀ ወመዐልተ እነግር ወኣየድዕ ፤ ወይሰምዐኒ ቃልየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 184,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4038"
+  },
+  {
+   "text_gez": "ሰራሕኩ በከልሖ ወስሕከኒ ጕርዔየ ፤ ደክማ አዕይንትየ እንዘ እሴፈዎ ለአምላኪየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 185,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4039"
+  },
+  {
+   "text_gez": "እስመ ኀረያ እግዚአብሔር ለጽዮን ፤ ወአብደራ ከመ ትኩኖ ማኅደሮ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 186,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4053"
+  },
+  {
+   "text_gez": "እለ ደቂቆሙ ከመ ተክል ሐዲስ ጽኑዓን በውርዙቶሙ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 187,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4056"
+  },
+  {
+   "text_gez": "ጊዜ ለገቢር ለእግዚአብሔር ፤ ወዐለዉ ሕገከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 188,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4084"
+  },
+  {
+   "text_gez": "ታመጽእ ጽልመተ ወይከውን ሌሊተ ፤ ወይወፅኡ ቦቱ ኵሉ አርዌ ገዳም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 189,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4109"
+  },
+  {
+   "text_gez": "አራዊትኒ ወኵሉ እንስሳ ፤ ዘይትሐወስኒ ወአዕዋፍ ዘይሠርር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 190,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4126"
+  },
+  {
+   "text_gez": "አሕባለ ኃጥኣን ተፀፍራ ላዕሌየ ፤ ወሕገከሰ ኢረሳዕኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 191,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4133"
+  },
+  {
+   "text_gez": "እግዚአብሔር ውስተ ጽርሐ መቅድሱ እግዚአብሔር ውስተ ሰማይ መንብሩ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 192,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4188"
+  },
+  {
+   "text_gez": "እለ ትፈርህዎ ለእግዚአብሔር ተወከሉ በእግዚአብሔር ፤ ረዳኢሆሙ ውእቱ ወምእመኖሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 193,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4209"
+  },
+  {
+   "text_gez": "ወእቤ እምይእዜ ወጠንኩ ፤ ከመዝ ያስተባሪ የማኖ ልዑል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 194,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4216"
+  },
+  {
+   "text_gez": "ወሖረ በለዓም ምስለ ባላቅ ወቦኡ ውስተ ሀገረ ንድቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 195,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4226"
+  },
+  {
+   "text_gez": "እግዚአብሔር ያዐቅቦ ወያሐይዎ ወያበጽዖ ዲበ ምድር ፤ ወኢያገብኦ ውስተ እደ ጸላኢሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 196,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4274"
+  },
+  {
+   "text_gez": "እለ ይፈርሁከ ይርእዩኒ ወይትፌሥሑ ፤ እስመ ተወከልኩ በነቢብከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 197,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4296"
+  },
+  {
+   "text_gez": "ሀበነ ረድኤተ በምንዳቤነ ፤ ወከንቱ ተአምኖ በሰብእ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 198,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4306"
+  },
+  {
+   "text_gez": "ዐቢይ እግዚአብሔር ወብዙኅ አኰቴቱ ፤ በሀገረ አምላክነ በደብረ መቅደሱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 199,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4320"
+  },
+  {
+   "text_gez": "አፅምእ እግዚኦ እዝነከ ኀቤየ ወስምዐኒ ፤ እስመ ነዳይ ወምስኪን አነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 200,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4322"
+  },
+  {
+   "text_gez": "ተንሥኡ ላዕሌየ ሰማዕተ ዐመፃ ፤ ወዘኢያአምር ነበቡ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 201,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4333"
+  },
+  {
+   "text_gez": "ኀቤከ ጸርኁ ወድኅኑ ፤ ኪያከ ተወከሉ ወኢተኀፍሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 202,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4340"
+  },
+  {
+   "text_gez": "እስመ አንተ ታብርህ ማኅቶትየ እግዚኦ አምላኪየ ያበርህ ጽልመትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 203,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4352"
+  },
+  {
+   "text_gez": "ከመ ሐጸ ደቂቅ ኮነ መቅሠፍቶሙ ። ወደክመ ለሳኖሙ በላዕሌሆሙ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 204,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4373"
+  },
+  {
+   "text_gez": "እጸርኅ ኀበ እግዚአብሔር ልዑል ፤ ኀበ እግዚአብሔር ዘረድአኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 205,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4376"
+  },
+  {
+   "text_gez": "ፍሬ ጻማከ ትሴሰይ ። ብፁዕ አንተ ወሠናይ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 206,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4384"
+  },
+  {
+   "text_gez": "በጽባሕእቀውም ቅድሜከ ወኣስተርኢ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 207,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4396"
+  },
+  {
+   "text_gez": "ወይብሉ እፎ ያአምር እግዚአብሔር ፤ ወቦኑ ዘያአምር በአርያም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 208,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4423"
+  },
+  {
+   "text_gez": "እስመ አንተ ፈጠርከ ኵልያትየ እግዚኦ ፤ ወተወከፍከኒ ከመ ኣእምር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 209,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4428"
+  },
+  {
+   "text_gez": "ወእመኒ ፈደይክዎሙ ለእለ ይፈድዩኒ እኩየ ፤ ለያውድቁኒ ጸላእትየ ዕራቅየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 210,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4452"
+  },
+  {
+   "text_gez": "እሙንቱሰ ያአምሩ ግብረ እግዚአብሔር ፤ ወመንክሮሂ በውስተ ልጐት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 211,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4453"
+  },
+  {
+   "text_gez": "ወአዝነመ ላዕሌሆሙ ሥጋ ከመ መሬት ፤ ወከመ ኆጻ ባሕር አዕዋፈ ዘይሠርር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 212,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4455"
+  },
+  {
+   "text_gez": "እስመ ይትቀጠቀጥ ኀይሎሙ ለኃጥኣን ፤ ያጸንዖሙ እግዚአብሔር ለጻድቃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 213,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4460"
+  },
+  {
+   "text_gez": "አሚን ወሠናይት ቅድሜሁ ፤ ቅድሳት ወዕበየ ስብሐት ውስተ መቅደሱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 214,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4493"
+  },
+  {
+   "text_gez": "ታሰምዐኒ ትፍሥሕተ ወሐሤተ ፤ ወይትፌሥሑ አዕጽምተ ጻድቃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 215,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4513"
+  },
+  {
+   "text_gez": "እሙንቱሰ ተዐቅጹ ወወድቁ ፤ ወንሕነሰ ተንሣእነ ወረታዕነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 216,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4516"
+  },
+  {
+   "text_gez": "ይትፌሣሕ እስራኤል በፈጣሪሁ ፤ ወደቂቀ ጽዮን ይትሐሠዩ በንጉሦሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 217,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4520"
+  },
+  {
+   "text_gez": "ወይትቤቀሎሙ ለንጹሓን ፤ ወይሤሩ ዘርዖሙ ለኃጥኣን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 218,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4532"
+  },
+  {
+   "text_gez": "፲፮ ፤ ዔ ገበርኩ ፍትሐ ወጽድቀ ፤ ኢትመጥወኒ ለእለ ይሣቅዩኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 219,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4544"
+  },
+  {
+   "text_gez": "ወሰምዐኒ በጽርሐ መቅደሱ ቃልየ ፤ ወጽራኅየኒ ቦአ ቅድሜሁ ውስተ እዝኒሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 220,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4582"
+  },
+  {
+   "text_gez": "ወይእዜኒ ነገሥት ለብዉ ፤ ወተገሠጹ ኵልክሙ እለ ትኬንንዋ ለምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 221,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4617"
+  },
+  {
+   "text_gez": "ወአድኀኖሙ እምእደ ጸላእቶሙ ፤ ወአንገፎሙ እምእደ ፀሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 222,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4650"
+  },
+  {
+   "text_gez": "ጥቡዕ ልብየ እግዚኦ ጥቡዕ ልብየ ፤ እሴብሕ ወእዜምር ወይትነሣእ ክብርየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 223,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4661"
+  },
+  {
+   "text_gez": "አኮኑ እግዚአብሔር እምተኃሠሦ ለዝንቱ ፤ እስመ ውእቱ ያአምር ኀቡኣተ ልብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 224,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4739"
+  },
+  {
+   "text_gez": "እሴብሕ ለስመ አምላኪየ በማኅሌት ፤ ወኣዐብዮ በስብሓት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 225,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4745"
+  },
+  {
+   "text_gez": "ይትባረክ እግዚአብሔር አምላከ እስራኤል ፤ እምቅድመ ዓለም ወእስከ ለዓለም ፤ ወይበል ኵሉ ሕዝብ ለይኩን ለይኩን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 226,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4770"
+  },
+  {
+   "text_gez": "ይዌስክ እግዚአብሔር ላዕሌክሙ ፤ ላዕሌክሙ ወላዕለ ውሉድክሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 227,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4781"
+  },
+  {
+   "text_gez": "ወሐይወ ሴት እምድኅረ ወለዶ ለሄኖስ ኦሪት-ዘፍጥረት- ፻ወ ኦሪት-ዘፍጥረት- ዓመተ ወወለደ ደቀ ወአዋልደ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 228,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4792"
+  },
+  {
+   "text_gez": "ብዙኀ ተዐገሠት ነፍስየ ፤ ምስለ እለ ይጸልኡ ሰላመ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 229,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4799"
+  },
+  {
+   "text_gez": "ኃጢአትየ ነገርኩ ወአበሳየ ኢኀባእኩ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 230,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4819"
+  },
+  {
+   "text_gez": "ከመ ዘለአኀውየ ወለቢጽየ ከማሁ አድሎኩ ፤ ከመ ዘይላሑ ወይቴክዝ ከማሁ አትሐትኩ ርእስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 231,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4826"
+  },
+  {
+   "text_gez": "ወኢይግባእ ነዳይ ተኀፊሮ ፤ ንዳይ ወምስኪን ይሴብሑ ለስምከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 232,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4834"
+  },
+  {
+   "text_gez": "ምንትኑ ውእቱ ሰብእ ከመ ትዝክሮ ፤ ወምንትኑ እጓለ እመሕያው ከመ ተሐውጾ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 233,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4876"
+  },
+  {
+   "text_gez": "አንተ ውእቱ ንጉሥየ ወአምላኪየ ፤ ዘአዘዝከ መድኀኒቶ ለያዕቆብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 234,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4896"
+  },
+  {
+   "text_gez": "ይገንዩ ቅድሜሁ ኢትዮጵያ ፤ ወጸላእቲሁ ሐመደ ይቀምሑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 235,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4910"
+  },
+  {
+   "text_gez": "አኀርጾሙ ከመ ጸበል ዘቅድመ ገጸ ነፋስ ፤ ወእኪይዶሙ ከመ ጽንጕነ መርሕብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 236,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4913"
+  },
+  {
+   "text_gez": "እስመ ኀለፈት የዋሃት እምኔነ ወተገሠጽነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 237,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4917"
+  },
+  {
+   "text_gez": "ጐሥዐ ከናፍርየ ስብሐቲከ ፤ እስመ መሀርከኒ ኵነኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 238,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4956"
+  },
+  {
+   "text_gez": "ሞቱ ለኃጥእ ፀዋግ ፤ ወእለሰ ይጸልእዎ ለጻድቅ ይኔስሑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 239,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:4987"
+  },
+  {
+   "text_gez": "ወይቤሉ ንዑ ንሥርዎሙ እምአሕዛብ ፤ ወኢይዝክሩ እንከ ስመ እስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 240,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5004"
+  },
+  {
+   "text_gez": "ከመ ይስማዕ ገዐሮሙ ለሙቁሓን ፤ ወከመ ያሕይዎሙ ለደቂቀ ቅቱላን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 241,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5011"
+  },
+  {
+   "text_gez": "ብፁዕ ዘይሌቡ ላዕለ ነዳይ ወምስኪን ፤ እምዕለት እኪተ ያድኅኖ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 242,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5012"
+  },
+  {
+   "text_gez": "ርእዩ ኵልክሙ አጽናፈ ምድር አድኅኖቶ ለአምላክነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 243,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5019"
+  },
+  {
+   "text_gez": "መዐልተ ይኤዝዝ እግዚአብሔር ሣህሎ ወሌሊተ ይነብር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 244,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5031"
+  },
+  {
+   "text_gez": "ወኢንርሐቅ እምኔከ ፤ ኣሕይወነ ወንጼውዕ ስመከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 245,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5063"
+  },
+  {
+   "text_gez": "ወደቂቀ ዛቡሎን ሳሬድ ወአሎን ወአሌል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 246,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5090"
+  },
+  {
+   "text_gez": "በቅድሜከ ኵሉ ፍትወትየ ፤ ወገዓርየኒ ኢይትኀባእ እምኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 247,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5107"
+  },
+  {
+   "text_gez": "ወአስትዳለወ መንበሮ ለኰንኖ ። ወውእቱ ይኴንና ለዓለም በጽድቅ ፤ ወይኴንኖሙ ለአሕዛብ በርትዕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 248,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5113"
+  },
+  {
+   "text_gez": "አልዐሉ አፍላግ እግዚኦ ፤ አልዐሉ አፍላግ ቃላቲሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 249,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5151"
+  },
+  {
+   "text_gez": "ወባሕቱ ከንቱ ኵሉ ደቂቀ እጓለ እመሕያው ሐሳውያን ደቂቀእጓለ እመሕያው ወይዔምፁ መዳልወ ፤ እሙንቱሰ እምከንቱ ውስተ ከንቱ ክመ ። ከመ ኢትሰፈዉዋ ለዓመፃ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 250,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5159"
+  },
+  {
+   "text_gez": "ወኢይበሉ በልቦሙ እንቋዕ እንቋዕ ላዕለ ነፍስየ ፤ ወኢይበሉ ውኅጥናሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 251,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5180"
+  },
+  {
+   "text_gez": "ፍታሕ ሊተ እግዚኦ እስመ አንሰ በየዋሃትየ አሐውር ፤ ወተወከልኩ በእግዚአብሔር ከመ ኢይድክም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 252,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5198"
+  },
+  {
+   "text_gez": "አንተ እግዚኦ አቅደምከ ሳርሮታ ለምድር ፤ ወግብረ እደዊከ እማንቱ ሰማያት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 253,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5245"
+  },
+  {
+   "text_gez": "ወስብሐተ ኵሉ ጻድቃኑ ፤ ለደቂቀ እስራኤል ሕዝብ ዘቅሩብ ሎቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 254,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5248"
+  },
+  {
+   "text_gez": "እስመ ውእቱ አምላኪየ ወመድኀኒየ ፤ ወርዳእየ ውእቱ ኢይትሀወክ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 255,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5263"
+  },
+  {
+   "text_gez": "እግዚአብሔር ምእመና ለሕይወትየ ምንትኑ ያደነግፀኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 256,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5271"
+  },
+  {
+   "text_gez": "እንት ኢትሰምዕ ቃለ ዘይሬቅያ ፤ እንዘ ይሠርያ መሠርይ ጠቢብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 257,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5330"
+  },
+  {
+   "text_gez": "እገኒ ለከ እግዚኦ በኵሉ ልብየ ፤ ወእነግር ኵሎ ስብሓቲከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 258,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5336"
+  },
+  {
+   "text_gez": "ወበከመ ሣህልከ ተዘከረኒ ፤ በእንተ ምሕረትከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 259,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5350"
+  },
+  {
+   "text_gez": "መላእክተ ይሁዳ ወመሳፍንቲሆሙ ፤ መላእክተ ዛብሉን መላእክተ ንፍታሌም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 260,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5364"
+  },
+  {
+   "text_gez": "ወደቂቀ ሩቤል ሄኖኅ ወፍሉስ ወአስሮን ወከርሚ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 261,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5368"
+  },
+  {
+   "text_gez": "ወተዘከሩ ከመ እግዚአብሔር ውእቱ ረዳኢሆሙ ፤ ወእግዚአብሔር ልዑል መድኀኒሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 262,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5381"
+  },
+  {
+   "text_gez": "እመኒ ፀብአኒ ተዓይን ኢይፈርሀኒ ልብየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 263,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5391"
+  },
+  {
+   "text_gez": "ረድኤትነ በስመ እግዚአብሔር ፤ ዘገብረ ሰማየ ወምድረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 264,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5404"
+  },
+  {
+   "text_gez": "ለትባእ ጸሎትየ ቅድሜከ ፤ አፅምእ እዝነከ ኀበ ስእለትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 265,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5445"
+  },
+  {
+   "text_gez": "ይገንዩ ለከ እግዚኦ ኵሉ ተግባርከ ፤ ወይባርኩከ ጻድቃኒከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 266,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5482"
+  },
+  {
+   "text_gez": "ምሕረተ ወፍትሕ አኀሊ ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 267,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5493"
+  },
+  {
+   "text_gez": "ዘይሰማዕ ግበር ሊተ ምሕረትከ በጽባሕ እስመ ኪያከ ተወከልኩ እግዚኦ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 268,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5518"
+  },
+  {
+   "text_gez": "ወአድኅኑ ባሕታዌ ወጽኑሰ ፤ ወአንግፍዎሙ እምእደ ኃጥአን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 269,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5519"
+  },
+  {
+   "text_gez": "ነገሩኒ ኃጥኣን ዘውዐ ፤ ወአኮሰ ከመ ሕግከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 270,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5538"
+  },
+  {
+   "text_gez": "ወኢሜጠ ገጾ እምኔየ ፤ ሶበ ጸራኅኩ ኀቤሁ ይሰምዐኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 271,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5568"
+  },
+  {
+   "text_gez": "ጻድቅከ ከመ በቀልት ይፈሪ ፤ ወይበዝኅ ከመ ዘግባ ዘሊባኖስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 272,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5600"
+  },
+  {
+   "text_gez": "ወሊተሰ በእንተ የዋሀትየ ተወከፍከኒ ፤ ወአጽናዕከኒ ቅድሜከ ለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 273,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5623"
+  },
+  {
+   "text_gez": "እመኒ በእግዚአብሔር ከመ እገኒ ሎቱ ፤ መድኀኔ ገጽየ አምላኪየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 274,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5643"
+  },
+  {
+   "text_gez": "እስመ ሊተሰ ሰላመ ይትናገሩኒ ፤ ወይመክሩ በቍፅር ያመንስዉኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 275,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5653"
+  },
+  {
+   "text_gez": "ወያደገድጎ ከመ ላህመ ለሊባኖስ ፤ ወፍቁርሰ ከመ ወልድ ዘአሐዱ ቀርኑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 276,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5692"
+  },
+  {
+   "text_gez": "ወይቤሎሙ ቦዖስ ለሊቃናት ወለሕዝብ ኵሉ ስምዑ አንትሙ ዮም ከመ ነሣእኩ ኵሎ ዘአሊሜሌክ ወኵሎ ንዋዮ ለኬሌዎን ወለመሐሎን እምነ እዴሃ ለኖሔሚን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 277,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5712"
+  },
+  {
+   "text_gez": "ነኪር ነገሩ በእንቲአኪ ሀገረ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 278,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5738"
+  },
+  {
+   "text_gez": "ወተማሰጦ ኵሉ ኀላፌ ፍኖት ፤ ወኮነ ጽእለተ ለጎሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 279,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5744"
+  },
+  {
+   "text_gez": "ለይትኀፈሩ ጽልሕዋን ወይረዱ ውስተ ሲኦል ። አሌሎን ለከናፍረ ጕሕሉት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 280,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5801"
+  },
+  {
+   "text_gez": "አምላከ ኀያላን ሚጠነ ፤ አብርህ ገጸከ ላዕሌነ ወንድኀን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 281,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5817"
+  },
+  {
+   "text_gez": "፲፭ ፤ ሳምኬት ። ዐማፂያነ ጻላእኩ ፤ ወሕገከሰ አፍቀርኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 282,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5819"
+  },
+  {
+   "text_gez": "አስተርክቡ ወአእምሩ ከመ አነ ውእቱ እግዚአብሔር ፤ ተለዐልኩ እምአሕዛብ ወተለዐልኩ እምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 283,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5826"
+  },
+  {
+   "text_gez": "ብፁዕ ብእሲ ዘአምላከ ያዕቆብ ረዳኢሁ ፤ ወትውክልቱኒ ላዕለ እግዚአብሔር አምላኩ ። ዘገብረ ሰማየ ወምድረ ባሕረ ወኵሎ ዘውስቴታ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 284,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5828"
+  },
+  {
+   "text_gez": "ወኀሠሥዋ ለዐመፃ ወኀልቁ እዝነ ይፈትኑ ወይወጥኑ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 285,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5911"
+  },
+  {
+   "text_gez": "ምእመንየ ወኪያሁ ተወከልኩ ዘያገርር ሊተ አሕዛበ በመትሕቴየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 286,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5913"
+  },
+  {
+   "text_gez": "ተለውኩ ስምዐከ ፤ እግዚኦ ኢታስተኀፍረኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 287,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5922"
+  },
+  {
+   "text_gez": "ወበእንተዝ ይትመየጡ ሕዝብየ እምዝየ ፤ ወይትረከብ ፍጹም መዋዕል በላዕሌሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 288,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5928"
+  },
+  {
+   "text_gez": "እስመ መንፈስ ይወፅእ እምኔሁ ወኢይሄሉ እንከ ፤ ወኢያአምር እንከ መካኖ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 289,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5941"
+  },
+  {
+   "text_gez": "እምኀበ እግዚአብሔር ይጸንዕ ሑረቱ ለሰብእ ፤ ለዘይፈቅድ ፍኖቶ ፈድፋደ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 290,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5953"
+  },
+  {
+   "text_gez": "እስመ ወሀብኮ በረከተ ለዓለመ ዓለም ፤ ወታስተፌሥሖ በሐሤተ ገጽከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 291,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5961"
+  },
+  {
+   "text_gez": "እስመ መቅሠፍት እመዐቱ ወሐይው እምፈቅዱ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 292,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5976"
+  },
+  {
+   "text_gez": "ሰብሕዎ ለእግዚአብሔር ስብሐተ ሐዲሰ ፤ እስመ መንክረ ገብረ እግዚአብሔር",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 293,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:5991"
+  },
+  {
+   "text_gez": "አንሰ ዕፄ ወአኮ ሰብእ ፤ ምኑን በኀበ ሰብእ ወትሑት በውስተ ሕዝብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 294,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6033"
+  },
+  {
+   "text_gez": "ወይእዜኒ መኑ ተስፋየ አኮኑ እግዚአብሔር ፤ ወትዕግስትየኒ እምኅቤከ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 295,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6055"
+  },
+  {
+   "text_gez": "ናሁ ፈተውኩ ትእዛዘከ ፤ ወኣሕይወኒ በጽድቅከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 296,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6109"
+  },
+  {
+   "text_gez": "ይእዜሰ ገደፍከነ ወአስተኀፈርከነ ፤ ወኢትወፅእ አምላክነ ምስለ ኀይልነ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 297,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6112"
+  },
+  {
+   "text_gez": "ወይከውን ቡሩከ ስሙ ለዓለም እምቅድመ ፀሐይ ሀሎ ስሙ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 298,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6132"
+  },
+  {
+   "text_gez": "እምቃለ ዘይጽእል ወይዘረኪ ፤ እምገጸ ፀራዊ ዘይረውድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 299,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6162"
+  },
+  {
+   "text_gez": "ወአንተ ዝክርየ በኵሉ ጊዜ ። ከመ ኳሄላ ኮንክዎሙ ለብዙኃን ። ወአንተ ረዳእየ ወኀይልየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 300,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6179"
+  },
+  {
+   "text_gez": "ተወከል በእግዚአብሔር ወግበር ሠናየ ፤ ወያኀድረከ ዲበ ምድር ወይሬዕየከ ዲበ ብዕላ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 301,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6213"
+  },
+  {
+   "text_gez": "ወንትፌሣሕ በአድኅኖትከ ወነዐቢ በስመ እግዚአብሔር አምላክነ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 302,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6222"
+  },
+  {
+   "text_gez": "አንሥእ ኀይለከ ፤ ወነዐ አድኅነነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 303,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6263"
+  },
+  {
+   "text_gez": "ወበከመ ብዙኀ መሕረትከ ደምስስ ኃጢአትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 304,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6285"
+  },
+  {
+   "text_gez": "ወእሰብር አቅርንተ ኃጥኣን ፤ ወይትሌዐል አቅርንተ ጻድቃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 305,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6298"
+  },
+  {
+   "text_gez": "ነዳይ ወቍሱል አነ ፤ መድኀኔ ገጽየ እግዚአብሔር ተወክፈኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 306,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6339"
+  },
+  {
+   "text_gez": "መንፍቀ ሌሊት እትነሣእ ከመ እግነይ ለከ ፤ በእንተ ኵነኔ ጽድቅከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 307,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6357"
+  },
+  {
+   "text_gez": "እስመ አስተፈሣሕከኒ እግዚኦ በምግባሪከ ፤ ወእትሐሠይ በግብረ እደዊከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 308,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6381"
+  },
+  {
+   "text_gez": "ከመ ኢይሁቦን ንዋመ ለአዕይንትየ ፤ ወኢድቃሰ ለቀራንብትየ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 309,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6386"
+  },
+  {
+   "text_gez": "ዘነገረ ቃሎ ለያዕቆብ ፤ ፍትሖ ወኵነኔሁ ለእስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 310,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6401"
+  },
+  {
+   "text_gez": "ወሠተሩ አሕባለ መሣግር ለእገርየ ፤ ወአንበሩ ዕቅፍተ ውስተ ፍኖትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 311,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6458"
+  },
+  {
+   "text_gez": "ወይብሉ ግሩም ኀይልከ ፤ ወይነግሩ ኀይለ ግርማከ ፤ ወያየድዑ ጽንዐከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 312,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6468"
+  },
+  {
+   "text_gez": "ከመ ኢይበውእ ውስተ ጽላሎተ ቤትየ ፤ ወከመ ኢያዐርግ ውስተ ዐራተ ምስካብየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 313,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6476"
+  },
+  {
+   "text_gez": "ዕቡየ ዐይን ወሥሡዐ ልብ ኢይትሀወል ምስሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 314,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6492"
+  },
+  {
+   "text_gez": "ከመዝ እዜምር ለስምከ ለዓለም ፤ ከመ ተሀበኒ ተምኔትየ ኵሎ አሚረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 315,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6534"
+  },
+  {
+   "text_gez": "እግዚኦ አምላከ ኀያላን ስምዐኒ ጸሎትየ ፤ ወአፅምአኒ አምላኩ ለያዕቆብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 316,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6539"
+  },
+  {
+   "text_gez": "ዘያድኅና እሙስና ለሕይወትከ ፤ ዘይኬልለከ በሣህሉ ወበምሕረቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 317,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6594"
+  },
+  {
+   "text_gez": "ነገሥተ ተርሴስ ወደሰያት አምኃ ያበውኡ ፤ ነገሥተ ሳባ ወዐረብ ጋዳ ያመጽኡ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 318,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6603"
+  },
+  {
+   "text_gez": "ያድኅና እሞት ለነፍሶሙ ፤ ወይሴስዮሙ አመ ረኃብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 319,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6628"
+  },
+  {
+   "text_gez": "ሚመጠን እማንቱ መዋዕሊሁ ለገብርከ ፤ ወማእዜ ትፈትሕ ሊተ እምእለ ይሰዱኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 320,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6664"
+  },
+  {
+   "text_gez": "ወባሕቱ ቅሩብ አድኅኖቱ ለእለ ይፈርህዎ ፤ ከመ ይኅድር ስብሐቲሁ ውስተ ምድርነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 321,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6691"
+  },
+  {
+   "text_gez": "በበ በሐውርቲክሙ ደቂቀ እጓለ እመሕያው ፤ አብዕልትኒ ወነዳይኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 322,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6730"
+  },
+  {
+   "text_gez": "እስከ ማእዜኑ እግዚኦ ትትመዓዕ ለዝሉፉ ፤ ወይነድድ ከመ እሳት ቅንአትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 323,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6794"
+  },
+  {
+   "text_gez": "እመሰ ኢቀነዩኒ ውእተ ጊዜ ንጹሐ እከውን ፤ ወእነጽሕ እምዐባይ ኀጢአትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 324,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6803"
+  },
+  {
+   "text_gez": "ወይኩኑ ከመ ሣዕረ አንሕስት ፤ ወይየብስ ዘእንበለ ይምሐውዎ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 325,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6834"
+  },
+  {
+   "text_gez": "ክሥት ለእግዚአብሔር ፍኖተከ ፤ ወተወከል ቦቱ ወውእቱ ይገብር ለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 326,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6890"
+  },
+  {
+   "text_gez": "እግዚአብሔር ውስተ ማእከላ ኢትትሀወክ ፤ ወይረድኣ እግዚአብሔር ፍጹመ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 327,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6901"
+  },
+  {
+   "text_gez": "ወበመርገሞሙ ወእምሐሰቶሙ ይትዐወቅ ደኃሪቶሙ ። ወየኀልቁ በደኃሪ መቅሠፍት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 328,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6914"
+  },
+  {
+   "text_gez": "አኀዘኒ ጻዕረ ሞት ወረከበኒ ሕማመ ሲኦል ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 329,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6924"
+  },
+  {
+   "text_gez": "ወበከመ ይርሕቅ ሠርቅ እምዐረብ ፤ አርሐቀ እምኔነ ኀጢአተነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 330,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6959"
+  },
+  {
+   "text_gez": "ትባርኮ ነፍስየ ለእግዚአብሔር ። እግዚኦ አምላኪየ ጥቀ ዐበይከ ፈድፋደ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 331,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6982"
+  },
+  {
+   "text_gez": "ተንሥእ እግዚኦ ወኢይጽናዕ እጓለ እምሕያው ፤ ወይትኴነኑ አሕዛብ በቅድሜከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 332,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6983"
+  },
+  {
+   "text_gez": "ወአፅምአ እዝኖ ኀቤየ ፤ ወጸዋዕክዎ በመዋዕልየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 333,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:6991"
+  },
+  {
+   "text_gez": "ሣህል ወርትዕ ተራከባ ፤ ጽድቅ ወሰላም ተሳዐማ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 334,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7032"
+  },
+  {
+   "text_gez": "እሳት ይነድድ ቅድሜሁ ወዐውድዶሂ ዐውሎ ብዙኅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 335,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7033"
+  },
+  {
+   "text_gez": "ወኢትሰደኒ በመንፈቀ ዐመትየ ። ለትውልደ ትውልድ ዐመቲከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 336,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7059"
+  },
+  {
+   "text_gez": "እግዚኦ ማእዜኑ ትፈትሕ ሊተ ። አድኅና ለነፍስየ እምእከየ ምግባሮሙ ፤ ወእምአናብስት ለብሕቱትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 337,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7060"
+  },
+  {
+   "text_gez": "ወባሕቱ ትሬኢ በኣዕይንቲከ ፤ ወትሬኢ ፍዳሆሙ ለኃጥኣን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 338,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7063"
+  },
+  {
+   "text_gez": "ወተወከፍኩ ከመ ኣእምር ፤ ወዝንቱሰ ጻማ ውእቱ በቅድሜየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 339,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7159"
+  },
+  {
+   "text_gez": "ቃለ እግዚአብሔር ይቀጠቅጥ አርዘ ፤ ወይቀጠቅጦ እግዚአብሔር ለአርዘ ሊባኖስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 340,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7185"
+  },
+  {
+   "text_gez": "ወኢየኀጠኒ ቀላይ ፤ ወኢያብቁ አፉሁ ዐዘቅት ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 341,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7192"
+  },
+  {
+   "text_gez": "ወነገሮሙ ሮብዓም ዘከመ ይቤልዎ ሕዝብ ወይቤልዎ ሊቃናተ ሕዝብ ከማሁ በከመ ይቤሉከ ሕዝብ በሎሙ አንተኒ ለሕዝብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 342,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7205"
+  },
+  {
+   "text_gez": "ወኢተአመኑ በቃሉ ። ወአንጐርጐሩ በውስተ ተዓይኒሆሙ ፤ ወኢሰምዑ ቃለ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 343,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7218"
+  },
+  {
+   "text_gez": "እስመ ዐቢይ ውእቱ እግዚአብሔር አምላክነ ፤ ወንጉሥ ዐቢይ ውእቱ ላዕለ ኵሉ አማልክት ። እስመ ኢይገድፎሙ እግዚአብሔር ለሕዝቡ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 344,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7236"
+  },
+  {
+   "text_gez": "ናሁ ይባርክዎ ለእግዚአብሔር ኵሎሙ አግብርተ እግዚአብሔር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 345,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7237"
+  },
+  {
+   "text_gez": "ወፈተዉ ፍትወተ በገዳም ፤ ወአምረርዎ ለእግዚአብሔር በበድው ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 346,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7262"
+  },
+  {
+   "text_gez": "ሀቦሙ በከመ ምግባሮሙ ወበከመ እከየ ሕሊናሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 347,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7264"
+  },
+  {
+   "text_gez": "ወተወርሱ ምድሮ ወምድረ አግሂ ንጉሠ ባሳን ክልኤቱ ነገሥተ አሞሬዎን እለ ይነብሩ ማዕዶተ ዮርዳንስ መንገለ ሠረቀ ፀሐይ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 348,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7298"
+  },
+  {
+   "text_gez": "ወደፈኖሙ ማይ ለእለ ሮድዎሙ ፤ ወኢተርፈ አሐዱ እምውስቴቶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 349,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7309"
+  },
+  {
+   "text_gez": "ከመ ይገሥጾሙ ለመላእክቲሁ ከማሁ ፤ ወከመ ያጥብቦሙ ለሊቃውንቲሁ ከማሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 350,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7329"
+  },
+  {
+   "text_gez": "ፈነወ ተኣምረ ወመንክረ ማእከሌኪ ግብጽ ፤ ላዕለ ፈርዖን ወላዕለ አግብርቲሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 351,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7330"
+  },
+  {
+   "text_gez": "ይጼውዕዎ ለእግዚአብሔር ወውእቱኒ ይሰጠዎሙ ። ወይትናገሮሙ በዐምደ ደመና ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 352,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7331"
+  },
+  {
+   "text_gez": "ወለዖግ ንጉሠ ባሳን ፤ እስመ ለዓለም ምሕረቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 353,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7333"
+  },
+  {
+   "text_gez": "እግዚኦ አምላክየ ብከ ተወከልኩ ወኢትግድፈኒ ፤ ወአድኅነኒ እምኵሎሙ እለ ሮዱኒ ወባልሐኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 354,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7339"
+  },
+  {
+   "text_gez": "ኢትስሐባ ምስለ ኃጥኣን ለነፍስየ ወኢትግድፈኒ ምስለ ገበርተ ዐመፃ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 355,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7348"
+  },
+  {
+   "text_gez": "ወደገመ ዓዲ ብሂሎቶ አብርሃም ወይቤሎ ወእመኬ ተረክቡ በህየ ኦሪት-ዘፍጥረት- ወይቤሎ ኢያማስን በእንተ ኦሪት-ዘፍጥረት-",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 356,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7355"
+  },
+  {
+   "text_gez": "ስምዑ ዝንተ ኵልክሙ አሕዛብ ፤ ወአፅምኡ ኵልክሙ እለ ትነብሩ ውስተ ዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 357,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7395"
+  },
+  {
+   "text_gez": "ኀይለከኒ ወጽድቀከኒ ። እግዚኦ እስከ አርያም ገበርከ ዐቢያተ ። እግዚኦ መኑ ከማከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 358,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7417"
+  },
+  {
+   "text_gez": "ንቃህ እግዚኦ ለምንት ትነውም ተንሥእ ወኢትግድፈነ ለዝሉፉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 359,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7445"
+  },
+  {
+   "text_gez": "ወወሰዶሙ ደብረ መቅደሱ ፤ ደብረ ዘፈጠረት የማኑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 360,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7453"
+  },
+  {
+   "text_gez": "ስማዕ ጸሎተ ኵሉ ዘሥጋ ዘመጽአ ኀቤከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 361,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7466"
+  },
+  {
+   "text_gez": "ወኢይትቃወመከ መንበረ ዐመፃ ፤ ዘይፈጥር ጻማ ዲበ ትእዛዝ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 362,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7474"
+  },
+  {
+   "text_gez": "እለ መከሩ ያዕቅጹ መከየድየ ። ወኀብኡ ሊተ መሥገርተ ዕቡያን ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 363,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7486"
+  },
+  {
+   "text_gez": "መኑ ሰብእ ዘየሐዩ ወኢይሬእዮ ለሞት ፤ ወመኑ ዘያድኅና ለነፍሱ እምእደ ሲኦል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 364,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "train:7491"
+  },
+  {
+   "text_gez": "ወሶበ እቤ ድኅፃ እገርየ ፤ ምሕረትከ እግዚኦ ረድአኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 365,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:33"
+  },
+  {
+   "text_gez": "እምቅድመ ገጽከ ይወፅእ ፍትሕየ ፤ አዕይንትየኒ ርእያ ጽድቅከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 366,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:34"
+  },
+  {
+   "text_gez": "ዘአውፃእክዎሙ እምነ ምድረ ግብጽ ከመ እኩንክሙ አምላክክሙ አነ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 367,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:48"
+  },
+  {
+   "text_gez": "ወይትዐወቅኑ ውስተ ጽልመት መንክርከ ፤ ወርትዕከኒ በምድርኑ ተረስዐ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 368,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:80"
+  },
+  {
+   "text_gez": "የዐርጉ እስከ ሰማይ ወይወርዱ እስከ ቀላይ ፤ ወተመስወት ነፍሶሙ በሕማም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 369,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:82"
+  },
+  {
+   "text_gez": "ዘእግዚአብሔር አድኅኖ ፤ ወላዕለ ሕዝብከ በረከትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 370,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:147"
+  },
+  {
+   "text_gez": "ሶበሰ ፈቀድከ መሥዋዕተኒ እምወሀብኩ ፤ ወጽንሓሕኒ ኢትሠምር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 371,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:169"
+  },
+  {
+   "text_gez": "እሴፈዎ ለዘ ያድኅነኒ ፤ እምዕንባዜ ነፍስየ ከመ ዐውሎ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 372,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:179"
+  },
+  {
+   "text_gez": "ጸምአት ነፍስይ ኀበ አምላኪየ ሕያው ፤ ማእዜ እበጽሕ ወእሬኢ ገጾ ለአምላኪየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 373,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:193"
+  },
+  {
+   "text_gez": "አጽናዕኮሙ ለአድባር በኀይልከ ፤ ወቅኑታን እሙንቱ በኀይል ። ዘየሀውኮ ለዐንበረ ባሕር ፤ ወመኑ ይትቃወሞ ለድምፀ ማዕበላ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 374,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:218"
+  },
+  {
+   "text_gez": "ወሰፍሐ አዕጹቂሃ እስከ ባሕር ፤ ወእስከ አፍላግ ሠርፃ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 375,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:249"
+  },
+  {
+   "text_gez": "ጽዋዐ ሕይወት እትሜጦ ፤ ወስመ እግዚአብሔር እጼውዕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 376,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:256"
+  },
+  {
+   "text_gez": "እሉ እሙንቱ እለ አስተዋረሶሙ ሙሴ በማዕዶተ ዮርዳንስ በአራቦት ዘሞአብ በማዕዶተ ዮርዳንስ ዘመንገለ ጽባሒሁ ለኢያሪኮ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 377,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:341"
+  },
+  {
+   "text_gez": "አምላኪየ ኢትርሐቅ እምኔየ ፤ አምላኪየ ነጽር ውስተ ረዲኦትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 378,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:368"
+  },
+  {
+   "text_gez": "ኪያከ ተወከልኩ እግዚኦ ወኢይትኀፈር ለዓለም ። ወበጽድቅከ አንግፈኒ ወባልሐኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 379,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:390"
+  },
+  {
+   "text_gez": "ኪየከ ተወከልኩ እግዚኦ ወኢይትኀፈር ለዓለም ፤ ወበጽድቅከ አንግፈኒ ወባልሐኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 380,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:400"
+  },
+  {
+   "text_gez": "ወጠብኀ ባላቅ አባግዐ ወአልህምተ ወፈነወ ለበለዓም ወለመላእክት እለ ምስሌሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 381,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:416"
+  },
+  {
+   "text_gez": "መንግሥትከሰ መንግሥት ዘለኵሉ ዓለም ፤ ወምኵናኒከኒ ለትውልደ ትውልድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 382,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:480"
+  },
+  {
+   "text_gez": "ደቂቅ እለ ይትወለዱ ወይትነሥኡ ወይዜንዉ ለደቂቆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 383,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:497"
+  },
+  {
+   "text_gez": "እመሰ አማን ጽድቀ ትነቡ ፤ ወርትዐ ትኴንኑ ደቂቀ እጓለ እምሕያው ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 384,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:517"
+  },
+  {
+   "text_gez": "ዛቲ ይእቲ ምዕራፍየ ለዓለም ፤ ዝየ አኀደር እስመ ኀረይክዋ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 385,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:550"
+  },
+  {
+   "text_gez": "አፉከ አብዝኃ ለእኪት ፤ ወልሳንከ ፀፈራ ለሕብል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 386,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:555"
+  },
+  {
+   "text_gez": "ወሳኰዩ ውስተ በድው ዘአልቦ ማየ ፤ ወኢረከቡ ፍኖተ ሀገረ ብሔሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 387,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:654"
+  },
+  {
+   "text_gez": "ይትፌሥሓ አድባረ ጽዮን ወይትሐሠያ አዋልደ ይሁዳ ፤ በእንተ ፍትሕከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 388,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:673"
+  },
+  {
+   "text_gez": "ርኢ ሕማምየ ወስራሕየ ፤ ወኅድግ ሊተ ኵሎ ኃጢአትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 389,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:697"
+  },
+  {
+   "text_gez": "አድኅነኒ እግዚኦ እምፀርየ ፤ ወአንግፈኒ እምእለ ቆሙ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 390,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:722"
+  },
+  {
+   "text_gez": "እቤ አዐቅብ አፉየ ከመ ኢይስሐት በልሳንየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 391,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:745"
+  },
+  {
+   "text_gez": "ወኢትሚጥ ገጸከ እምገብርከ ፤ እስመ ተመንደብኩ ፍጡነ ስምዐኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 392,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:772"
+  },
+  {
+   "text_gez": "ወነጸረ ላዕለ ጸሎተ ነዳይ ፤ ወኢተቈጥዐ ስእለቶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 393,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:806"
+  },
+  {
+   "text_gez": "እግዚአብሔር ስቡሕ በምክረ ቅዱሳን ፤ ዐቢይ ወግሩም ዲበ ኵሎሙ እለ ዐውዱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 394,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:809"
+  },
+  {
+   "text_gez": "፳ ፤ ሬስ ። ርኢ ሕማምየ ወአድኅነኒ ፤ እስመ ኢረሳዕኩ ሕገከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 395,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:830"
+  },
+  {
+   "text_gez": "ወቀተለ ኵሎ በኵሮሙ በምድረ ግብጽ ፤ ወቀዳሜ ኵሎ ጻማሆሙ በውስተ አብያቲሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 396,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:883"
+  },
+  {
+   "text_gez": "ናሁ ይነቡ በአፉሆሙ ወሰይፍ ውስተ ከናፍሪሆሙ ፤ ወዘሂ ይሰምዖሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 397,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:920"
+  },
+  {
+   "text_gez": "መሓሪየ ወጸወንየ ምስካይየ ወመድኀኒየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 398,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:931"
+  },
+  {
+   "text_gez": "ነጽር ላዕሌየ ወተሣሀለኒ ፤ በከመ ፍትሖሙ ለእለ ያፍቅሩ ስመከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 399,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:954"
+  },
+  {
+   "text_gez": "ቦኑ ለግሙራ ይመትር ምሕረቶ ለትውልደ ትውልድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 400,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:956"
+  },
+  {
+   "text_gez": "ወይሠረዉ ደቂቁ ፤ በአሕቲ ትውልድ ትደምሰስ ስሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 401,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:976"
+  },
+  {
+   "text_gez": "እስመ ኀልቃ ኵሎን መዋዕሊነ ወኀለቅነ በመቅሠፍትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 402,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:999"
+  },
+  {
+   "text_gez": "እስመ ዐቢይ እግዚአብሔር ወብዙኅ አኰቴቱ ፤ ወግሩም ውእቱ ላዕለ ኵሉ አማልክት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 403,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1017"
+  },
+  {
+   "text_gez": "ወኮኖ ሊዔሳው አርብዓ ዓመቱ ወነሥአ ብእሲተ እንተ ስማ ይድን ወለተ ብዔል ኬጥያዊ ወቤሴሞት ወለተ ኤሎን ኬጥያዊ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 404,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1025"
+  },
+  {
+   "text_gez": "ወአሶርሂ ኀበረ ምስሌሆሙ ፤ ወኮንዎሙ ረድኤተ ለደቂቀ ሎጥ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 405,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1082"
+  },
+  {
+   "text_gez": "እከሥት በምሳሌ አፉየ ፤ ወእነግር አምሳለ ዘእምትካት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 406,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1085"
+  },
+  {
+   "text_gez": "ወይብል በልቡ ኢይትሀወክ ፤ ለትውልደ ትውልድ ኢይረክበኒ እኩይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 407,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1094"
+  },
+  {
+   "text_gez": "ለይበሉ እለ አድኀኖሙ እግዚአብሔር ፤ እለ አድኀኖሙ እምእደ ፀሮሙ ። ወአስተጋብኦሙ እምበሓውርት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 408,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1112"
+  },
+  {
+   "text_gez": "ሐመይዎ ለእግዚአብሔር ወይቤሉ ፤ ይክልኑ እግዚአብሔር ሠሪዐ ማእድ በገዳም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 409,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1143"
+  },
+  {
+   "text_gez": "ወአውፅእኒ እምዛቲ መሥገርት እንተ ኀብኡ ሊተ ፤ እስመ አንተ ረዳእየ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 410,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1148"
+  },
+  {
+   "text_gez": "ዘያስተጋብኦ ከመ ዝቅ ለማየ ባሕር ፤ ወይሠይሞሙ ውስተ መዛግብተ ቀላያት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 411,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1166"
+  },
+  {
+   "text_gez": "ወአውሥኦሙ ለሕዝብ በከመ አምከርዎ ደቅ እለ ተሐፅኑ ምስሌሁ ወተባሀሉ ኵሎሙ ሕዝብ ኅቡረ ከመዘ ፩ብእሲ ወጸርኁ ኵሎሙ ወይቤሉ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 412,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1170"
+  },
+  {
+   "text_gez": "ለምንት ትነሥት ፀቈና ፤ ወይበልዓ ኵሉ ኀላፌ ፍኖት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 413,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1184"
+  },
+  {
+   "text_gez": "ወኀበሂ ኣመስጥ አልብየ ወአልቦ ዘይትኃሠሥ በእንተ ነፍስይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 414,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1228"
+  },
+  {
+   "text_gez": "ለስሒት መኑ ይሌብዋ ፤ እምኅቡኣትየ አንጽሐኒ ። ወእምነኪር መሐኮ ለገብርከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 415,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1230"
+  },
+  {
+   "text_gez": "ወብከ ጸናዕኩ በውስተ ከርሠ እምየ ። ወበውስተ ማኅፀን እንተ ከደንከኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 416,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1249"
+  },
+  {
+   "text_gez": "ወአዘዘ ደመና በላዕሉ ፤ ወአርኀወ ኆኃተ ሰማይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 417,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1260"
+  },
+  {
+   "text_gez": "እገኒ ለከ እግዚኦ በኵሉ ልብየ ፤ በምክረ ራትዓን ወበማኅበር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 418,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1288"
+  },
+  {
+   "text_gez": "ወዘምኑን በቅድሜሁ እኩይ ወዘያከብሮሙ ለፈራህያነ እግዚአብሔር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 419,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1290"
+  },
+  {
+   "text_gez": "እስመ ዐመፃ ይሬኢ ውስተ ልብየ ፤ ኢይሰምዐኒ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 420,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1297"
+  },
+  {
+   "text_gez": "ሚጥ ልብየ ውስተ ስምዕከ ፤ ወአኮ ውስተ ትዕግልት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 421,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1305"
+  },
+  {
+   "text_gez": "ወይጸንሕ ከመ ይምስጦ ለነዳይ ፤ ወይመስጦ ለነዳይ ወይስሕቦ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 422,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1335"
+  },
+  {
+   "text_gez": "ወሰርሐ በሕማም ልቦሙ ፤ ደወዩ ወኀጥኡ ዘይቀብሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 423,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1367"
+  },
+  {
+   "text_gez": "ገነወ እግዚአብሔር ሣህሎ ወጽድቆ ። ወአድኀና ለነፍስየ እምእከለ አናብስት ወኖምኩ ድንጉፅየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 424,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1369"
+  },
+  {
+   "text_gez": "ይትነሣእ እግዚአብሔር ወይዘረዉ ፀሩ ፤ ወይጕየዩ ጸላእቱ እምቅድመ ገጹ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 425,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1389"
+  },
+  {
+   "text_gez": "ወእትነሣእ በመዝሙር ወበመሰንቆ ፤ ወእትነሣእ በጽባሕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 426,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1402"
+  },
+  {
+   "text_gez": "ደቂቀ ኤፍሬም ይወስቁ ወይነድፉ ፤ ወተገፍትኡ አመ ዕለተ ቀትል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 427,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1403"
+  },
+  {
+   "text_gez": "እስመ ኀብአኒ ውስተ ጽላሎቱ በዕለተ ምንዳቤየ ። ወሰወረኒ በምኅባአ ጽላሎቱ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 428,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1413"
+  },
+  {
+   "text_gez": "ናሁ አንተ እግዚኦ ኣእመርከ ኵሎ ዘቀዳሚ ወዘደኃሪ ። አንተ ፈጠርከኒ ወወደይከ እዴከ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 429,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1489"
+  },
+  {
+   "text_gez": "ፍጹመ ጽልአ ጸላእክዎሙ ፤ ወኮኑኒ ፀርየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 430,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1506"
+  },
+  {
+   "text_gez": "ወነትዑ ወጐዩ ውስተ ኰኵሐ ሬሞን ስድስቱ ምእት ብእሲ ወነበሩ ውስተ ኰኵሐ ሬሞን አርባዕተ አውራኀ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 431,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1554"
+  },
+  {
+   "text_gez": "ወሐኮ ኃጥእ ለእግዚአብሔር ። ወኢተኃሥሦ በከመ ብዝኀ መዐቱ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 432,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1561"
+  },
+  {
+   "text_gez": "ወከመ አነ ዮም ለልየ ዘመዱ ወሥዩም ውእቱ በኀበ ንጉሥ ወእሉሰ ዕደው ደቂቀ ሶሩህያ እኩያን እሙንቱ ሊተ ወይፈድዮ እግዚአብሔር ለዘይገብራ ለእኪት በከመ እከዩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 433,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1590"
+  },
+  {
+   "text_gez": "አድኅነኒ እምደም እግዚአብሔር አምላከ መድኀኒትየ ፤ ይትፌሣሕ ልሳንየ በጽድቀ ዚአከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 434,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1634"
+  },
+  {
+   "text_gez": "ነገሥተ ምድርኒ ወኵሉ አሕዛብ ፤ መላእክትኒ ወኵሉ መኳንንተ ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 435,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1684"
+  },
+  {
+   "text_gez": "ኢይቀርብ እኩይ ኀቤከ ፤ ወኢይበውእ መቅሠፍት ቤተከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 436,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1702"
+  },
+  {
+   "text_gez": "በእንተዝ አርታዕኩ ኀበ ኵሉ ትእዛዝከ ፤ ኵሎ ፈኖተ ዐመፃ ጸላእኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 437,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1706"
+  },
+  {
+   "text_gez": "እስመ ይዜሀሩ በሕሊናሆሙ ፤ ወይነሥእዎን ለአህጉሪከ በከንቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 438,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1736"
+  },
+  {
+   "text_gez": "መዝሙር ኮነኒ ኵነኔከ ፤ በብሔር ኀበ ፈለስኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 439,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1803"
+  },
+  {
+   "text_gez": "ሥመር እግዚኦ ቃለ አፉየ ፤ ወምህረኒ ኵነኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 440,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1806"
+  },
+  {
+   "text_gez": "ስምዐኒ ሕዝብየ ወእንግርከ እስራኤል ወኣሰምዕ ለከ ፤ አምላክከሰ አምላክ አነ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 441,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1849"
+  },
+  {
+   "text_gez": "ወዝንቱ ሕግ ይኩንክሙ ዘለዓለም ከመ ያስተስሪ በእንተ ደቂቀ እስራኤል እምነ ኵሉ ኀጣይኢሆሙ ወምዕረ ለዓመት ይገብሮ በከመ አዘዞ እግዚአብሔር ለሙሴ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 442,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1913"
+  },
+  {
+   "text_gez": "ክላእ ልሳነከ እምእኩይ ፤ ወከናፍሪከኒ ከመ ኢይንብባ ጕሕሉተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 443,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1919"
+  },
+  {
+   "text_gez": "ይትባረክ እግዚአብሔር ዘኢከልአኒ ጸሎትየ ወኢያርሐቀ ሣህሎ እምኔየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 444,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1921"
+  },
+  {
+   "text_gez": "ደክማ አዕይንትየ ለመድኀኒትከ ፤ እንዘ ይብላ ማእዜ ታስተፌሥሐኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 445,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1937"
+  },
+  {
+   "text_gez": "መኑ ውእቱ ዝንቱ ንጉሠ ስብሐት ፤ እግዚአብሔር አምላከ ኀያላን ውእቱ ዝንቱ ንጉሠ ስብሐት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 446,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1947"
+  },
+  {
+   "text_gez": "ቃለ እግዚአብሔር ይመትር ነደ እሳት ። ቃለ እግዚአብሔር ያድለቀልቆ ለገዳም ፤ ወያድለቀልቆ እግዚአብሔር ለሐቅለ ቃዴስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 447,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1965"
+  },
+  {
+   "text_gez": "ብሩካን አንትሙ ለእግዚአብሔር ፤ ዘገብረ ሰማየ ወምድረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 448,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1972"
+  },
+  {
+   "text_gez": "ይነብብ ኃጥእ በዘ ያስሕት ርእሶ ፤ ወአልቦ ፍርሀተ እግዚአብሔር ቅድመ አዕይንቲሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 449,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1975"
+  },
+  {
+   "text_gez": "ወአግባእከነ ድኅሬነ ኀበ ፀርነ ፤ ወተማሰጡነ ጸላእትነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 450,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:1990"
+  },
+  {
+   "text_gez": "ጸኒሐ ጸናሕክዎ ለእግዚአብሔር ፤ ሰምዐኒ ወተመይጠኒ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 451,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2027"
+  },
+  {
+   "text_gez": "ወነገሩ ግብረ እግዚአብሔር ፤ ወአእመሩ ምግባሮ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 452,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2030"
+  },
+  {
+   "text_gez": "ዕቅበኒ እግዚኦ እምእደ ኃጥኣን ወእምብእሲ ዐመፂ አድኅነኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 453,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2037"
+  },
+  {
+   "text_gez": "እግዚኦ አጽንን ሰማያቲከ ወረድ ፤ ግስሶሙ ለአድባር ወይጠይሱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 454,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2083"
+  },
+  {
+   "text_gez": "እስመ ብየ ተወከለ ወኣድኅኖ ፤ ወእከድኖ እስመ ኣእመረ ስምየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 455,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2115"
+  },
+  {
+   "text_gez": "እብን ዘመነንዋ ነደቅት ፤ ይእቲ ኮነት ውስተ ርእሰ ማዕዘንት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 456,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2150"
+  },
+  {
+   "text_gez": "እስመ አልቦሙ ቤዛ ወኢፈርህዎ ለእግዚአብሔር ። ወሰፍሐ እዴሁ ለፍድይ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 457,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2173"
+  },
+  {
+   "text_gez": "እነግሮሙ ስምከ ለአኀውየ ፤ ወበማእከለ ማኅበር እሴብሐከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 458,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2182"
+  },
+  {
+   "text_gez": "ወይከውን ምስማከ ለኵሉ ምድር ውስተ አርእስተ አድባር ፤ ወኡነውኅ እምአርህ ፍሬሁ ወይበቍል ውስተ ሀገር ከመ ሣዕረ ምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 459,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2185"
+  },
+  {
+   "text_gez": "ትውልድ እንተ ኢያርትዐት ልባ ፤ ወኢተአምነት መንፈሳ በእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 460,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2186"
+  },
+  {
+   "text_gez": "እንስሳ ዐበይተ ምስለ ደቃቅ ። ህየ ይሐውራ አሕማር ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 461,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2187"
+  },
+  {
+   "text_gez": "ወይበርበሮ ባዕለ ዕዳ ኵሎ ንዋዮ ፤ ወይሐብልዩ ነቢር ኵሎ ተግባሮ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 462,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2189"
+  },
+  {
+   "text_gez": "ወኢመጠኑ ይሖሩ በፍኖተ ኀጢአቱ ለኢዮራብዓም ወልደ ናባጥ ወአውሰበ ብእሲተ እንተ ስማ ኢያዜብል ወለተ ኢየተባሔል ንጉሠ ሲዶና ወሖረ ወተቀንየ ለበዓል ወሰገደ ሎቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 463,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2199"
+  },
+  {
+   "text_gez": "፲፬ ፤ ኖን ። ማሕቶት ለእግርየ ሕግከ ፤ ብርሃን ለፍኖትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 464,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2208"
+  },
+  {
+   "text_gez": "ይትሜክሑ ጻድቃን በክብሩ ፤ ወይትሐሠዩ በዲበ ምስካቢሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 465,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2214"
+  },
+  {
+   "text_gez": "ዐገቱኒ አልህምት ብዙኃን ፤ ወአኀዙኒ አስዋር ሥቡሓን ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 466,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2281"
+  },
+  {
+   "text_gez": "እግዚአብሔር የዐቅብ ኵሎ አዕጽምቲሆሙ ፤ ወኢይትቀጠቀጥ አሐዱ እምውስቴቶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 467,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2292"
+  },
+  {
+   "text_gez": "ወቦአ እስራኤል ብሔረ ግብጽ ፤ ወያዕቆብኒ ኀደረ ምድረ ካም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 468,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2297"
+  },
+  {
+   "text_gez": "እዝነ ቦሙ ወኢይሰምዑ ፤ አንፈ ቦሙ ወኢያጼንዉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 469,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2302"
+  },
+  {
+   "text_gez": "ኵሎሙ እለ ይሬእዩኒ ይትቃጸቡኒ ፤ ይብሉ በከናፍሪሆሙ ወየሐውሱ ርእሶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 470,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2336"
+  },
+  {
+   "text_gez": "ወረድኦ ለነዳይ በተጽናሱ ፤ ወረሰዮ ከመ አባግዐ ብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 471,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2341"
+  },
+  {
+   "text_gez": "ተሣሀለኒ እግዚኦ በከመ ዕበየ ሣህልከ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 472,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2343"
+  },
+  {
+   "text_gez": "ወእምከመ ወሀብኮሙ ያስተጋብኡ ፤ ወፈቲሕከ እዴከ ታጸግብ ለኵሉ እምሕረትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 473,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2347"
+  },
+  {
+   "text_gez": "ወአርአይከኒ ፍኖተ ሕይወት ፤ ወአጽገብከኒ ሐሤተ ምስለ ገጽከ ወትፍሥሕት ውስተ የማንከ ለዝሉፉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 474,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2352"
+  },
+  {
+   "text_gez": "ወአነሂ እግዚኦ ኀቤከ ጸራኅኩ ፤ በጽባሕ ትብጻሕ ጸሎትየ ቅድሜከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 475,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2389"
+  },
+  {
+   "text_gez": "ወረሰየ ዝናሞሙ በረደ ፤ ወነደ እሳት ውስተ ምድሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 476,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2445"
+  },
+  {
+   "text_gez": "አንሣእኩ አዕይንትየ መንገለ አድባር ፤ እምአይቴ ይምጻእ ረድኤትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 477,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "dev:2484"
+  },
+  {
+   "text_gez": "ወአውፅኦሙ ለእስራኤል እንተ ማእከላ ፤ እስመ ለዓለም ምሕረቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 478,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:6"
+  },
+  {
+   "text_gez": "እግዚኦ ኢይትዐበየኒ ልብየ ወኢይዛዋዕ አዕይንትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 479,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:26"
+  },
+  {
+   "text_gez": "ለምንት ይዜሀር ኀያል በእከዩ ፤ ወይዔምፅ ኵሎ አሚረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 480,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:46"
+  },
+  {
+   "text_gez": "ወአንተ ገበርከ አድባረ ወምድረ ኵሎ ፤ ክረምተ ወሐጋየ አንተ ፈጠርከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 481,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:72"
+  },
+  {
+   "text_gez": "ደብረ ዘሠምሮ እግዚአብሔር ይኀድር ውስቴቱ እስመ ይኀድሮ እግዚአብሔር ለዝሉፉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 482,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:91"
+  },
+  {
+   "text_gez": "ዘየሐሚ ቢጾ በጽሚት ኪያሁ ሰደድኩ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 483,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:92"
+  },
+  {
+   "text_gez": "ወሰምዐኒ ቃለ ስእለትየ ። ወአውፅአኒ እምዐዘቅተ ሕርትምና ወእምጽብረ ዐምዓም ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 484,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:101"
+  },
+  {
+   "text_gez": "ሕዝብ ዘኢያአምር ተቀንየ ሊተ ። ውስተ ምስማዐ እዝን ተሠጥዉኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 485,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:121"
+  },
+  {
+   "text_gez": "ወመርሖሙ ፍኖተ ርቱዐ ፤ ከመ ይሖሩ ፍኖተ ሀገሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 486,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:134"
+  },
+  {
+   "text_gez": "ከመ ይቅትልዎ ለነዳይ ወለምስኪን ወከመ ይርግዝዎሙ ለርቱዓነ ልብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 487,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:151"
+  },
+  {
+   "text_gez": "ተንሥእ እግዚኦ ውስተ ዕረፍትከ ፤ አንተ ወታቦተ መቅደስከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 488,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:171"
+  },
+  {
+   "text_gez": "በረክናክሙ እምቤተ እግዚአብሔር ። እግዚአብሔር እግዚእ ወአስተርአየ ለነ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 489,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:176"
+  },
+  {
+   "text_gez": "ወወደዩ ሐሞተ ውስተ መብልዕየ ፤ ወአስተዩኒ ብሒአ ለጽምእየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 490,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:188"
+  },
+  {
+   "text_gez": "ወይትዌከሉ ብከ ኵሎሙ እለ ያፈቅሩ ስመከ ፤ እስመ ኢተኀድጎሙ ለእለ የኀሡከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 491,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:189"
+  },
+  {
+   "text_gez": "ወዲበ ኰኵሕ አልዐለኒ ። ናሁ ይእዜ አልዐለ እግዚአብሔር ርእስየ ዲበ ጸላእትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 492,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:204"
+  },
+  {
+   "text_gez": "ወተፈጸሙ በብዔል ፌጎር ፤ ወበልዑ መሥዋዕተ ምዉተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 493,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:209"
+  },
+  {
+   "text_gez": "ተንሥእ እግዚኦ ወተበቀል በቀልየ ፤ ወተዘከር ዘተዐየሩከ አብዳን ኵሎ አሚረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 494,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:225"
+  },
+  {
+   "text_gez": "ነገርኩ ፍናዊከ ወሰማዕከኒ ፤ ወምህረኒ ኵነኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 495,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:226"
+  },
+  {
+   "text_gez": "እግዚኦ አምላክነ አንተ ሰማዕኮሙ ፤ እግዚኦ አንተ ተሣህልኮሙ ወትትቤቀል በኵሉ ምግባሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 496,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:242"
+  },
+  {
+   "text_gez": "ወናሁ ተዐድውዎ ለድርዳንስ አንትሙ ከመ ትባኡ ትትወረስዋ ለምድር እንተ ይሁበክሙ እግዚአብሔር አምላክክሙ መክፈልተክሙ በኵሉ መዋዕል ወትነብሩ ውስቴታ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 497,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:245"
+  },
+  {
+   "text_gez": "እስመ ጽድቀ ወምጽዋተ ያበድር እግዚአብሔር ፤ እግዚአብሔር ይሁብ ክብረ ወሞገሰ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 498,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:248"
+  },
+  {
+   "text_gez": "ተከዝኩ ወደንገፅኩ ወተዛዋዕኩ ። እምቃለ ጸላኢ ወእምሥቃየ ኃጥእ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 499,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:277"
+  },
+  {
+   "text_gez": "ዘእንበለ ውስተ ምድረ ደቂቀ ዐሞን ዘኢበጻሕነ ወኵሎ ዘውስተ ፈለገ ያቦቅ ወአህጉረ ዘውስተ ቴርኔ በከመ አዘዘነ እግዚአብሔር ኤምላክነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 500,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:283"
+  },
+  {
+   "text_gez": "እመኒ ዐረጉ ውስተ ሰማይ ህየኒ አንተ ፤ ወእመኒ ወረድኩ ውስተ ቀላይ ህየኒ ሀሎከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 501,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:300"
+  },
+  {
+   "text_gez": "ከመ ይሠረዉ ለዓለመ ዓለም ፤ ወአንተሰ ልዑል ለዓለም እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 502,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:337"
+  },
+  {
+   "text_gez": "መሬትኑ የአምነከ ወይነግር ጽድቀከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 503,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:352"
+  },
+  {
+   "text_gez": "ወካህናቲሆሙኒ ወድቁ በኲናት ፤ ወኢበከያ አቤራቲሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 504,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:397"
+  },
+  {
+   "text_gez": "ወኢትቅናእ ላዕለ ዘይዴሎ በሕይወቱ ፤ ላዕለ ሰብእ ዘይገብር ዐመፃ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 505,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:410"
+  },
+  {
+   "text_gez": "አንተ ምስካይየ እምዛቲ ምንዳቤየ እንተ ረከበትኒ ፤ ወትፍሥሕትየኒ ከመ ታድኅነኒ እምእለ ሮዱኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 506,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:424"
+  },
+  {
+   "text_gez": "እግዚአብሔር ይሁቦሙ ቃለ ለእለ ይዜንዉ ኀይለ ብዙኀ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 507,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:439"
+  },
+  {
+   "text_gez": "ወይረውዩ አድባረ በድው ፤ ወይትሐሠዩ አውግር ወይቀንቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 508,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:499"
+  },
+  {
+   "text_gez": "አንተ እግዚኦ ኢትርሐቅ እምኔየ ፤ ወነጽር ውስተ ረዱኦትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 509,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:512"
+  },
+  {
+   "text_gez": "ርኢኩ አብደነ ወተከዝኩ ፤ እስመ ኢዐቀቡ ቃለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 510,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:550"
+  },
+  {
+   "text_gez": "ከመ ጠለ አርሞንኤም ዘይወርድ ዲበ አድባረ ጽዮን ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 511,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:571"
+  },
+  {
+   "text_gez": "ወዝንቱ ውእቱ አክፋሊሆሙ ዘከመ አስተዋረስዎሙ እልዓዛር ካህን ወኢየሱስ ወልደ ነዌ ወመላእክተ አበዊሆሙ ለነገደ እስራኤል በበ መክፈልቶሙ በሴሎ በቅድመ እግዚአብሔር በኀበ ኆኅተ ደብተራ ዘመርጡል ወሖሩ ይዑድዋ ለምድር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 512,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:622"
+  },
+  {
+   "text_gez": "ወይደነግፁ እምቅድመ ገጹ ። አብ ለእጓለ ማውታ ወመኰንኖን ለአቤራት ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 513,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:654"
+  },
+  {
+   "text_gez": "ወይፈኑ ለከ ረድኤተ እምቅደሱ ፤ ወእምጽዮን ይትወከፍከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 514,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:664"
+  },
+  {
+   "text_gez": "ቃለ እግዚአብሔር ቃል ንጹሕ ፤ ከመ ብሩር ጽሩይ ወንጡፍ ወፍቱን እምድር ዘአጽረይዎ ምስብዒተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 515,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:678"
+  },
+  {
+   "text_gez": "እስመ ተስፋየ ኮንከኒ ፤ ማኅፈድ ጽኑዕ ቅድመ ገጸ ጸላኢ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 516,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:692"
+  },
+  {
+   "text_gez": "እስመ በህየ ተስእሉነ እለ ፄወዉነ ነገረ ማኅሌት",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 517,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:720"
+  },
+  {
+   "text_gez": "አብርህ ገጸከ ላዕለ ገብርከ ፤ ወምህረኒ ኵነኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 518,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:723"
+  },
+  {
+   "text_gez": "ታቦር ወአርሞንኤም በስመ ዚአከ ይትፌሥሑ ወይሴብሑ ለስምከ ። መዝራዕትከ ምስለ ኀይል ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 519,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:743"
+  },
+  {
+   "text_gez": "ወአድኀነኒ እምፀርየ ጽኑዓን ፤ ወእምጸላእትየ እስመ ይኄይሉኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 520,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:745"
+  },
+  {
+   "text_gez": "እባርኮ ለእግዚአብሔር ዘአለበወኒ ፤ ወዐዲ ሌሊተኒ ገሠጻኒ ኵልያትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 521,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:769"
+  },
+  {
+   "text_gez": "ዘይፌኑ አንቅዕተ ውስተ ቈላት ፤ ማእከለ አድባር የኀልፉ ማየት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 522,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:787"
+  },
+  {
+   "text_gez": "ወኢነበርኩ ውስተ ዐውደ ከንቱ ፤ ወኢቦእኩ ምስለ ዐማፂያን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 523,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:842"
+  },
+  {
+   "text_gez": "እንተ ሶበ ጸዋዕክዎ ለእግዚአብሔር ፤ እድኅን እምፀርየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 524,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:868"
+  },
+  {
+   "text_gez": "በእንተ ስምከ እግዚኦ ፤ ወስረይ ሊተ ኵሎ ኃጢአትየ እስመ ብዙኅ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 525,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:999"
+  },
+  {
+   "text_gez": "እስመ ኀልቀ በሕማም ሕይወትየ ፤ ወዐመትየኒ በገዐር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 526,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1032"
+  },
+  {
+   "text_gez": "ሜጥኩ ልብየ ከመ እግበር ትእዛዘከ ፤ ለዓለም ዘእንበለ ሒስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 527,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1078"
+  },
+  {
+   "text_gez": "ወሰኪዮዛን ወነፍላዛን ወአህጉሪሆን ሳለም ወአቃዴስ ሰብዑ አህጉር ወአዕጻዳቲሆን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 528,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1097"
+  },
+  {
+   "text_gez": "ተዐውቀ እግዚአብሔር በይሁዳ ፤ ወዐቢይ ስሙ በእስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 529,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1099"
+  },
+  {
+   "text_gez": "ኵሉ አራባ ዘማዕዶተ ዮርዳንስ ዘመንገለ ምሥራቀ ፀሐይ ዘመትሕተ አሴዶን ዘቦ መንደቀ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 530,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1102"
+  },
+  {
+   "text_gez": "እግዚኦ ምንትኑ ውእቱ ሰብእ ከመ ታስተርኢ ሎቱ ፤ ወእጓለ እመሕያው ዘተሐስቦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 531,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1189"
+  },
+  {
+   "text_gez": "ግነዩ ለአምላከ አምልክት ፤ እስመ ለዓለም ምሕረቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 532,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1201"
+  },
+  {
+   "text_gez": "እገኒ ለከ እግዚኦ በውስተ ማኅበር ዐቢይ ፤ ወእሴብሐከ በውስተ ሕዝብ ክቡድ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 533,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1276"
+  },
+  {
+   "text_gez": "እዴከ ሠረወቶሙ ለፀር ወተከልከ ኪያሆሙ ፤ ሣቀይኮሙ ለአሕዛብ ወሰደድኮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 534,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1298"
+  },
+  {
+   "text_gez": "አጽንዕዋ ለጥበብ ከመ ኢይትመዓዕ እግዚአብሔር ወኢትትሐጐሉ እምፍኖተ ጽድቅ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 535,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1306"
+  },
+  {
+   "text_gez": "እስመ ንሬኢ ሰማያተ ግብረ አጻብዒከ ፤ ወርኀ ወከዋክብተ ዘለሊከ ሳረርከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 536,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1341"
+  },
+  {
+   "text_gez": "ወቀጻእክዋ በጾም ለነፍስየ ። ወኮነኒ ፅእለተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 537,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1380"
+  },
+  {
+   "text_gez": "እስመ እምፈቃዱ የአምነከ ሰብእ ፤ ወእምተረፈ ሕሊናሁ ይገብር በዓለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 538,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1388"
+  },
+  {
+   "text_gez": "አኮኑ አንተ እግዚኦ ዘገደፍከነ ፤ ወኢትወፅእ አምላክነ ምስለ ኀይልን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 539,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1413"
+  },
+  {
+   "text_gez": "ስምዐኒ እግዚኦ ጸሎትየ ፤ ወይብጻሕ ቅድሜከ ገዐርየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 540,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1433"
+  },
+  {
+   "text_gez": "ወእምትሮሙ ለፀሩ እምቅድመ ገጹ ፤ ወኣኅስሮሙ ለጸላእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 541,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1447"
+  },
+  {
+   "text_gez": "ወገብረ አካአብ እኩየ ቅድመ እግዚአብሔር ወአፈድፈደ ገቢረ እኩይ እምኵሉ እለ እምቅድሜሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 542,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1463"
+  },
+  {
+   "text_gez": "ወይወፅእ ደወሉ ውስተ ዴፍሮና ወይከውን ሞፃእቱ አርሴናይን ወበዝንቱ ይኩንክሙ ወሰንክሙ ዘመንገለ መስዕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 543,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1469"
+  },
+  {
+   "text_gez": "ወበእንተዝ ኢይትነሥኡ ረሲዓን እምደይን ፤ ወኢኃጥኣን ውስተ ምክረ ጻድቃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 544,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1498"
+  },
+  {
+   "text_gez": "ጼአ ወባኍብኈ አዕጽምትየ እምገጸ እበድየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 545,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1663"
+  },
+  {
+   "text_gez": "ዘይሬስያ ለባሕር የብሰ ወበተከዚ የኀልፉ በእግር ፤ ወበህየ ንትፌሣሕ ኅቡረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 546,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1691"
+  },
+  {
+   "text_gez": "አዕርክትየኒ ወቢጽየኒ ዕድወ ኮኑኒ ሮዱኒ ወደበዩኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 547,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1698"
+  },
+  {
+   "text_gez": "አዕይንትየሰ ዘልፈ ኀበ እግዚአብሔር ፤ እስመ ውእቱ ይባልሖን እመሥገርት ለእገርየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 548,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1731"
+  },
+  {
+   "text_gez": "ወአምነ ሕንዝብ ወተፈሥሐ እስመ ሐወጾሙ እግዚአብሔር ለደቂቀ እስራኤል ወእስመ ርእየ ሥቃዮሙ ወአትሐተ ሕዝብ ርእሶ ወሰገደ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 549,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1747"
+  },
+  {
+   "text_gez": "ምድርኒ አድለቅለቀት ወሰማይኒ አንጠብጠበ እምቅድመ ገጹ ለአምላከ ሲና ፤ እምቅድመ ገጹ ለአምላከ እስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 550,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1759"
+  },
+  {
+   "text_gez": "ሐወጽካ ለምድር ወአርወይካ ወአብዛኅኮ ለብዕላ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 551,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1765"
+  },
+  {
+   "text_gez": "ሶበ ይበቍሉ ኃጥኣን ከመ ሣዕር ወይሠርጹ ኵሎሙ ገበርተ ዐመፃ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 552,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1811"
+  },
+  {
+   "text_gez": "እሉ ሕዝብ ዘሮቤል ወኮነ ኍለቊሆሙ ፬፻-፻፴፻ ኦሪት-ዘኍልቍ- ፻፴ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 553,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1821"
+  },
+  {
+   "text_gez": "ተምዑ ወኢተአብሱ ፤ ወዘትሔልዩ በልብክሙ ውስተ መስካቢክሙ ይትዐወቀክሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 554,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1870"
+  },
+  {
+   "text_gez": "ወቀተሎ ሎቱ ወለደቂቁ ወለኵሉ ሕዝቡ እስከ ኢአትረፈ ሎቱ ነፋጺተ ወተወርሱ ምድሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 555,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1871"
+  },
+  {
+   "text_gez": "ወሞቀኒ ልብየ በውስጤየ ወነደ እሳት እምአንብቦትየ ፤ ወእቤ በልሳንየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 556,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1902"
+  },
+  {
+   "text_gez": "ፈሪሀ እግዚአብሔር ንጹሕ ወየሐዩ ለዓለም ፤ ፍትሑ ለእግዚአብሔር ጽድቅ ፤ ወርትዕ ኅቡረ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 557,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1929"
+  },
+  {
+   "text_gez": "ወንትፌሣሕ በአድኅኖትከ ። ጠግዑ አሕዛብ በጌጋዮሙ ዘገብሩ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 558,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:1983"
+  },
+  {
+   "text_gez": "እገኒ ለከ እግዚኦ በኵሉ ልብየ አምላኪየ ፤ ወእሴብሕ ለስምከ ለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 559,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2010"
+  },
+  {
+   "text_gez": "ዘአዘዞሙ ለአበዊነ ከመ ይንግሩ ለደቂቆሙ ። ከመ ያእምር ካልእ ትውልድ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 560,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2015"
+  },
+  {
+   "text_gez": "ሰብሕዎ ለእግዚአብሔር እምድር ፤ አክይስትኒ ወኵሉ ቀላያት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 561,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2057"
+  },
+  {
+   "text_gez": "አርእየነ እግዚኦ ሣህለከ ፤ ወሀበነ አምላክነ አድኅኖተከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 562,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2082"
+  },
+  {
+   "text_gez": "እስመ ሮዳ ጸላኢ ለነፍስየ ወኣኅሰራ ውስተ ምድር ለሕይወትየ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 563,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2145"
+  },
+  {
+   "text_gez": "ይኩን ሰላመ በኀይልከ ፤ ወትፍሥሕት ውስተ ማኅፈደ ክበዲከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 564,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2157"
+  },
+  {
+   "text_gez": "ወዘልፈ ይጸንሕዋ ለነፍስየ ። ወኢታድኅኖሙ ወኢበምንትኒ ፤ ወታጸድፎሙ ለአሕዛብ በመዐትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 565,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2180"
+  },
+  {
+   "text_gez": "ለትኩን ፍኖቶሙ ዳኅፀ ወጽልመተ ፤ ወመልአከ እግዚአብሔር ለይስድዶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 566,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2189"
+  },
+  {
+   "text_gez": "ውስተ እዴከ ኣምኀፅን ነፍስየ ፤ ቤዝወኒ እግዚአብሔር አምላከ ጽድቅ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 567,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2193"
+  },
+  {
+   "text_gez": "አንሰ አቤ እምግዕዝየ ፤ ኵሉ ሰብእ ሐሳዊ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 568,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2224"
+  },
+  {
+   "text_gez": "ወእለኒ ይፈቅዱ ሕማምየ ነበቡ ከንቶ ፤ ወኵሎ አሚረ ይመክሩ በቍፅር ያመነስዉኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 569,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2245"
+  },
+  {
+   "text_gez": "ወይዜከሩ ትእዛዞ ከመ ይግበሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 570,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2266"
+  },
+  {
+   "text_gez": "ወኣነብብ ትእዛዛቲከ ፤ ወኢይረስዕ ቃለከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 571,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2267"
+  },
+  {
+   "text_gez": "ሕቀ አሕጸጽኮ እምላእክቲከ ፤ ክብረ ወስብሐተ ከለልኮ ። ወሢምኮ ዲበ ኵሉ ግብረ እደዊከ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 572,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2290"
+  },
+  {
+   "text_gez": "ከንቶ ይትናገሩ አሐዱ ምስለ ካልኡ ፤ በከናፍረ ጕሕሉት በልብ ወበልብ ይትናገሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 573,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2305"
+  },
+  {
+   "text_gez": "ወእለሂ ይወስዱነ ይቤሉነ ኅልዩ ለነ እምኃልዪሃ ለጽዮን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 574,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2356"
+  },
+  {
+   "text_gez": "ወሐማ እገሪሁ በመዋቅሕት ፤ ወአምሰጠት ነፍሱ እምኀጺን ። ዘእንበለ ይብጻሕ ቃሉ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 575,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2363"
+  },
+  {
+   "text_gez": "እስመ ስምዕከ ተመሀርየ ውእቱ ፤ ወምክርየኒ ኵነኔ ዚአከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 576,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2376"
+  },
+  {
+   "text_gez": "ንዑ ደቂቅየ ወስምዑኒ ፤ ፈሪሀ እግዚአብሔር እምህርክሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 577,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2403"
+  },
+  {
+   "text_gez": "ወገበርከ ወርኀ በዕድሜሁ ፤ ፀሐይኒ አእመረ ምዕራቢሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 578,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2410"
+  },
+  {
+   "text_gez": "ወኀለቁ ከመ ጽላሎት ዘኀለፈ ፤ ወተነገፍኩ ከመ አንበጣ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 579,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2456"
+  },
+  {
+   "text_gez": "ይደነግፁ አሕዛብ ወይፈርሁ እለ ይነብሩ ውስተ አጽናፍ እምተአምሪከ ፤ ይወፅኡ በጽባሕ ወሰርከ ይትፌሥሑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 580,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2467"
+  },
+  {
+   "text_gez": "እስከ ማእዜኑ እንከ እግዚኦ ይጼእል ፀራዊ ፤ ወዘልፈ ያምዕዖ ለስምከ ጸላኢ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 581,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2545"
+  },
+  {
+   "text_gez": "እለ ይዘርዑ በአንብዕ በሐሤት የአርሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 582,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2594"
+  },
+  {
+   "text_gez": "እግዚአብሔር ይዕቀብከ በንግደትከ ወበእትወትከ ፤ እምይእዜ ወእስከ ለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 583,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2607"
+  },
+  {
+   "text_gez": "ሣህል ወጽድቅ የሐውር ቅድመ ገጽከ ። ብፁዕ ሕዝብ ዘያአምር የብቦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 584,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2627"
+  },
+  {
+   "text_gez": "ወኢይትፌሥሑ ላዕሌየ እለ ይጸልኡኒ በዐመፃ ፤ እለ ይፃረሩኒ በከንቱ ወይትቃጸቡኒ በአዕይንቲሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 585,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2635"
+  },
+  {
+   "text_gez": "ከመዝ ይቤ እግዚአብሔር ናሁ ተሐውሪ አንቲ እምኀቤየ ወሶበ ቦእኪ አንቀጸ ሳሪራ ይወፅኣ አዋልድኪ ይትቀበላኪ ወይብላኪ ሞተ ሕፃንኪ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 586,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2676"
+  },
+  {
+   "text_gez": "ትሕየወኒ ነፍስየ ወእሰብሐከ ፤ ወይርድአኒ ኵነኔ ዚአከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 587,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2697"
+  },
+  {
+   "text_gez": "ለይትኀፈሩ ወይኅሰሩ ኵሎሙ ጸላእትየ ፤ ለይገብኡ ድኅሬሆሙ ወይትኀፈሩ ፈድፋደ ወፍጡነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 588,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2737"
+  },
+  {
+   "text_gez": "ወአፍጠኑ ረሲዐ ምግባሩ ፤ ወኢተዐገሡ በምክሩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 589,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2742"
+  },
+  {
+   "text_gez": "ለአምላኪየሰ ንጹሕ ፍኖቱ ። ቃል እግዚአብሔር ርሱን ፤ ወምእመኖሙ ውእቱ ለኵሎሙ እለ ይትዌከሉ ቦቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 590,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2791"
+  },
+  {
+   "text_gez": "ኵላ ምድር ትሰግድ ወትገኒ ለከ ወትዜምር ለስምከ ልዑል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 591,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2794"
+  },
+  {
+   "text_gez": "እግዚአብሔር ያጠብቦሙ ለዕዉራን ፤ እግዚአብሔር ያፍቅሮሙ ለጻድቃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 592,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2833"
+  },
+  {
+   "text_gez": "ይገንዩ ሎቱ በሰማይ ወበምድር ። ወያሌዕል ቀርነ ሕዝቡ",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 593,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2838"
+  },
+  {
+   "text_gez": "ነገረ ዐማፂያን ኀየለነ ወኀጢአትነሰ አንተ ትሰሪ ለነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 594,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2840"
+  },
+  {
+   "text_gez": "አርትዕ ፍኖትየ ወሑረትየ በከመ ነቢብከ ፤ ወአይምአኒ ኵሉ ኀጢአት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 595,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2845"
+  },
+  {
+   "text_gez": "ወረሰይከነ አምሳለ ለአሕዛብ ፤ ወሑስተ ርእስ ለሕዝብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 596,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2876"
+  },
+  {
+   "text_gez": "ወአመከርዎ ለእግዚአብሔር በልቦሙ ፤ ከመ ይስአሉ መብልዐ ለነፍሶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 597,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2900"
+  },
+  {
+   "text_gez": "አርውዮ ለትሌሚሃ ወአስምር ለማእረራ ፤ ወበነጠብጣብከ ትበቍል ትፈሢሓ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 598,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2902"
+  },
+  {
+   "text_gez": "ወምክሩሰ ለእግዚአብሔር ይሄሉ ለዓለም ፤ ወሕሊና ልቡኒ ለትውልደ ትውልድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 599,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2904"
+  },
+  {
+   "text_gez": "ወተኈለቀ ጽድቅ ፤ ልትውልደ ትውልድ ወእስከ ለዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 600,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:2928"
+  },
+  {
+   "text_gez": "ለእቤራቲሃኒ ባርኮ እባርኮን ፤ ወለነዳያኒሃኒ ኣጸግቦሙ እክለ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 601,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3001"
+  },
+  {
+   "text_gez": "ተወከፍነ እግዚኦ ሣህለከ በማእከለ ሕዝብከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 602,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3047"
+  },
+  {
+   "text_gez": "እስመ መምህረ ሕግ ይሁብ በረከተ ። ወይሐውር እምኀይል ውስተ ኀይል ፤ ወያስተርኢ አምላከ አማልክት በጽዮን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 603,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3058"
+  },
+  {
+   "text_gez": "፭ ፤ ሄ ። ምህረኒ እግዚኦ ፍኖተ ጽድቅከ ፤ ወእኅሥሣ በኵሉ ጊዜ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 604,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3090"
+  },
+  {
+   "text_gez": "ኢትመጥዋ ለአራዊት ነፍሰ እንተ ትገኒ ለከ ፤ ወኢትርሳዕ ነፍሰ ነዳያኒከ ለዝሉፉ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 605,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3097"
+  },
+  {
+   "text_gez": "ለትኩኖሙ ማእዶሙ መሥገርተ በቅድሜሆሙ ፤ ወማዕገተ ዕቅፍት ለፍዳሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 606,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3102"
+  },
+  {
+   "text_gez": "እዜክሮን ለራአብ ወለባቢሎን እለ ያአምራኒ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 607,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3131"
+  },
+  {
+   "text_gez": "ወይቤሎ ሙሴ ኦሆ ኢያስተርእየከ እንከ ውስተ ገጽከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 608,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3137"
+  },
+  {
+   "text_gez": "ከመ ያፈቅር ኀየል ኀበ አንቅዕተ ማያት ፤ ከማሁ ታፈቅር ነፍስየ ኀበ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 609,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3142"
+  },
+  {
+   "text_gez": "ፍታሕ ሊተ እግዚኦ በከመ ጽድቅከ ፤ ወይኩነኒ በከመ የዋሃትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 610,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3147"
+  },
+  {
+   "text_gez": "አብርሆን ለአዕይንትየ ከመ ኢይኑማ ለመዊት ። ወከመ ኢይበሉኒ ጸላእትየ ሞእናሁ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 611,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3174"
+  },
+  {
+   "text_gez": "እሴብሖ ለእግዚአብሔር በሕይወትየ ፤ ወእዜምር ለአምላኪየ በአምጣነ ሀሎኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 612,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3183"
+  },
+  {
+   "text_gez": "ዕለት ለዕለት ትጐሥዕ ነቢበ ፤ ወሌሊት ለሌሊት ታየድዕ ጥበበ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 613,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3190"
+  },
+  {
+   "text_gez": "ዝርዎሙ ለአሕዛብ እለ ይፈቅዱ ቀትለ ። ይመጽኡ ተናብልት እምግብጽ ፤ ኢትዮጵያ ታበጽሕ እደዊሃ ኀበ እግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 614,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3213"
+  },
+  {
+   "text_gez": "ግብረ ዘገበርከ በመዋዕሊሆሙ በመዋዕለ ትካት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 615,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3220"
+  },
+  {
+   "text_gez": "ወሣህልየሰ ወጽድቅየ ምስሌሁ ፤ ወበስምየ ይትሌዐል ቀርኑ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 616,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3237"
+  },
+  {
+   "text_gez": "ወሰምዐ ዘንተ እግዚአብሔር ወአናሕሰየ ፤ ወነደ እሳት ላዕለ ያዕቆብ ወመጽአ መቅሠፍት ላዕለ እስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 617,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3250"
+  },
+  {
+   "text_gez": "እስመ ለእግዚአብሔር መንግሥት ፤ ወውእቱ ይኴንኖሙ ለአሕዛብ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 618,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3310"
+  },
+  {
+   "text_gez": "ወደክመኒ ብረክየ በጾም ፤ ወስሕከ ሥጋየ በኀጢአ ቅብእ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 619,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3366"
+  },
+  {
+   "text_gez": "ይጼውዐኒ ወእሰጠዎ ሀሎኩ ምስሌሁ አመ ምንዳቤሁ ፤ ኣድኅኖ ወእሰብሖ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 620,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3384"
+  },
+  {
+   "text_gez": "ሳረራ ለምድር ወአጽንዓ ፤ ከመ ኢታንቀልቅል ለዓለመ ዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 621,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3408"
+  },
+  {
+   "text_gez": "እስመ ትቤ ለዓለም አሐንጽ ምሕረተ ፤ በሰማይ ጸንዐ ጽድቅከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 622,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3433"
+  },
+  {
+   "text_gez": "ወእሉሰ ሕዝብከ እሙንቱ ወርስትከ እለ አውፃእከ እምነ ግብጽ በዐቢይ ኀይልከ ወበጽኑዕ ወልዑል መዝራዕትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 623,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3490"
+  },
+  {
+   "text_gez": "ቅረቡ ኀቤሁ ወያበርህ ለክሙ ፤ ወኢይትኀፈር ገጽክሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 624,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3539"
+  },
+  {
+   "text_gez": "ናሁ ሐመ በዐመፃ ፤ ፀንሰ ጻዕረ ወወለደ ኃጢአተ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 625,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3573"
+  },
+  {
+   "text_gez": "እገኒ በአፉየ ለእግዚአብሔር ፈድፋደ ፤ ወእሴብሖ በማእከለ ብዙኃን ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 626,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3656"
+  },
+  {
+   "text_gez": "ወአድኅኖተ የማኑ ወመዝራዕቲሂ ቅዱስ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 627,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3665"
+  },
+  {
+   "text_gez": "ለይግብኡ ድኅሬሆሙ በጊዜሃ ተኀፊሮሙ እለ ይብሉኒ አንቋዕ አንቋዕ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 628,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3678"
+  },
+  {
+   "text_gez": "እፎ ኮኑ ለሙስና ግብተ ኀልቁ ወተሐጕሉ በእንተ ኀጢአቶሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 629,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3683"
+  },
+  {
+   "text_gez": "አፍቀርኩ እስመ ሰምዐኒ እግዚአብሔር ቃለ ስእለትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 630,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3704"
+  },
+  {
+   "text_gez": "፲፯ ፤ ፌ ። መንክር ስምዕከ ፤ በእንተዝ ኀሠሠቶ ነፍስየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 631,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3711"
+  },
+  {
+   "text_gez": "ነጽር ላዕሌየ ወተሣሀለኒ ፤ ሀቦ ኀይለ ለገብርከ ወአድኅኖ ለወልደ አመትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 632,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3748"
+  },
+  {
+   "text_gez": "ቃለ እግዚአብሔር ያጸንዖሙ ለኀየላት ፤ ወይከሥት አዕዋመ ፤ ወበጽርሑ ኵሉ ይብል ስብሐት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 633,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3773"
+  },
+  {
+   "text_gez": "እስመ አሕመምከነ በብሔር እኩይ ፤ ወደፈነነ ጽላሎተ ሞት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 634,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3787"
+  },
+  {
+   "text_gez": "ወተዘከረ ከመ ሥጋ እሙንቱ ፤ መንፈስ እምከመ ወፅአ ኢይገብእ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 635,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3789"
+  },
+  {
+   "text_gez": "ለሊሃ ፍኖቶሙ ዕቅፍቶሙ ወእንዘ ይሠምሩ በአፉሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 636,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3823"
+  },
+  {
+   "text_gez": "ተዝካረ ገብረ ለስብሐቲሁ ፤ መሓሪ ወመስተሣህል እግዚአብሔር ። ወወሀቦሙ ሲሳዮሙ ለእለ ይፈርህዎ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 637,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3832"
+  },
+  {
+   "text_gez": "አድኅነኒ እምአፈ አንበሳ ፤ ወእምአቅርንት ዘአሐዱ ቀርኑ ለብሕቱትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 638,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3840"
+  },
+  {
+   "text_gez": "ወሰምዐኒ እግዚአብሔር ስእለትየ ፤ ወተወክፈ እግዚአብሔር ጸሎትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 639,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3844"
+  },
+  {
+   "text_gez": "ወኢይመልእ እዴሁ ለዘ የዐፅዶ ፤ ወኢሕፅኖ ለዘ ያስተጋብእ ከላስስቲሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 640,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3892"
+  },
+  {
+   "text_gez": "ወኮነ ይሁዳ መቅደሶ ፤ ወእስራኤልኒ ምኵናኖ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 641,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3900"
+  },
+  {
+   "text_gez": "ኣዕበየ ገቢረ ለነ እግዚአብሔር ። ወኮነ ፍሡሓነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 642,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3910"
+  },
+  {
+   "text_gez": "እገኒ ለከ እግዚኦ እስመ ሰማዕከኒ ፤ ወኮንከኒ መድኀንየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 643,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:3927"
+  },
+  {
+   "text_gez": "ወዐገተኒ ጻዕረ ሲኦል ፤ ወበጽሐኒ መሣግረ ሞት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 644,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4031"
+  },
+  {
+   "text_gez": "ሰብሕዎ በከበሮ ወበትፍሥሕት ፤ ሰብሕዎ በአውታር ወበዕንዚራ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 645,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4047"
+  },
+  {
+   "text_gez": "ወአንሰ ከመ ጽሙም ዘኢይሰምዕ ፤ ወከመ በሃም ዘኢይከሥት አፉሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 646,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4092"
+  },
+  {
+   "text_gez": "ወበልዐቶሙ እሳት ለወራዙቶሙ ፤ ወኢላሐዋ ደናግሊሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 647,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4099"
+  },
+  {
+   "text_gez": "ወሤመ ቃለ ትእምርት ላዕሌሆሙ ፤ ወመንክሮሂ በምድረ ካም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 648,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4125"
+  },
+  {
+   "text_gez": "አድኅነኒ እንእደ ፀርየ ወእምእለ ሮዱኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 649,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4138"
+  },
+  {
+   "text_gez": "ወነሥኡ ሙሴ ወእልዓዛር ካህን ውእተ ወርቀ እምኀበ መላእክተ ሰራዊት ወእምኀበ መሳፍንት ወአብኡ ውስተ ደብተራ ዘመርጡል ተዝካሮሙ ለደቂቀ እስራኤል ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 650,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4192"
+  },
+  {
+   "text_gez": "ኢይመውት ዘእንበለ ዘአሐዩ ፤ ወእነግር ግብሮ ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 651,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4196"
+  },
+  {
+   "text_gez": "ወርትዕከኒ ከመ አድባረ እግዚአብሔር ፤ ኵነኔከ ዕሙቅ ጥቀ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 652,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4201"
+  },
+  {
+   "text_gez": "ወትስዕር ዝክሮሙ ኅቡረ ። ወእግዚአብሔር ይነብር ለዓለም ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 653,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4208"
+  },
+  {
+   "text_gez": "እስመ ጽልመትኒ ኢይጸልም በኀቤከ ፤ ወሌሊትኒ ብሩህ ከመ መዐልት ፤ በአምጣነ ጽልመታ ከማሁ ብርሃነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 654,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4224"
+  },
+  {
+   "text_gez": "ወዐውየዉ ኀበ እግዚአብሔር ሶበ ተመንደቡ ፤ ወአድኀኖሙ እምንዳቤሆሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 655,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4249"
+  },
+  {
+   "text_gez": "ወለብሳ ለመርገም ከመ ልብስ ፤ ወቦአት ከመ ማይ ውስተ አማዑቱ ፤ ወከመ ቅብእ ውስተ አዕጽምቲሁ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 656,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4279"
+  },
+  {
+   "text_gez": "ወመርሖሙ መዐልተ በደመና ፤ ወኵሎ ሌሊተ በብርሃነ እሳት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 657,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4294"
+  },
+  {
+   "text_gez": "ወአፍላግኒ ይጠፍሑ እደ ኅቡረ ፤ አድባርኒ ይትሐሠዩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 658,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4295"
+  },
+  {
+   "text_gez": "ረዳኢየ ወምስካይየ አንተ ፤ ወበቃልከ ተወከልኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 659,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4303"
+  },
+  {
+   "text_gez": "ወአዐቅብ ሕገከ በኵሉ ጊዜ ፤ ለዓለም ወለዓለመ ዓለም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 660,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4344"
+  },
+  {
+   "text_gez": "ተለዐለ እግዚአብሔር ፈጣሪነ ወይሰግዱ ሎቱ ታሕተ መከየደ እገሪሁ ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 661,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4357"
+  },
+  {
+   "text_gez": "ወነበርኩ ትኩዝየ ወኀጣእኩ ዘይናዝዘኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 662,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4370"
+  },
+  {
+   "text_gez": "ወይጽናሕ ምስለ ፀሐይ ፤ እምቅድመ ወርኅ ለትውልደ ትውልድ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 663,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4383"
+  },
+  {
+   "text_gez": "ወዘብሑ ደቂቆሙ ወአዋልዲሆሙ ለአጋንንት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 664,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4418"
+  },
+  {
+   "text_gez": "ከመ ምሕረትከ ቅድመ አዕይንትየ ውእቱ ፤ ወተፈሣሕኩ በአድኅኖትከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 665,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4420"
+  },
+  {
+   "text_gez": "ወይእቲ ኮነተኒ ፤ እስመ ኵነኔከ ኀሠሥኩ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 666,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4439"
+  },
+  {
+   "text_gez": "እስከ እነግረ መዝራዕተከ ለትውልድ ዘይመጽእ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 667,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4458"
+  },
+  {
+   "text_gez": "እሉ ሕዝብ ዘንፍታሌም ወኍለቊሆሙ ፬፻-፻ ኦሪት-ዘኍልቍ- ፻፬፻ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 668,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4462"
+  },
+  {
+   "text_gez": "ኢይፈርህ እምአእላፍ አሕዛብ ፤ እለ ዐገቱኒ ወቆሙ ላዕሌየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 669,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4514"
+  },
+  {
+   "text_gez": "ግነዮ ለአምላከ ሰማይ ፤ እስመ ለዓለም ምሕረቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 670,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4567"
+  },
+  {
+   "text_gez": "ምላእ ውስተ ገጾሙ ኀሳረ ፤ ወያእምሩ ስመከ እግዚኦ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 671,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4573"
+  },
+  {
+   "text_gez": "ልበ ንጹሐ ፍጥር ሊተ እግዚኦ ፤ ወመንፈሰ ርቱዐ ሐድስ ውስተ ከርሥየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 672,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4591"
+  },
+  {
+   "text_gez": "ወይዝክር ለከ ኵሎ መሥዋዕተከ ፤ ወያጥልል ለከ ቍርባነከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 673,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4611"
+  },
+  {
+   "text_gez": "ወረሰይከነ ነገሩ ለጎርነ ፤ ወተሳለቁ ላዕሌነ ጸላእትነ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 674,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4639"
+  },
+  {
+   "text_gez": "ኀቤከ እግዚኦ አንቃዕደውኩ ነፍስየ አምላኪየ ኪያከ ተወከልኩ ኢይትኀፈር ለዓለም ፤",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 675,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4670"
+  },
+  {
+   "text_gez": "ወአብዝኆሙ ለሕዝቡ ፈድፋደ ፤ ወአጽንዖሙ እምፀሮሙ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 676,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4713"
+  },
+  {
+   "text_gez": "መሰወኒ ቅንአተ ቤትከ ፤ እስመ ረስዑ ትእዛዘከ ጸላእትየ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 677,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4721"
+  },
+  {
+   "text_gez": "ወሞተ ኢዮባብ ወነግሠ ህየንቴሁ ሑሳም ዘእምነ ምድረ ቴማኒ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 678,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4776"
+  },
+  {
+   "text_gez": "እግዚአብሔር ነበበ በመቅደሱ እትፌሣሕ ወእትካፈል ምህርካ ፤ ወእሳፈር አዕጻደተ ቈላት ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 679,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4777"
+  },
+  {
+   "text_gez": "ዖድኩ ወሦዕኩ ውስተ ደብተራሁ መሥዋዕተ ፤ ወየበብኩ ሎቱ ። እሴብሕ ወእዜምር ለእግዚአብሔር ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 680,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4785"
+  },
+  {
+   "text_gez": "ብሩክ አንተ እግዚኦ ወምህረኒ ኵነኔከ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 681,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4805"
+  },
+  {
+   "text_gez": "ወእመሰ በዝኃ ሰማንያ ዓም ፤ ወፈድፋድንሰ እምእላ ጻማ ወሕማም ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 682,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4955"
+  },
+  {
+   "text_gez": "ወረስኩ ስምዐከ ለዓለም ፤ እስመ ሐሤቱ ለልብየ ውእቱ ።",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 683,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:4968"
+  },
+  {
+   "text_gez": "ይሬኢ ኃጥእ ወይትመዓዕ ወይሐቂ ስነኒሁ ወይትመሰው ፤ ወተኀልቅ ፍትወቶሙ ለኃጥኣን",
+   "book": "GSW",
+   "chapter": 1,
+   "verse": 684,
+   "kind": "sentence",
+   "versification": "dataset order",
+   "confidence": 0.9,
+   "ref": "test:5000"
+  }
+ ],
+ "translations": []
+}

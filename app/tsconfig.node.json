@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [
+      "node"
+    ],
+    "lib": [
+      "es2023"
+    ],
+    "module": "esnext",
+    "moduleResolution": "bundler"
+  },
+  "include": [
+    "scripts/**/*.ts",
+    "src/**/__tests__/**/*.ts",
+    "src/engine/**/*.ts",
+    "src/learn/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

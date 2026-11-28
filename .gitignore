@@ -1,0 +1,20 @@
+# Pipeline
+pipeline/raw/
+pipeline/out/*.db
+pipeline/out/*.db-*
+pipeline/out/review_queue.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# App (Phase 3+)
+app/node_modules/
+app/.expo/
+app/dist/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

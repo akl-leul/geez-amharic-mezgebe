@@ -1,0 +1,174 @@
+{
+  "_comment": "Source registry. build_db.py ships a source only when approved=true AND license is in allowed_licenses. Edit 'approved' only after the owner confirms the license in docs/SOURCES.md.",
+  "allowed_licenses": [
+    "public-domain",
+    "CC0-1.0",
+    "CC-BY-4.0",
+    "CC-BY-SA-4.0",
+    "ODbL-1.0",
+    "permission-granted",
+    "rule-engine",
+    "CC-BY-NC-SA-4.0",
+    "noncommercial-with-notice",
+    "owner-accepted-unlicensed"
+  ],
+  "sources": [
+    {
+      "id": "kidane_wold",
+      "name": "Kidane Wold Kifle, መጽሐፈ ሰዋስው ወግስ ወመዝገበ ቃላት ሐዲስ (1948 E.C.)",
+      "url": "https://github.com/geezorg/data/tree/master/geez/kidane-wolde-kifle",
+      "kind": "xlsx (digitized glosses)",
+      "license": "CC-BY-SA-4.0",
+      "approved": true,
+      "notes": "Owner asked to use Kidane Wold Kifle (2026-11-28). Digitized text from GFF's archive, which licenses it CC BY-SA 4.0. Author d. 1944 (life+50 under Proc. 410/2004). Editor Desta Tekle Wold's own contributions (introduction) have uncertain status. Not OCR: the GFF spreadsheet is typed text.",
+      "approved_on": "2026-11-28",
+      "attribution": "Amharic meanings: Kidane Wold Kifle, መጽሐፈ ሰዋስው ወግስ ወመዝገበ ቃላት ሐዲስ (1948 E.C.), digitized glosses from the Ge'ez Frontier Foundation data archive (data.geez.org), CC BY-SA 4.0."
+    },
+    {
+      "id": "dillmann_pdf",
+      "name": "A. Dillmann, Lexicon Linguae Aethiopicae (1865), scanned",
+      "url": "https://archive.org/ (exact item to be chosen)",
+      "kind": "scanned-pdf",
+      "license": "public-domain",
+      "approved": false,
+      "notes": "1865 print is public domain. Only needed if the Online Dillmann (betamasaheft_dillmann) cannot be used."
+    },
+    {
+      "id": "betamasaheft_dillmann",
+      "name": "Online Lexicon Linguae Aethiopicae (TraCES / Beta maṣāḥǝft, Hamburg)",
+      "url": "https://github.com/BetaMasaheft/DillmannData",
+      "kind": "tei-xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "approved": true,
+      "notes": "Checked 2026-11-27. Each TEI file's <availability> states CC BY-NC-SA 4.0 (target URL is malformed 'by-sa-nc', text is explicit). Package metadata repo.xml says GNU-LGPL; per-file statement is the more specific one and is followed. NC: app must stay non-commercial. SA: the derived DB must be released under CC BY-NC-SA 4.0 with attribution. Glosses are Latin; no Amharic/English. Owner accepted CC BY-NC-SA 4.0 on 2026-11-27: app stays non-commercial, credits TraCES, Dillmann-derived DB content released under CC BY-NC-SA 4.0.",
+      "approved_on": "2026-11-27",
+      "attribution": "Lexicon Linguae Aethiopicae (A. Dillmann, 1865), digital edition by the TraCES project (ERC Grant 338756), Hiob-Ludolf-Zentrum für Äthiopistik, Universität Hamburg. CC BY-NC-SA 4.0. https://betamasaheft.eu/Dillmann/"
+    },
+    {
+      "id": "hacohen_psalter",
+      "name": "Ethiopic Psalter (መዝሙረ ዳዊት), H. Ludolf ed. 1701, digitized by Ran HaCohen (Rahlfs verse numbering, 2024)",
+      "url": "https://www.tau.ac.il/~hacohen/Biblia.html",
+      "kind": "html",
+      "license": "noncommercial-with-notice",
+      "approved": true,
+      "attribution": "Ge'ez Psalter: Hiob Ludolf (ed.), Psalterium Davidis aethiopice et latine, Frankfurt 1701; digitized by Ran HaCohen. © Ran HaCohen. Permission to use, copy, and distribute for any NONCOMMERCIAL purpose is granted without fee, provided that the copyright notice and this permission notice appear in all copies.",
+      "notes": "Checked 2026-11-27. Licence text from the editor (also in the CrossWire 'Geez' module conf). Compatible with the non-commercial obligation already accepted for Dillmann, but needs owner approval. The CrossWire SWORD module of the same text was rejected: KJV versification truncates it to 1,728 verses. Owner approved 2026-11-27: app stays non-commercial and shows the © Ran HaCohen notice.",
+      "approved_on": "2026-11-27"
+    },
+    {
+      "id": "flad1872_amharic",
+      "name": "Psalterium Davidis aethiopice et amharice, ed. J. M. Flad (Basel: Spittler, 1872): Amharic side, OCR",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/244725",
+      "kind": "scanned-book (IIIF) -> OCR",
+      "license": "public-domain",
+      "approved": true,
+      "approved_on": "2026-11-27",
+      "attribution": "Amharic Psalms: Psalterium Davidis aethiopice et amharice, ed. J. M. Flad, Basel 1872 (public domain). Scan: Universitäts- und Landesbibliothek Bonn, urn:nbn:de:hbz:5:1-8993. Text produced by OCR; verses not yet reviewed may contain errors.",
+      "notes": "1872 print, editor d. 1915: public domain. Faithful scans of public-domain works carry no new rights under German law (§ 68 UrhG). The library's web page could not be read (bot check), so its own rights statement is unverified; the IIIF manifest states no licence. Owner chose this source on 2026-11-27. Amharic follows the 1842 S.P.C.K. Book of Common Prayer psalter (Hebrew numbering)."
+    },
+    {
+      "id": "bible_gez_am",
+      "name": "Ge'ez + Amharic Bible / Psalms / liturgy (parallel verses)",
+      "url": null,
+      "kind": "html/pdf",
+      "license": "unverified",
+      "approved": false,
+      "notes": "Ge'ez liturgical/biblical text is ancient, but each digital edition may carry its own rights. Modern Amharic translations (e.g. Bible Society of Ethiopia) are likely copyrighted: do NOT ship by default."
+    },
+    {
+      "id": "age_dataset",
+      "name": "AGE: Amharic, Ge'ez and English parallel dataset (Ademtew & Birbo, AfricaNLP 2024)",
+      "url": "https://github.com/HenokB/AGE-Dataset",
+      "kind": "JSON (gez, amh, eng)",
+      "license": "CC-BY-SA-4.0",
+      "approved": true,
+      "notes": "README states CC BY-SA 4.0 (checked 2026-11-28). The Amharic column is a modern Amharic Bible translation whose rights the dataset authors may not hold; the owner chose to use all three columns anyway (2026-11-28).",
+      "approved_on": "2026-11-28",
+      "attribution": "Parallel sentences: AGE dataset, H. B. Ademtew and M. G. Birbo (2024), https://github.com/HenokB/AGE-Dataset, CC BY-SA 4.0."
+    },
+    {
+      "id": "web_misc",
+      "name": "Ge'ez learning websites, blogs, Telegram exports (provided by owner)",
+      "url": null,
+      "kind": "html/text",
+      "license": "unverified",
+      "approved": false,
+      "notes": "Per-item license to be recorded when added."
+    },
+    {
+      "id": "manual",
+      "name": "Owner-supplied PDFs in pipeline/raw/manual/",
+      "url": null,
+      "kind": "pdf",
+      "license": "unverified",
+      "approved": false,
+      "notes": "Set to permission-granted per file once confirmed."
+    },
+    {
+      "id": "mezgebe_glosses",
+      "name": "Habil teaching glosses (pipeline/curated/glosses.tsv)",
+      "url": null,
+      "kind": "tsv (written for the course)",
+      "license": "CC-BY-SA-4.0",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "attribution": "Short teaching meanings: Habil course glosses, based on Kidane Wold Kifle's definitions (Ge'ez Frontier Foundation). CC BY-SA 4.0.",
+      "notes": "Short Amharic/English meanings written for the course from Kidane Wold Kifle's definitions, so they are an adaptation and stay CC BY-SA 4.0. Every row is a draft until the owner sets status=approved."
+    },
+    {
+      "id": "hiyaw_lisan",
+      "name": "Hiyaw-Lisan (ሕያው ልሳን) Ge'ez word list, 2007-09-05",
+      "url": "https://github.com/geezorg/data/blob/master/geez/Hiyaw-Lisan-20070905.txt",
+      "kind": "txt word list (headword + Amharic grammar label)",
+      "license": "CC-BY-SA-4.0",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "notes": "Owner approved 2026-11-28. GFF data archive, CC BY-SA 4.0 (LICENSE.md of geezorg/data, checked 2026-11-28). No meanings: adds headwords and parts of speech. The README does not name the word list's original compiler.",
+      "attribution": "Word list: Hiyaw-Lisan (2007), Ge'ez Frontier Foundation data archive (data.geez.org), CC BY-SA 4.0."
+    },
+    {
+      "id": "wiktionary",
+      "name": "English Wiktionary, Ge'ez entries (via kaikki.org / Wiktextract)",
+      "url": "https://kaikki.org/dictionary/Ge%27ez/",
+      "kind": "jsonl",
+      "license": "CC-BY-SA-4.0",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "notes": "Owner approved 2026-11-28. Wiktionary text is CC BY-SA 4.0 (also GFDL); kaikki.org redistributes the Wiktextract extraction (dump 2026-10-01). Adds English meanings.",
+      "attribution": "English meanings: Wiktionary contributors (en.wiktionary.org), extracted by Wiktextract / kaikki.org, CC BY-SA 4.0."
+    },
+    {
+      "id": "hacohen_bible",
+      "name": "Ethiopic Bible (Kings I–IV; NT letters Thess., Tim., Peter, John), digitized by Ran HaCohen",
+      "url": "https://www.tau.ac.il/~hacohen/Biblia.html",
+      "kind": "HTML, one page per chapter",
+      "license": "noncommercial-with-notice",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "notes": "Owner approved 2026-11-28. Site-wide notice (General Information, checked 2026-11-28): noncommercial use, copying and distribution permitted with the © Ran HaCohen notice. Kings follow Dillmann's edition; NT letters Platt's. Used for example sentences.",
+      "attribution": "Ge'ez Bible books (Kings I–IV after Dillmann's edition; New Testament letters after Platt's edition), digitized by Ran HaCohen. © Ran HaCohen. Permission to use, copy, and distribute for any NONCOMMERCIAL purpose is granted without fee, provided that the copyright notice and this permission notice appear in all copies."
+    },
+    {
+      "id": "geezswitch",
+      "name": "GeezSwitch language-identification data (Gaim, Yang & Park, LREC 2022), Ge'ez samples",
+      "url": "https://github.com/fgaim/GeezSwitch-data",
+      "kind": "TSV",
+      "license": "owner-accepted-unlicensed",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "notes": "No licence; collected from the internet; authors claim no copyright. Owner chose to use it (2026-11-28). Remove on request of a rights holder.",
+      "attribution": "Ge'ez sentences: GeezSwitch dataset, F. Gaim, W. Yang, J. C. Park (LREC 2022), https://github.com/fgaim/GeezSwitch-data."
+    },
+    {
+      "id": "myob",
+      "name": "Ge'ez–Amharic New Testament (Ethiopian Orthodox Tewahedo Church edition), scans from myorthodoxbooks.org",
+      "url": "https://myorthodoxbooks.org/geez/",
+      "kind": "scanned PDF → OCR (Tesseract)",
+      "license": "owner-accepted-unlicensed",
+      "approved": true,
+      "approved_on": "2026-11-28",
+      "notes": "Owner asked to use myorthodoxbooks.org (2026-11-28). The site states no licence; the books are modern printings. Text is unproofread OCR. Remove if a rights holder objects.",
+      "attribution": "Ge'ez–Amharic New Testament verses: OCR of the Ethiopian Orthodox Tewahedo Church edition as published on myorthodoxbooks.org (unproofread)."
+    }
+  ]
+}
