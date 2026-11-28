@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshots/hero.png" alt="መዝገበ Mezgebe Showcase" width="100%"/>
+</p>
+
 # መዝገበ • Mezgebe
 
 > **Learn and understand Ge'ez books / ግዕዝን በቀላሉ ተማር**
@@ -110,10 +114,6 @@ Built inside `app/src/games/`:
 ---
 
 ## ቅጽበተ-ገጽታዎች • Screenshots
-
-<p align="center">
-  <img src="docs/screenshots/hero.png" alt="መዝገበ Mezgebe Showcase" width="100%"/>
-</p>
 
 | 1. የትምህርት መስመር (Learn Path) | 2. መዝገበ ቃላት (Dictionary) | 3. ተርጓሚ (Translator) |
 |:---:|:---:|:---:|
