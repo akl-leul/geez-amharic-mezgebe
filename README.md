@@ -833,9 +833,8 @@ Updating `mezgebe.db` never touches or overwrites `user.db`.
 - **Lead Developer & Maintainer:** Leul Ayfokru Kassahun
 - **GitHub:** [@akl-leul](https://github.com/akl-leul)
 - **Repository:** [geez-amharic-mezgebe](https://github.com/akl-leul/geez-amharic-mezgebe)
-- **Email:** `TODO(Leul): Add contact email`
-- **Telegram / Community:** `TODO(Leul): Add community or support channel link`
-- **Website:** `TODO(Leul): Add project website URL`
+- **Email:** `leul.a.kassahun@gmail.com`
+
 
 ---
 *መዝገበ — ጥንታዊውን የግዕዝ ቋንቋ ለዘመናዊው ትውልድ!*
