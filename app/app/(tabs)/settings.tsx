@@ -19,7 +19,7 @@ import {
 import { router, useFocusEffect } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useCallback, useEffect, useState } from "react";
-import { Linking, Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
+import { Image, Linking, Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
 import { Anbessie, type Outfit } from "../../src/components/Anbessie";
 import { ConjugationTable } from "../../src/components/ConjugationTable";
 import { FidelChart } from "../../src/components/FidelChart";
@@ -251,7 +251,7 @@ export default function SettingsTab() {
           {/* Kids & Family Hub */}
           <Card>
             <View style={styles.cardHeaderRow}>
-              <Sparkles size={18} color={c.accent} />
+              <Image source={require("../../assets/mascot.png")} style={{ width: 18, height: 18 }} resizeMode="contain" />
               <Title style={{ fontSize: size.body + 2 }}>
                 {s.lang === "am" ? "አንበሴና ልምምድ" : "Mascot & Family"}
               </Title>
