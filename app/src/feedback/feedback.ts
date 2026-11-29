@@ -1,17 +1,18 @@
 /**
- * Sound and voice for Anbessie's reactions: a short effect (assets/sounds, synthesized by
- * pipeline/tools/make_sounds.py) and a spoken phrase through the phone's own text-to-speech. Amharic is used when the
- * device has an Amharic voice; otherwise English; nothing is downloaded. Both follow Settings (sound, voice).
+ * Sound and voice for Anbessie's reactions:
+ * - Short musical sound effects (assets/sounds/*.wav)
+ * - 100% offline bundled Amharic voice speech (assets/sounds/voice/*.mp3)
+ *   providing authentic Amharic celebration, praise, encouragement, and mascot reactions.
+ *
+ * Both follow Settings (sound, voice). Works completely offline with zero cloud dependency.
  */
 import { createAudioPlayer, type AudioPlayer } from "expo-audio";
-import * as Speech from "expo-speech";
 import { useCallback } from "react";
-import { translate } from "../i18n";
 import { useSettings } from "../store/settings";
 
 export type Reaction = "correct" | "combo" | "wrong" | "celebrate" | "roar" | "laugh";
 
-const SOURCES: Record<Reaction, number> = {
+const SOUND_SOURCES: Record<Reaction, number> = {
   correct: require("../../assets/sounds/correct.wav"),
   combo: require("../../assets/sounds/combo.wav"),
   wrong: require("../../assets/sounds/wrong.wav"),
@@ -19,48 +20,106 @@ const SOURCES: Record<Reaction, number> = {
   roar: require("../../assets/sounds/roar.wav"),
   laugh: require("../../assets/sounds/laugh.wav"),
 };
- 
 
-const players: Partial<Record<Reaction, AudioPlayer>> = {};
-function play(kind: Reaction) {
+/** Bundled offline Amharic voice reactions (spoken by Anbessie the cub) */
+const VOICE_SOURCES: Record<Reaction, number[]> = {
+  celebrate: [
+    require("../../assets/sounds/voice/celebrate_1.mp3"),
+    require("../../assets/sounds/voice/celebrate_2.mp3"),
+    require("../../assets/sounds/voice/celebrate_3.mp3"),
+    require("../../assets/sounds/voice/celebrate_4.mp3"),
+    require("../../assets/sounds/voice/celebrate_5.mp3"),
+  ],
+  correct: [
+    require("../../assets/sounds/voice/correct_1.mp3"),
+    require("../../assets/sounds/voice/correct_2.mp3"),
+    require("../../assets/sounds/voice/correct_3.mp3"),
+    require("../../assets/sounds/voice/correct_4.mp3"),
+  ],
+  combo: [
+    require("../../assets/sounds/voice/combo_1.mp3"),
+    require("../../assets/sounds/voice/combo_2.mp3"),
+  ],
+  wrong: [
+    require("../../assets/sounds/voice/wrong_1.mp3"),
+    require("../../assets/sounds/voice/wrong_2.mp3"),
+    require("../../assets/sounds/voice/wrong_3.mp3"),
+  ],
+  roar: [
+    require("../../assets/sounds/voice/roar_1.mp3"),
+  ],
+  laugh: [
+    require("../../assets/sounds/voice/laugh_1.mp3"),
+  ],
+};
+
+const soundPlayers: Partial<Record<Reaction, AudioPlayer>> = {};
+function playSound(kind: Reaction) {
   try {
-    const p = (players[kind] ??= createAudioPlayer(SOURCES[kind]));
+    const p = (soundPlayers[kind] ??= createAudioPlayer(SOUND_SOURCES[kind]));
     void p.seekTo(0).then(() => p.play());
-  } catch { /* no audio on this device: stay silent */ }
+  } catch {
+    /* stay silent if audio is unavailable on this device */
+  }
 }
 
-/** The voice to use: an Amharic one if the device has it (checked once), else English, else none. */
-let voiceLang: Promise<{ am: string | null; en: string | null }> | null = null;
-function voices() {
-  voiceLang ??= Speech.getAvailableVoicesAsync().then((vs) => ({
-    am: vs.find((v) => v.language.toLowerCase().startsWith("am"))?.language ?? null,
-    en: vs.find((v) => v.language.toLowerCase().startsWith("en"))?.language ?? "en-US",
-  })).catch(() => ({ am: null, en: "en-US" }));
-  return voiceLang;
+let activeVoicePlayer: AudioPlayer | null = null;
+function playVoice(kind: Reaction) {
+  try {
+    const clips = VOICE_SOURCES[kind];
+    if (!clips || clips.length === 0) return;
+    const clip = clips[Math.floor(Math.random() * clips.length)];
+
+    if (activeVoicePlayer) {
+      try {
+        activeVoicePlayer.pause();
+      } catch {
+        /* ignore */
+      }
+    }
+
+    const p = createAudioPlayer(clip);
+    activeVoicePlayer = p;
+    void p.seekTo(0).then(() => p.play());
+  } catch {
+    /* stay silent if audio is unavailable */
+  }
 }
 
-/** Whether this device can speak Amharic (for the Settings note). */
-export async function hasAmharicVoice() { return !!(await voices()).am; }
-
-function say(kind: Reaction, uiLang: string) {
-  if (kind === "combo" || kind === "roar" || kind === "laugh") return;
-  void voices().then((v) => {
-    const lang = uiLang === "am" && v.am ? "am" : "en";
-    const phrases = translate(lang as "am" | "en", `voice.${kind}`).split("|");
-    const text = phrases[Math.floor(Math.random() * phrases.length)];
-    Speech.stop();
-    // a cub's voice: a little higher and quicker than the default
-    Speech.speak(text, { language: lang === "am" ? v.am! : v.en ?? "en-US", pitch: 1.25, rate: 1.0 });
-  });
+/**
+ * Whether this device has Amharic voice enabled.
+ * Always true because authentic Amharic audio clips are bundled offline in the app.
+ */
+export async function hasAmharicVoice() {
+  return true;
 }
 
-/** react("correct") etc.: plays the effect and says a phrase, as Settings allow. */
+/**
+ * Hook providing the feedback() trigger:
+ * - Plays the musical chime when sound setting is enabled
+ * - Speaks the Amharic celebration / encouragement when voice setting is enabled
+ */
 export function useFeedback() {
   const sound = useSettings((s) => s.sound);
   const voice = useSettings((s) => s.voice);
-  const lang = useSettings((s) => s.lang);
-  return useCallback((kind: Reaction) => {
-    if (sound) play(kind);
-    if (voice && kind !== "combo") say(kind, lang);
-  }, [sound, voice, lang]);
+
+  return useCallback(
+    (kind: Reaction) => {
+      if (sound) {
+        playSound(kind);
+      }
+      if (voice) {
+        // When sound chime is also playing, delay voice slightly for a clean fanfare effect
+        const delay = sound ? (kind === "celebrate" ? 280 : 160) : 0;
+        if (delay > 0) {
+          setTimeout(() => {
+            playVoice(kind);
+          }, delay);
+        } else {
+          playVoice(kind);
+        }
+      }
+    },
+    [sound, voice]
+  );
 }

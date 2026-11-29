@@ -272,8 +272,8 @@
     "fontCredit": "ፊደላት፦ Abyssinica SIL (SIL Global) እና Noto Sans Ethiopic (The Noto Project Authors)፤ በSIL Open Font License 1.1 ፈቃድ።",
     "schemaLine": "ስሪት {{v}} · የመዋቅር ስሪት {{s}} (መተግበሪያው {{e}} ይጠብቃል) · {{d}}",
     "collectionNotice": "የቃላቱ ማከማቻ የተለያዩ ምንጮች ስብስብ ነው። እያንዳንዱ ክፍል በምንጩ ፈቃድ ሥር ነው፦ የዲልማን መረጃ CC BY-NC-SA 4.0፣ የኪዳነ ወልድ ክፍሌ የአማርኛ ትርጉሞች CC BY-SA 4.0። መተግበሪያው ነጻ ነው፤ ለንግድ አይውልም።",
-    "voice": "የአንበሴ ድምፅ (የሚናገር ምስጋና)",
-    "noAmharicVoice": "ይህ ስልክ የአማርኛ ድምፅ የለውም፤ አንበሴ በእንግሊዝኛ ያወራል። የአማርኛ ድምፅ በስልኩ የጽሑፍ-ወደ-ንግግር ማስተካከያ ውስጥ ሊጨመር ይችላል።"
+    "voice": "የአንበሴ ድምፅ (የአማርኛ ማበረታቻና ደስታ)",
+    "noAmharicVoice": "ከመስመር ውጭ የሚሠራ የአማርኛ ድምፅ ተካቷል።"
   },
   "lists": {
     "title": "የቃላት ዝርዝሮች",

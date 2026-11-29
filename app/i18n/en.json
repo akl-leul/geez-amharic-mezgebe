@@ -272,8 +272,8 @@
     "fontCredit": "Fonts: Abyssinica SIL (SIL Global) and Noto Sans Ethiopic (The Noto Project Authors), SIL Open Font License 1.1.",
     "schemaLine": "version {{v}} · schema {{s}} (app expects {{e}}) · {{d}}",
     "collectionNotice": "The dictionary is a collection of separately licensed sources, and each part keeps its source's licence: Dillmann's data CC BY-NC-SA 4.0, Kidane Wold Kifle's Amharic meanings CC BY-SA 4.0. The app is free and non-commercial.",
-    "voice": "Anbessie's voice (spoken praise)",
-    "noAmharicVoice": "This phone has no Amharic voice, so Anbessie speaks English. You can add one in the phone's text-to-speech settings."
+    "voice": "Anbessie's voice (Amharic praise & celebration)",
+    "noAmharicVoice": "Offline Amharic celebratory voice included."
   },
   "lists": {
     "title": "Word lists",

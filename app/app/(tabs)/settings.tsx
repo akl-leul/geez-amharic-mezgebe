@@ -74,7 +74,7 @@ export default function SettingsTab() {
 
   const toggleSwitch = (key: "showTranslit" | "highContrast" | "sound" | "voice", val: boolean) => {
     s.set({ [key]: val });
-    if (key === "sound" && val) {
+    if ((key === "sound" || key === "voice") && val) {
       feedback("correct");
     }
   };
