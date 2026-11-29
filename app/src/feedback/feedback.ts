@@ -53,6 +53,14 @@ const VOICE_SOURCES: Record<Reaction, number[]> = {
   ],
 };
 
+const WELCOME_VOICES: number[] = [
+  require("../../assets/sounds/voice/welcome_1.mp3"),
+  require("../../assets/sounds/voice/welcome_2.mp3"),
+  require("../../assets/sounds/voice/welcome_3.mp3"),
+  require("../../assets/sounds/voice/welcome_4.mp3"),
+  require("../../assets/sounds/voice/welcome_5.mp3"),
+];
+
 const soundPlayers: Partial<Record<Reaction, AudioPlayer>> = {};
 function playSound(kind: Reaction) {
   try {
@@ -64,6 +72,28 @@ function playSound(kind: Reaction) {
 }
 
 let activeVoicePlayer: AudioPlayer | null = null;
+
+export function playWelcomeVoice(pageIndex: number) {
+  try {
+    const src = WELCOME_VOICES[pageIndex];
+    if (src === undefined) return;
+
+    if (activeVoicePlayer) {
+      try {
+        activeVoicePlayer.pause();
+      } catch {
+        /* ignore */
+      }
+    }
+
+    const p = createAudioPlayer(src);
+    activeVoicePlayer = p;
+    void p.seekTo(0).then(() => p.play());
+  } catch {
+    /* stay silent if audio is unavailable */
+  }
+}
+
 function playVoice(kind: Reaction) {
   try {
     const clips = VOICE_SOURCES[kind];
@@ -121,5 +151,20 @@ export function useFeedback() {
       }
     },
     [sound, voice]
+  );
+}
+
+/**
+ * Hook to play the welcome tutorial page voice spoken by Anbessie
+ */
+export function useWelcomeVoice() {
+  const voice = useSettings((s) => s.voice);
+  return useCallback(
+    (pageIndex: number) => {
+      if (voice) {
+        playWelcomeVoice(pageIndex);
+      }
+    },
+    [voice]
   );
 }

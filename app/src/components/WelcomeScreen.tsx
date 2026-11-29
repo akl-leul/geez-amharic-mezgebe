@@ -1,4 +1,4 @@
-import { ComponentRef, useCallback, useRef, useState } from "react";
+import { ComponentRef, useCallback, useEffect, useRef, useState } from "react";
 import {
   CheckCircle2,
   ChevronLeft,
@@ -17,7 +17,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Anbessie, type Mood, type Outfit } from "./Anbessie";
-import { useFeedback } from "../feedback/feedback";
+import { useFeedback, useWelcomeVoice } from "../feedback/feedback";
 import { useT } from "../i18n";
 import { useSettings } from "../store/settings";
 import { useTheme } from "../theme/tokens";
@@ -94,27 +94,39 @@ export function WelcomeScreen({ onFinish }: WelcomeScreenProps) {
   const t = useT();
   const settings = useSettings();
   const feedback = useFeedback();
+  const welcomeVoice = useWelcomeVoice();
   const { width } = useWindowDimensions();
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const scrollRef = useRef<ComponentRef<typeof ScrollView>>(null);
 
+  // Greet user on initial display
+  useEffect(() => {
+    welcomeVoice(0);
+  }, [welcomeVoice]);
+
   const goToPage = useCallback((index: number) => {
     const target = Math.max(0, Math.min(index, PAGES.length - 1));
     scrollRef.current?.scrollTo({ x: target * width, animated: true });
     setCurrentIndex(target);
+    welcomeVoice(target);
     if (target === PAGES.length - 1) {
-      feedback("celebrate");
+      setTimeout(() => {
+        feedback("celebrate");
+      }, 1400);
     }
-  }, [width, feedback]);
+  }, [width, feedback, welcomeVoice]);
 
   const handleScroll = (e: NativeSyntheticEvent<NativeScrollEvent>) => {
     const offsetX = e.nativeEvent.contentOffset.x;
     const page = Math.round(offsetX / width);
     if (page !== currentIndex && page >= 0 && page < PAGES.length) {
       setCurrentIndex(page);
+      welcomeVoice(page);
       if (page === PAGES.length - 1) {
-        feedback("celebrate");
+        setTimeout(() => {
+          feedback("celebrate");
+        }, 1400);
       }
     }
   };
@@ -198,14 +210,19 @@ export function WelcomeScreen({ onFinish }: WelcomeScreenProps) {
                     },
                   ]}
                 />
-                <Anbessie
-                  size={Math.min(195, width * 0.5)}
-                  mood={isCurrent ? page.mood : "idle"}
-                  outfit={page.outfit}
-                  say={t(`welcome.${page.key}.say`)}
-                  xp={isCurrent ? page.xp : undefined}
-                  combo={isCurrent ? page.combo : undefined}
-                />
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={t(`welcome.${page.key}.say`)}
+                  onPress={() => welcomeVoice(idx)}>
+                  <Anbessie
+                    size={Math.min(195, width * 0.5)}
+                    mood={isCurrent ? page.mood : "idle"}
+                    outfit={page.outfit}
+                    say={t(`welcome.${page.key}.say`)}
+                    xp={isCurrent ? page.xp : undefined}
+                    combo={isCurrent ? page.combo : undefined}
+                  />
+                </Pressable>
               </View>
 
               {/* Plain, Clean & Playful Content Area */}

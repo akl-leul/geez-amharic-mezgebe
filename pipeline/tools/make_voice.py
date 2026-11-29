@@ -34,6 +34,12 @@ PHRASES = {
     # Mascot interaction (PathNode / Mascot tap)
     "roar_1": "ግሣፅ! ግዕዝ ቀላል ነው!",
     "laugh_1": "ሀሀሀ! በጣም ጎበዝ ነህ!",
+    # Welcome Screen tutorial pages
+    "welcome_1": "ሰላም! እኔ አንበሴ ነኝ!",
+    "welcome_2": "ፊደላትን አብረን እንማር!",
+    "welcome_3": "ከመቶ ሺህ በላይ ቃላት በመዳፍህ!",
+    "welcome_4": "ቅዱሳት መጻሕፍትን አንብብ!",
+    "welcome_5": "ተዘጋጅተሃል? እንጀምር!",
 }
 
 
