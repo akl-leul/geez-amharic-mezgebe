@@ -1,11 +1,15 @@
 import {
   BookOpen,
   ChevronRight,
+  Code2,
   Flame,
   Globe,
   Heart,
   Info,
+  Mail,
+  MessageCircle,
   Palette,
+  Phone,
   Scroll,
   Settings as SettingsIcon,
   Shirt,
@@ -15,7 +19,7 @@ import {
 import { router, useFocusEffect } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useCallback, useEffect, useState } from "react";
-import { Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
+import { Linking, Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
 import { Anbessie, type Outfit } from "../../src/components/Anbessie";
 import { ConjugationTable } from "../../src/components/ConjugationTable";
 import { FidelChart } from "../../src/components/FidelChart";
@@ -297,6 +301,58 @@ export default function SettingsTab() {
               </View>
               <ChevronRight size={20} color={c.muted} />
             </Pressable>
+          </Card>
+
+          {/* About the Developer */}
+          <Card>
+            <View style={styles.cardHeaderRow}>
+              <Code2 size={18} color={c.accent} />
+              <Title style={{ fontSize: size.body + 2 }}>{t("about.developerTitle")}</Title>
+            </View>
+
+            <View style={{ gap: 6, paddingTop: 4 }}>
+              <Text style={{ fontFamily: fonts.uiBold, fontSize: size.body + 1, color: c.ink }}>
+                {t("about.developerName")}
+              </Text>
+              <Text style={{ fontFamily: fonts.ui, fontSize: size.caption + 1, color: c.ink, lineHeight: (size.caption + 1) * 1.55 }}>
+                {t("about.developerBio")}
+              </Text>
+            </View>
+
+            <View style={{ gap: 8, paddingTop: 8, borderTopWidth: 1, borderTopColor: c.line }}>
+              <Pressable
+                accessibilityRole="link"
+                onPress={() => void Linking.openURL("tel:+251963889227")}
+                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+                <Phone size={16} color={c.accent} />
+                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+                  +251 963 889 227
+                </Text>
+              </Pressable>
+
+              <Pressable
+                accessibilityRole="link"
+                onPress={() => void Linking.openURL("https://t.me/Leul_et")}
+                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+                <MessageCircle size={16} color={c.accent} />
+                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+                  @Leul_et
+                </Text>
+                <Text style={{ fontFamily: fonts.ui, fontSize: size.caption, color: c.muted }}>
+                  (Telegram)
+                </Text>
+              </Pressable>
+
+              <Pressable
+                accessibilityRole="link"
+                onPress={() => void Linking.openURL("mailto:leul.a.kassahun@gmail.com")}
+                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+                <Mail size={16} color={c.accent} />
+                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+                  leul.a.kassahun@gmail.com
+                </Text>
+              </Pressable>
+            </View>
           </Card>
 
           {/* About & Privacy */}

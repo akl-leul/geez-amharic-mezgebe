@@ -2,9 +2,9 @@ import Constants from "expo-constants";
 import * as WebBrowser from "expo-web-browser";
 import { Stack } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
-import { ExternalLink, ShieldCheck } from "lucide-react-native";
+import { Code2, ExternalLink, Mail, MessageCircle, Phone, ShieldCheck } from "lucide-react-native";
 import { useEffect, useState } from "react";
-import { Pressable, Text, View } from "react-native";
+import { Linking, Pressable, Text, View } from "react-native";
 import { Anbessie } from "../src/components/Anbessie";
 import { Body, Card, Label, Screen, Title } from "../src/components/ui";
 import { getMeta, getSources, type SourceRow } from "../src/db/content";
@@ -46,6 +46,54 @@ export default function About() {
         <Title>ሐብል Habil</Title>
         <Body>{t("about.purpose")}</Body>
         <Body muted>{`${t("about.version")} ${Constants.expoConfig?.version ?? ""} · ${t("about.data")} ${built}`}</Body>
+      </Card>
+
+      <Card>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+          <Code2 size={20} color={c.accent} />
+          <Title>{t("about.developerTitle")}</Title>
+        </View>
+        <Text style={{ fontFamily: fonts.uiBold, fontSize: size.body + 1, color: c.ink, marginTop: 4 }}>
+          {t("about.developerName")}
+        </Text>
+        <Text style={{ fontFamily: fonts.ui, fontSize: size.caption + 1, color: c.ink, lineHeight: (size.caption + 1) * 1.55 }}>
+          {t("about.developerBio")}
+        </Text>
+
+        <View style={{ gap: 8, paddingTop: 10, marginTop: 6, borderTopWidth: 1, borderTopColor: c.line }}>
+          <Pressable
+            accessibilityRole="link"
+            onPress={() => void Linking.openURL("tel:+251963889227")}
+            style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+            <Phone size={16} color={c.accent} />
+            <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+              +251 963 889 227
+            </Text>
+          </Pressable>
+
+          <Pressable
+            accessibilityRole="link"
+            onPress={() => void Linking.openURL("https://t.me/Leul_et")}
+            style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+            <MessageCircle size={16} color={c.accent} />
+            <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+              @Leul_et
+            </Text>
+            <Text style={{ fontFamily: fonts.ui, fontSize: size.caption, color: c.muted }}>
+              (Telegram)
+            </Text>
+          </Pressable>
+
+          <Pressable
+            accessibilityRole="link"
+            onPress={() => void Linking.openURL("mailto:leul.a.kassahun@gmail.com")}
+            style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
+            <Mail size={16} color={c.accent} />
+            <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
+              leul.a.kassahun@gmail.com
+            </Text>
+          </Pressable>
+        </View>
       </Card>
 
       <Card>

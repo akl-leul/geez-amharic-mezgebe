@@ -831,10 +831,12 @@ Updating `mezgebe.db` never touches or overwrites `user.db`.
 
 ## ደራሲና አድራሻ • Author & Contact
 
-**Leul Ayfokru Kassahun**  
+**Leul Ayfokru Kassahun (ልዑል አ. ካሳሁን)**  
 - **Lead Developer & Maintainer:** Leul Ayfokru Kassahun
 - **GitHub:** [@akl-leul](https://github.com/akl-leul)
 - **Repository:** [geez-amharic-mezgebe](https://github.com/akl-leul/geez-amharic-mezgebe)
+- **Phone:** `+251 963 889 227`
+- **Telegram:** [@Leul_et](https://t.me/Leul_et)
 - **Email:** `leul.a.kassahun@gmail.com`
 
 

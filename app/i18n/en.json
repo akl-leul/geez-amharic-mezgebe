@@ -272,7 +272,7 @@
     "fontCredit": "Fonts: Abyssinica SIL (SIL Global) and Noto Sans Ethiopic (The Noto Project Authors), SIL Open Font License 1.1.",
     "schemaLine": "version {{v}} · schema {{s}} (app expects {{e}}) · {{d}}",
     "collectionNotice": "The dictionary is a collection of separately licensed sources, and each part keeps its source's licence: Dillmann's data CC BY-NC-SA 4.0, Kidane Wold Kifle's Amharic meanings CC BY-SA 4.0. The app is free and non-commercial.",
-    "voice": "Anbessie's voice (Amharic praise & celebration)",
+    "voice": "Anbessie's Amharic voice",
     "noAmharicVoice": "Offline Amharic celebratory voice included."
   },
   "lists": {
@@ -498,7 +498,14 @@
     "mascot": "Anbessie is Habil's mascot.",
     "nonCommercialTitle": "Free and non-commercial",
     "nonCommercial": "Some sources allow only non-commercial use, so Habil is always free, with no payments and no ads.",
-    "open": "About Habil, sources and privacy"
+    "open": "About Habil, sources and privacy",
+    "developerTitle": "About the Developer",
+    "developerName": "Leul A. Kassahun (ልዑል አ. ካሳሁን)",
+    "developerBio": "Creator and lead engineer of Habil (Mezgebe). Dedicated software engineer passionate about preserving classical Ethiopian heritage, Ge'ez literature, and digital linguistics through innovative, high-performance, and 100% offline educational technology.",
+    "contact": "Contact",
+    "phone": "Phone",
+    "telegram": "Telegram",
+    "email": "Email"
   },
   "welcome": {
     "skip": "Skip",
