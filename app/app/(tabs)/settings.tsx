@@ -15,11 +15,12 @@ import {
   Shirt,
   Sparkles,
   Volume2,
+  X,
 } from "lucide-react-native";
 import { router, useFocusEffect } from "expo-router";
 import { useSQLiteContext } from "expo-sqlite";
 import { useCallback, useEffect, useState } from "react";
-import { Image, Linking, Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
+import { Image, Linking, Modal, Pressable, StyleSheet, Switch, Text, TextInput, View } from "react-native";
 import { Anbessie, type Outfit } from "../../src/components/Anbessie";
 import { ConjugationTable } from "../../src/components/ConjugationTable";
 import { FidelChart } from "../../src/components/FidelChart";
@@ -47,6 +48,7 @@ export default function SettingsTab() {
   const [outfit, setOutfit] = useState<Outfit>("none");
   const [amVoice, setAmVoice] = useState<boolean | null>(null);
   const [meta, setMeta] = useState<Record<string, string>>({});
+  const [showDevModal, setShowDevModal] = useState(false);
 
   // Reference / Grammar state
   const [verbs, setVerbs] = useState<LexEntry[]>([]);
@@ -303,58 +305,6 @@ export default function SettingsTab() {
             </Pressable>
           </Card>
 
-          {/* About the Developer */}
-          <Card>
-            <View style={styles.cardHeaderRow}>
-              <Code2 size={18} color={c.accent} />
-              <Title style={{ fontSize: size.body + 2 }}>{t("about.developerTitle")}</Title>
-            </View>
-
-            <View style={{ gap: 6, paddingTop: 4 }}>
-              <Text style={{ fontFamily: fonts.uiBold, fontSize: size.body + 1, color: c.ink }}>
-                {t("about.developerName")}
-              </Text>
-              <Text style={{ fontFamily: fonts.ui, fontSize: size.caption + 1, color: c.ink, lineHeight: (size.caption + 1) * 1.55 }}>
-                {t("about.developerBio")}
-              </Text>
-            </View>
-
-            <View style={{ gap: 8, paddingTop: 8, borderTopWidth: 1, borderTopColor: c.line }}>
-              <Pressable
-                accessibilityRole="link"
-                onPress={() => void Linking.openURL("tel:+251963889227")}
-                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
-                <Phone size={16} color={c.accent} />
-                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
-                  +251 963 889 227
-                </Text>
-              </Pressable>
-
-              <Pressable
-                accessibilityRole="link"
-                onPress={() => void Linking.openURL("https://t.me/Leul_et")}
-                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
-                <MessageCircle size={16} color={c.accent} />
-                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
-                  @Leul_et
-                </Text>
-                <Text style={{ fontFamily: fonts.ui, fontSize: size.caption, color: c.muted }}>
-                  (Telegram)
-                </Text>
-              </Pressable>
-
-              <Pressable
-                accessibilityRole="link"
-                onPress={() => void Linking.openURL("mailto:leul.a.kassahun@gmail.com")}
-                style={{ flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 4 }}>
-                <Mail size={16} color={c.accent} />
-                <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.accent }}>
-                  leul.a.kassahun@gmail.com
-                </Text>
-              </Pressable>
-            </View>
-          </Card>
-
           {/* About & Privacy */}
           <Card>
             <View style={styles.cardHeaderRow}>
@@ -362,6 +312,24 @@ export default function SettingsTab() {
               <Title style={{ fontSize: size.body + 2 }}>{t("about.title")}</Title>
             </View>
 
+            {/* About Developer list item */}
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t("about.developerTitle")}
+              onPress={() => setShowDevModal(true)}
+              style={[styles.menuItem, { borderColor: c.line }]}>
+              <View style={{ flex: 1, gap: 2 }}>
+                <Text style={{ fontFamily: fonts.uiBold, color: c.ink, fontSize: size.body }}>
+                  {t("about.developerTitle")}
+                </Text>
+                <Text style={{ fontFamily: fonts.ui, color: c.muted, fontSize: size.caption }}>
+                  {t("about.developerName")}
+                </Text>
+              </View>
+              <ChevronRight size={20} color={c.muted} />
+            </Pressable>
+
+            {/* About Habil & Licences list item */}
             <Pressable
               accessibilityRole="button"
               onPress={() => router.push("/about")}
@@ -472,6 +440,181 @@ export default function SettingsTab() {
           </Card>
         </View>
       )}
+
+      {/* Developer Profile Popup Modal */}
+      <Modal
+        visible={showDevModal}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowDevModal(false)}>
+        <Pressable
+          style={styles.modalBackdrop}
+          onPress={() => setShowDevModal(false)}>
+          <Pressable
+            style={[
+              styles.modalCard,
+              {
+                backgroundColor: c.surface,
+                borderColor: c.line,
+                borderRadius: radius.lg,
+              },
+            ]}
+            onPress={(e) => e.stopPropagation()}>
+            {/* Modal Header */}
+            <View style={styles.modalHeader}>
+              <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+                <View
+                  style={[
+                    styles.devIconCircle,
+                    { backgroundColor: c.surfaceAlt, borderColor: c.line },
+                  ]}>
+                  <Code2 size={20} color={c.accent} />
+                </View>
+                <View>
+                  <Title style={{ fontSize: size.body + 3 }}>
+                    {t("about.developerTitle")}
+                  </Title>
+                  <Text style={{ fontFamily: fonts.ui, fontSize: size.caption, color: c.muted }}>
+                    ሐብል • Mezgebe Lead Developer
+                  </Text>
+                </View>
+              </View>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Close"
+                onPress={() => setShowDevModal(false)}
+                style={[styles.closeBtn, { backgroundColor: c.surfaceAlt }]}>
+                <X size={18} color={c.ink} />
+              </Pressable>
+            </View>
+
+            {/* Developer Details */}
+            <View style={{ gap: 8, marginVertical: 14 }}>
+              <Text
+                style={{
+                  fontFamily: fonts.uiBold,
+                  fontSize: size.body + 2,
+                  color: c.ink,
+                }}>
+                {t("about.developerName")}
+              </Text>
+              <Text
+                style={{
+                  fontFamily: fonts.ui,
+                  fontSize: size.body - 1,
+                  color: c.ink,
+                  lineHeight: (size.body - 1) * 1.55,
+                }}>
+                {t("about.developerBio")}
+              </Text>
+            </View>
+
+            {/* Direct Contact Links */}
+            <View
+              style={{
+                gap: 10,
+                paddingTop: 14,
+                borderTopWidth: 1,
+                borderTopColor: c.line,
+              }}>
+              <Pressable
+                accessibilityRole="link"
+                accessibilityLabel="Call phone number"
+                onPress={() => void Linking.openURL("tel:+251963889227")}
+                style={({ pressed }) => [
+                  styles.contactRow,
+                  {
+                    backgroundColor: c.surfaceAlt,
+                    borderColor: c.line,
+                    borderRadius: radius.pill,
+                    opacity: pressed ? 0.75 : 1,
+                  },
+                ]}>
+                <View style={[styles.contactIconWrap, { backgroundColor: "#E8F5E9" }]}>
+                  <Phone size={16} color="#2E7D32" />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.ink }}>
+                    +251 963 889 227
+                  </Text>
+                  <Text style={{ fontFamily: fonts.ui, fontSize: size.caption - 1, color: c.muted }}>
+                    {s.lang === "am" ? "የቀጥታ ስልክ ጥሪ" : "Direct Phone Call"}
+                  </Text>
+                </View>
+              </Pressable>
+
+              <Pressable
+                accessibilityRole="link"
+                accessibilityLabel="Open Telegram profile"
+                onPress={() => void Linking.openURL("https://t.me/Leul_et")}
+                style={({ pressed }) => [
+                  styles.contactRow,
+                  {
+                    backgroundColor: c.surfaceAlt,
+                    borderColor: c.line,
+                    borderRadius: radius.pill,
+                    opacity: pressed ? 0.75 : 1,
+                  },
+                ]}>
+                <View style={[styles.contactIconWrap, { backgroundColor: "#E3F2FD" }]}>
+                  <MessageCircle size={16} color="#1565C0" />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.ink }}>
+                    @Leul_et
+                  </Text>
+                  <Text style={{ fontFamily: fonts.ui, fontSize: size.caption - 1, color: c.muted }}>
+                    Telegram Channel & Chat
+                  </Text>
+                </View>
+              </Pressable>
+
+              <Pressable
+                accessibilityRole="link"
+                accessibilityLabel="Send email"
+                onPress={() => void Linking.openURL("mailto:leul.a.kassahun@gmail.com")}
+                style={({ pressed }) => [
+                  styles.contactRow,
+                  {
+                    backgroundColor: c.surfaceAlt,
+                    borderColor: c.line,
+                    borderRadius: radius.pill,
+                    opacity: pressed ? 0.75 : 1,
+                  },
+                ]}>
+                <View style={[styles.contactIconWrap, { backgroundColor: "#FFF3E0" }]}>
+                  <Mail size={16} color="#E87A1E" />
+                </View>
+                <View style={{ flex: 1 }}>
+                  <Text style={{ fontFamily: fonts.uiBold, fontSize: size.caption + 1, color: c.ink }}>
+                    leul.a.kassahun@gmail.com
+                  </Text>
+                  <Text style={{ fontFamily: fonts.ui, fontSize: size.caption - 1, color: c.muted }}>
+                    {s.lang === "am" ? "ኢሜይል ላክ" : "Direct Email"}
+                  </Text>
+                </View>
+              </Pressable>
+            </View>
+
+            {/* Close Button */}
+            <Pressable
+              accessibilityRole="button"
+              onPress={() => setShowDevModal(false)}
+              style={({ pressed }) => [
+                styles.modalDoneBtn,
+                {
+                  backgroundColor: c.accent,
+                  borderRadius: radius.pill,
+                  opacity: pressed ? 0.85 : 1,
+                },
+              ]}>
+              <Text style={{ color: "#FFFFFF", fontFamily: fonts.uiBold, fontSize: size.body }}>
+                {s.lang === "am" ? "ዝጋ" : "Close"}
+              </Text>
+            </Pressable>
+          </Pressable>
+        </Pressable>
+      </Modal>
     </Screen>
   );
 }
@@ -560,5 +703,65 @@ const styles = StyleSheet.create({
     minHeight: 48,
     borderWidth: 1,
     paddingHorizontal: 12,
+  },
+  modalBackdrop: {
+    flex: 1,
+    backgroundColor: "rgba(0,0,0,0.5)",
+    justifyContent: "center",
+    alignItems: "center",
+    padding: 20,
+  },
+  modalCard: {
+    width: "100%",
+    maxWidth: 420,
+    padding: 22,
+    borderWidth: 1.5,
+    shadowColor: "#000",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.2,
+    shadowRadius: 14,
+    elevation: 8,
+    borderRadius: 12,
+  },
+  modalHeader: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+  devIconCircle: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 1,
+  },
+  closeBtn: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  contactRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 10,
+    borderWidth: 1,
+  },
+  contactIconWrap: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  modalDoneBtn: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 12,
+    marginTop: 16,
   },
 });
